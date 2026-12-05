@@ -13,8 +13,10 @@
     spans.forEach(span => { if (!numbers.has(span.blank.id)) numbers.set(span.blank.id, numbers.size + 1); });
     for (const span of spans.slice().reverse()) text = text.slice(0, span.start) + prefix + numbers.get(span.blank.id) + 'END' + text.slice(span.end);
     let html = renderContent({ format: 'markdown', text });
-    numbers.forEach(number => {
-      html = html.split(prefix + number + 'END').join('<span class="paper-blank"><small>' + number + '</small><span class="paper-blank-line"></span></span>');
+    numbers.forEach((number, id) => {
+      const blank = spans.find(span => span.blank.id === id).blank;
+      html = html.split(prefix + number + 'END').join('<span class="paper-blank"><small>' + number + '</small>' +
+        (blank.prefix === '0x' ? '<span class="paper-blank-prefix">0x</span>' : '') + '<span class="paper-blank-line"></span></span>');
     });
     const choices = [];
     numbers.forEach((number, id) => {

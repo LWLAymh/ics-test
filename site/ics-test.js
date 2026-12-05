@@ -806,11 +806,11 @@
     let html = renderContent({ text: markdown });
     spans.forEach(function (span, index) {
       const blank = span.blank;
-      const label = blank.label || ('第 ' + (index + 1) + ' 空');
+      const label = (blank.label || ('第 ' + (index + 1) + ' 空')) + (blank.prefix === '0x' ? '，十六进制，0x 已给出，仅填后面的数字' : '');
       const attributes = 'class="ics-blank-input" name="blank-' + (partIndex == null ? 'root' : partIndex) + '-' + index + '" ' +
         'data-blank-id="' + escapeHtml(blank.id) + '" data-blank-scope="' + (partIndex == null ? 'root' : partIndex) + '" ' +
         'data-width="' + escapeHtml(blank.width) + '" form="ics-answer-form" aria-label="' + escapeHtml(label) +
-        '" autocomplete="off"';
+        '" autocomplete="off"' + (blank.prefix === '0x' ? ' data-prefix="0x" spellcheck="false" autocapitalize="none" inputmode="text" placeholder="十六进制"' : '');
       let control;
       if (!blank.input) {
         control = '<input ' + attributes + ' required>';
@@ -831,7 +831,8 @@
               '<span>' + escapeHtml(option.label) + '</span></label>';
           }).join('') + '<button type="button" data-blank-close>完成</button></span>';
       }
-      const input = '<span class="ics-inline-blank tex2jax_ignore"><span class="ics-blank-number">' + (index + 1) + '</span>' + control + '</span>';
+      const input = '<span class="ics-inline-blank tex2jax_ignore"><span class="ics-blank-number">' + (index + 1) + '</span>' +
+        (blank.prefix === '0x' ? '<span class="ics-blank-prefix" aria-hidden="true">0x</span>' : '') + control + '</span>';
       html = html.replace(prefix + index + 'END', function () { return input; });
     });
     return html;
@@ -866,6 +867,10 @@
 
   function blankAnswerText(input) {
     if (input.tagName === 'SELECT') return input.selectedOptions[0].textContent;
+    if (input.dataset.prefix === '0x') {
+      const digits = input.value.trim().replace(/^0x/i, '');
+      return digits ? '0x' + digits : '';
+    }
     if (input.dataset.multiple !== 'true') return input.value.trim();
     return Array.from(input.closest('.ics-inline-blank').querySelectorAll('[data-blank-option]:checked'))
       .map(function (option) { return option.nextElementSibling.textContent; }).join('、');
@@ -1917,6 +1922,8 @@
   ui.questionContent.addEventListener('input', function (event) {
     const input = event.target;
     if (!input.matches('.ics-blank-input')) return;
+    // A pasted optional prefix belongs to the fixed decoration, not the field.
+    if (input.dataset.prefix === '0x' && /^\s*0x/i.test(input.value)) input.value = input.value.trimStart().replace(/^0x/i, '');
     ui.questionContent.querySelectorAll('.ics-blank-input').forEach(function (other) {
       if (other.dataset.blankId === input.dataset.blankId && other.dataset.blankScope === input.dataset.blankScope) {
         other.value = input.value; other.classList.remove('missing');

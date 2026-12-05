@@ -2,7 +2,7 @@
 {
   "schemaVersion": "5",
   "id": "q-f0b0ad5391aaad24",
-  "revision": 5,
+  "revision": 6,
   "paperId": "p-e3f869956fc29bd8",
   "paperOrder": 17,
   "number": {
@@ -1022,10 +1022,10 @@
         "format": "markdown",
         "blanks": [
           {"id":"reloc-1","marker":"{{blank:reloc-1}}","occurrence":0,"width":"medium"},
-          {"id":"reloc-2","marker":"{{blank:reloc-2}}","occurrence":0,"width":"medium"},
-          {"id":"reloc-3","marker":"{{blank:reloc-3}}","occurrence":0,"width":"medium"},
-          {"id":"reloc-5","marker":"{{blank:reloc-5}}","occurrence":0,"width":"medium"},
-          {"id":"reloc-9","marker":"{{blank:reloc-9}}","occurrence":0,"width":"medium"}
+          {"id":"reloc-2","marker":"{{blank:reloc-2}}","occurrence":0,"width":"medium", "prefix":"0x"},
+          {"id":"reloc-3","marker":"{{blank:reloc-3}}","occurrence":0,"width":"medium", "prefix":"0x"},
+          {"id":"reloc-5","marker":"{{blank:reloc-5}}","occurrence":0,"width":"medium", "prefix":"0x"},
+          {"id":"reloc-9","marker":"{{blank:reloc-9}}","occurrence":0,"width":"medium", "prefix":"0x"}
         ]
       },
       "solution": {
@@ -1041,10 +1041,10 @@
         },
         "blankAnswers": [
           {"blankId":"reloc-1","method":"exact","acceptedAnswers":["0a 00 00 00","0A 00 00 00"],"normalize":{"trimWhitespace":true,"caseSensitive":false}},
-          {"blankId":"reloc-2","method":"exact","acceptedAnswers":["0x2334"],"normalize":{"trimWhitespace":true,"caseSensitive":false}},
-          {"blankId":"reloc-3","method":"exact","acceptedAnswers":["0x2019"],"normalize":{"trimWhitespace":true,"caseSensitive":false}},
-          {"blankId":"reloc-5","method":"exact","acceptedAnswers":["0x1316"],"normalize":{"trimWhitespace":true,"caseSensitive":false}},
-          {"blankId":"reloc-9","method":"exact","acceptedAnswers":["0x1fdc"],"normalize":{"trimWhitespace":true,"caseSensitive":false}}
+          {"blankId":"reloc-2","method":"exact","acceptedAnswers":["0x2334"],"normalize":{"trimWhitespace":true,"caseSensitive":false,"syntax":"hex-integer"}},
+          {"blankId":"reloc-3","method":"exact","acceptedAnswers":["0x2019"],"normalize":{"trimWhitespace":true,"caseSensitive":false,"syntax":"hex-integer"}},
+          {"blankId":"reloc-5","method":"exact","acceptedAnswers":["0x1316"],"normalize":{"trimWhitespace":true,"caseSensitive":false,"syntax":"hex-integer"}},
+          {"blankId":"reloc-9","method":"exact","acceptedAnswers":["0x1fdc"],"normalize":{"trimWhitespace":true,"caseSensitive":false,"syntax":"hex-integer"}}
         ]
       },
       "sources": [

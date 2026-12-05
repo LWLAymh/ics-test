@@ -35,6 +35,7 @@ blockquote { border-left: 3px solid #8495aa; margin-left: 0; padding-left: 12px;
 .paper-blank { display: inline-flex; align-items: baseline; white-space: nowrap; width: 6em; max-width: 100%; min-width: 0; vertical-align: baseline; }
 .paper-blank small { color: #637181; font: 9px Arial, sans-serif; padding-right: 4px; flex-shrink: 0; }
 .paper-blank-line { border-bottom: 1px solid currentColor; flex: 1; min-width: 0; }
+.paper-blank-prefix { flex-shrink: 0; font-family: Consolas, monospace; padding-right: 3px; }
 .paper-blank-choices { font-size: 12px; }
 .paper-answers { break-before: page; margin-top: 36px; }
 mjx-container { max-width: 100%; } mjx-container[display="true"] { overflow-wrap: normal; }

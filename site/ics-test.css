@@ -406,6 +406,7 @@ legend { padding: 0; font-size: 13px; font-weight: 650; }
 .ics-composite-choices { margin-top: 12px; }
 .ics-composite-note { color: var(--text-muted); font-size: 12px; }
 .ics-inline-blank { display: inline-flex; align-items: center; gap: 5px; margin: 3px 4px; vertical-align: middle; }
+.ics-blank-prefix { flex: 0 0 auto; font: 14px/1.5 var(--font-mono); color: var(--text); white-space: nowrap; }
 .ics-blank-number { flex: 0 0 auto; white-space: nowrap; color: var(--text-muted); font: 11px/1 var(--font-ui); }
 .ics-blank-input { width: clamp(90px, 16vw, 170px); max-width: 100%; min-height: 32px; padding: 4px 8px; border: 1px solid var(--border); border-bottom-color: var(--text-muted); border-radius: 3px; background: var(--surface); color: var(--text); font: 14px/1.5 var(--font-mono); }
 .ics-blank-input.missing { border-color: var(--ics-danger); }

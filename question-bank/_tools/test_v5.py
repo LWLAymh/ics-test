@@ -80,6 +80,37 @@ class ContractTests(unittest.TestCase):
         q["stem"]["blanks"] = []
         self.invalid(q)
 
+    def test_hexadecimal_input_contract(self):
+        q = self.example("fill")
+        q["stem"] = {"format": "markdown", "text": "地址 {{blank:x}}", "blanks": [
+            {"id": "x", "marker": "{{blank:x}}", "occurrence": 0, "width": "short", "prefix": "0x"}]}
+        q["solution"].update(grading="blanks", blankAnswers=[{
+            "blankId": "x", "method": "exact", "acceptedAnswers": ["0x0295", "295"],
+            "normalize": {"trimWhitespace": True, "caseSensitive": False, "syntax": "hex-integer"}}])
+        validate_question(q)
+        for bad in ("0x295 00", "0x", "-1", "295+0", "<script>"):
+            invalid = copy.deepcopy(q)
+            invalid["solution"]["blankAnswers"][0]["acceptedAnswers"] = [bad]
+            self.invalid(invalid)
+        invalid = copy.deepcopy(q)
+        invalid["stem"]["text"] = "地址 0x{{blank:x}}"
+        self.invalid(invalid)
+        invalid = copy.deepcopy(q)
+        invalid["stem"]["blanks"][0].pop("prefix")
+        self.invalid(invalid)
+        invalid = copy.deepcopy(q)
+        invalid["solution"]["blankAnswers"][0]["normalize"].pop("syntax")
+        self.invalid(invalid)
+        invalid = copy.deepcopy(q)
+        invalid["solution"]["blankAnswers"][0]["normalize"]["caseSensitive"] = True
+        self.invalid(invalid)
+        repeated = copy.deepcopy(q)
+        repeated["stem"]["text"] += "，再次 {{blank:x}}"
+        repeated["stem"]["blanks"].append({"id": "x", "marker": "{{blank:x}}", "occurrence": 1, "width": "short", "prefix": "0x"})
+        validate_question(repeated)
+        repeated["stem"]["blanks"][1].pop("prefix")
+        self.invalid(repeated)
+
     def test_code_whitespace_normalization_is_explicit_and_bounded(self):
         q = self.example("fill")
         q["stem"] = {"format": "markdown", "text": "{{blank:code}}", "blanks": [

@@ -10,7 +10,7 @@ function content(value) { return pick(value, ['format', 'text']); }
 function stem(value) {
   const result = content(value);
   if (value.blanks) result.blanks = value.blanks.map(blank => {
-    const result = pick(blank, ['id', 'marker', 'occurrence', 'width', 'label']);
+    const result = pick(blank, ['id', 'marker', 'occurrence', 'width', 'label', 'prefix']);
     if (blank.input) result.input = {
       ...pick(blank.input, ['kind', 'multiple', 'exclusiveValues']),
       options: (blank.input.options || []).map(option => pick(option, ['value', 'label'])),
@@ -38,7 +38,7 @@ function answerPart(value) {
   } };
   if (solution.blankAnswers) result.solution.blankAnswers = solution.blankAnswers.map(answer => ({
     ...pick(answer, ['blankId', 'method', 'acceptedAnswers', 'correctValues']),
-    ...(answer.normalize ? { normalize: pick(answer.normalize, ['caseSensitive', 'trimWhitespace']) } : {}),
+    ...(answer.normalize ? { normalize: pick(answer.normalize, ['caseSensitive', 'trimWhitespace', 'syntax']) } : {}),
   }));
   if (value.parts) result.parts = value.parts.map(answerPart);
   return result;

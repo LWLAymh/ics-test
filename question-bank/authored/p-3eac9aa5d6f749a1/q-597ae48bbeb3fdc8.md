@@ -1,18 +1,18 @@
 +++json
 {
-  "schemaVersion":"5", "id":"q-597ae48bbeb3fdc8", "revision":1, "paperId":"p-3eac9aa5d6f749a1", "paperOrder":22,
+  "schemaVersion":"5", "id":"q-597ae48bbeb3fdc8", "revision":2, "paperId":"p-3eac9aa5d6f749a1", "paperOrder":22,
   "number":{"display":"第7讲 7.2","major":{"display":"第7讲","value":"7"},"minor":{"display":"7.2","value":"2"},"parts":[]},
   "classification":{"primaryModuleId":"machine_prog","moduleIds":["machine_prog"],"tags":["struct-alignment","array","pointer"]},
   "type":"fill", "stem":{"format":"markdown","blanks":[
     {"id":"offset","marker":"{{blank:offset}}","occurrence":0,"width":"short","label":"成员 v 的偏移量"},
     {"id":"size","marker":"{{blank:size}}","occurrence":0,"width":"short","label":"sizeof(Rec)"},
-    {"id":"address","marker":"{{blank:address}}","occurrence":0,"width":"medium","label":"a[2].v[1] 的地址"},
+    {"id":"address","marker":"{{blank:address}}","occurrence":0,"width":"medium","label":"a[2].v[1] 的地址", "prefix":"0x"},
     {"id":"result","marker":"{{blank:result}}","occurrence":0,"width":"short","label":"result 的值"}
   ]},
   "solution":{"state":"available","grading":"blanks","blankAnswers":[
     {"blankId":"offset","method":"exact","acceptedAnswers":["4"],"normalize":{"trimWhitespace":true,"caseSensitive":true}},
     {"blankId":"size","method":"exact","acceptedAnswers":["24"],"normalize":{"trimWhitespace":true,"caseSensitive":true}},
-    {"blankId":"address","method":"exact","acceptedAnswers":["0x1038","1038"],"normalize":{"trimWhitespace":true,"caseSensitive":false}},
+    {"blankId":"address","method":"exact","acceptedAnswers":["0x1038","1038"],"normalize":{"trimWhitespace":true,"caseSensitive":false,"syntax":"hex-integer"}},
     {"blankId":"result","method":"exact","acceptedAnswers":["36"],"normalize":{"trimWhitespace":true,"caseSensitive":true}}
   ],"reference":{"format":"markdown"},"provenance":{"origin":"official","crossChecked":null,"attribution":"随卷提供的 v2.0 纯答案 PDF，第5页"}},
   "publication":{"state":"published","basis":"source-import","reviewer":null,"reviewedAt":null,"issues":[]},

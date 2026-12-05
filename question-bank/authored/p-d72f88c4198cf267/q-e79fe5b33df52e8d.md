@@ -2,7 +2,7 @@
 {
   "schemaVersion": "5",
   "id": "q-e79fe5b33df52e8d",
-  "revision": 2,
+  "revision": 3,
   "paperId": "p-d72f88c4198cf267",
   "paperOrder": 14,
   "number": {
@@ -344,19 +344,22 @@
             "id": "stack-12",
             "marker": "{{blank:stack-12}}",
             "occurrence": 0,
-            "width": "medium"
+            "width": "medium",
+            "prefix": "0x"
           },
           {
             "id": "stack-13",
             "marker": "{{blank:stack-13}}",
             "occurrence": 0,
-            "width": "medium"
+            "width": "medium",
+            "prefix": "0x"
           },
           {
             "id": "stack-14",
             "marker": "{{blank:stack-14}}",
             "occurrence": 0,
-            "width": "medium"
+            "width": "medium",
+            "prefix": "0x"
           }
         ]
       },
@@ -381,7 +384,8 @@
             ],
             "normalize": {
               "caseSensitive": false,
-              "trimWhitespace": true
+              "trimWhitespace": true,
+              "syntax": "hex-integer"
             }
           },
           {
@@ -393,7 +397,8 @@
             ],
             "normalize": {
               "caseSensitive": false,
-              "trimWhitespace": true
+              "trimWhitespace": true,
+              "syntax": "hex-integer"
             }
           },
           {
@@ -405,7 +410,8 @@
             ],
             "normalize": {
               "caseSensitive": false,
-              "trimWhitespace": true
+              "trimWhitespace": true,
+              "syntax": "hex-integer"
             }
           }
         ]

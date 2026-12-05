@@ -1,0 +1,1571 @@
+{
+  "reviewedAt": "2026-12-05",
+  "scope": "Explicitly reviewed scalar hexadecimal blanks; Markdown bodies preserved by metadata migration.",
+  "questions": [
+    {
+      "questionId": "q-1d4f3586e8bd5b5c",
+      "blanks": [
+        {
+          "partId": null,
+          "blankId": "b7"
+        }
+      ]
+    },
+    {
+      "questionId": "q-d077d3270d2bb69f",
+      "blanks": [
+        {
+          "partId": null,
+          "blankId": "fraction-hex"
+        }
+      ]
+    },
+    {
+      "questionId": "q-3843863f7e2c5084",
+      "blanks": [
+        {
+          "partId": "q-a71284ceb71900f9",
+          "blankId": "q5-2-page-table-base"
+        },
+        {
+          "partId": "q-a71284ceb71900f9",
+          "blankId": "q5-2-byte-content"
+        }
+      ]
+    },
+    {
+      "questionId": "q-21e8720cfb433665",
+      "blanks": [
+        {
+          "partId": null,
+          "blankId": "rax"
+        }
+      ]
+    },
+    {
+      "questionId": "q-25908478f8bc91e4",
+      "blanks": [
+        {
+          "partId": null,
+          "blankId": "address"
+        }
+      ]
+    },
+    {
+      "questionId": "q-2bf5dfc21d5979d3",
+      "blanks": [
+        {
+          "partId": null,
+          "blankId": "address"
+        }
+      ]
+    },
+    {
+      "questionId": "q-317ba6faaa5757a0",
+      "blanks": [
+        {
+          "partId": null,
+          "blankId": "rsp"
+        },
+        {
+          "partId": null,
+          "blankId": "rcx"
+        }
+      ]
+    },
+    {
+      "questionId": "q-545e969fd78020ac",
+      "blanks": [
+        {
+          "partId": null,
+          "blankId": "a"
+        },
+        {
+          "partId": null,
+          "blankId": "b"
+        }
+      ]
+    },
+    {
+      "questionId": "q-597ae48bbeb3fdc8",
+      "blanks": [
+        {
+          "partId": null,
+          "blankId": "address"
+        }
+      ]
+    },
+    {
+      "questionId": "q-6869d8ba04c0973d",
+      "blanks": [
+        {
+          "partId": null,
+          "blankId": "encoding"
+        }
+      ]
+    },
+    {
+      "questionId": "q-87169ced45da2981",
+      "blanks": [
+        {
+          "partId": null,
+          "blankId": "buffer"
+        },
+        {
+          "partId": null,
+          "blankId": "target"
+        }
+      ]
+    },
+    {
+      "questionId": "q-3469f6f994d8a49f",
+      "blanks": [
+        {
+          "partId": "q-7eb261d90bb14a76",
+          "blankId": "s374"
+        },
+        {
+          "partId": "q-7eb261d90bb14a76",
+          "blankId": "s370"
+        },
+        {
+          "partId": "q-7eb261d90bb14a76",
+          "blankId": "s36c"
+        },
+        {
+          "partId": "q-7eb261d90bb14a76",
+          "blankId": "s368"
+        },
+        {
+          "partId": "q-7eb261d90bb14a76",
+          "blankId": "s364"
+        },
+        {
+          "partId": "q-7eb261d90bb14a76",
+          "blankId": "s360"
+        },
+        {
+          "partId": "q-7eb261d90bb14a76",
+          "blankId": "s35c"
+        },
+        {
+          "partId": "q-7eb261d90bb14a76",
+          "blankId": "s358"
+        },
+        {
+          "partId": "q-7eb261d90bb14a76",
+          "blankId": "s354"
+        },
+        {
+          "partId": "q-7eb261d90bb14a76",
+          "blankId": "s350"
+        },
+        {
+          "partId": "q-7eb261d90bb14a76",
+          "blankId": "s34c"
+        },
+        {
+          "partId": "q-7eb261d90bb14a76",
+          "blankId": "s348"
+        },
+        {
+          "partId": "q-7eb261d90bb14a76",
+          "blankId": "s344"
+        },
+        {
+          "partId": "q-7eb261d90bb14a76",
+          "blankId": "s340"
+        },
+        {
+          "partId": "q-7eb261d90bb14a76",
+          "blankId": "s33c"
+        },
+        {
+          "partId": "q-7eb261d90bb14a76",
+          "blankId": "s338"
+        },
+        {
+          "partId": "q-7eb261d90bb14a76",
+          "blankId": "s334"
+        },
+        {
+          "partId": "q-7eb261d90bb14a76",
+          "blankId": "s330"
+        }
+      ]
+    },
+    {
+      "questionId": "q-766f1527a77ef647",
+      "blanks": [
+        {
+          "partId": null,
+          "blankId": "a0"
+        },
+        {
+          "partId": null,
+          "blankId": "a1"
+        },
+        {
+          "partId": null,
+          "blankId": "a2"
+        },
+        {
+          "partId": null,
+          "blankId": "a3"
+        },
+        {
+          "partId": null,
+          "blankId": "b0"
+        },
+        {
+          "partId": null,
+          "blankId": "c0"
+        },
+        {
+          "partId": null,
+          "blankId": "d0"
+        },
+        {
+          "partId": null,
+          "blankId": "d1"
+        },
+        {
+          "partId": null,
+          "blankId": "d2"
+        },
+        {
+          "partId": null,
+          "blankId": "d3"
+        }
+      ]
+    },
+    {
+      "questionId": "q-bf82915267634dbd",
+      "blanks": [
+        {
+          "partId": null,
+          "blankId": "value-0375-hex"
+        },
+        {
+          "partId": null,
+          "blankId": "value-neg125-hex"
+        }
+      ]
+    },
+    {
+      "questionId": "q-a6a1811b8c984602",
+      "blanks": [
+        {
+          "partId": null,
+          "blankId": "h3"
+        },
+        {
+          "partId": null,
+          "blankId": "h4"
+        },
+        {
+          "partId": null,
+          "blankId": "h5"
+        }
+      ]
+    },
+    {
+      "questionId": "q-117ac6d39884b9ae",
+      "blanks": [
+        {
+          "partId": "q-117ac6d39884b9ae-b",
+          "blankId": "vpn"
+        },
+        {
+          "partId": "q-117ac6d39884b9ae-b",
+          "blankId": "tlbi"
+        },
+        {
+          "partId": "q-117ac6d39884b9ae-b",
+          "blankId": "tlbt"
+        },
+        {
+          "partId": "q-117ac6d39884b9ae-b",
+          "blankId": "ppn"
+        },
+        {
+          "partId": "q-117ac6d39884b9ae-d",
+          "blankId": "co"
+        },
+        {
+          "partId": "q-117ac6d39884b9ae-d",
+          "blankId": "ci"
+        },
+        {
+          "partId": "q-117ac6d39884b9ae-d",
+          "blankId": "ct"
+        },
+        {
+          "partId": "q-117ac6d39884b9ae-d",
+          "blankId": "byte"
+        }
+      ]
+    },
+    {
+      "questionId": "q-1f45a702c4ea1814",
+      "blanks": [
+        {
+          "partId": null,
+          "blankId": "h3"
+        },
+        {
+          "partId": null,
+          "blankId": "h11"
+        },
+        {
+          "partId": null,
+          "blankId": "h20"
+        },
+        {
+          "partId": null,
+          "blankId": "h21"
+        }
+      ]
+    },
+    {
+      "questionId": "q-43ce2610bb3f6245",
+      "blanks": [
+        {
+          "partId": null,
+          "blankId": "vpn"
+        },
+        {
+          "partId": null,
+          "blankId": "ti"
+        },
+        {
+          "partId": null,
+          "blankId": "tt"
+        },
+        {
+          "partId": null,
+          "blankId": "ppn"
+        },
+        {
+          "partId": null,
+          "blankId": "co"
+        },
+        {
+          "partId": null,
+          "blankId": "ci"
+        },
+        {
+          "partId": null,
+          "blankId": "ct"
+        }
+      ]
+    },
+    {
+      "questionId": "q-77b2af49394019df",
+      "blanks": [
+        {
+          "partId": null,
+          "blankId": "vpn"
+        },
+        {
+          "partId": null,
+          "blankId": "ti"
+        },
+        {
+          "partId": null,
+          "blankId": "tt"
+        }
+      ]
+    },
+    {
+      "questionId": "q-85a85b345e99accf",
+      "blanks": [
+        {
+          "partId": null,
+          "blankId": "header1"
+        },
+        {
+          "partId": null,
+          "blankId": "header5"
+        },
+        {
+          "partId": null,
+          "blankId": "header12"
+        },
+        {
+          "partId": null,
+          "blankId": "header13"
+        }
+      ]
+    },
+    {
+      "questionId": "q-cd0265acf56a6fab",
+      "blanks": [
+        {
+          "partId": null,
+          "blankId": "vpn"
+        },
+        {
+          "partId": null,
+          "blankId": "ti"
+        },
+        {
+          "partId": null,
+          "blankId": "tt"
+        },
+        {
+          "partId": null,
+          "blankId": "ppn"
+        },
+        {
+          "partId": null,
+          "blankId": "co"
+        },
+        {
+          "partId": null,
+          "blankId": "ci"
+        },
+        {
+          "partId": null,
+          "blankId": "ct"
+        }
+      ]
+    },
+    {
+      "questionId": "q-25dbe016122b4a0d",
+      "blanks": [
+        {
+          "partId": null,
+          "blankId": "legacy-gap-0"
+        },
+        {
+          "partId": null,
+          "blankId": "legacy-gap-1"
+        },
+        {
+          "partId": null,
+          "blankId": "legacy-gap-2"
+        },
+        {
+          "partId": null,
+          "blankId": "legacy-gap-3"
+        },
+        {
+          "partId": null,
+          "blankId": "legacy-gap-4"
+        },
+        {
+          "partId": null,
+          "blankId": "legacy-gap-5"
+        }
+      ]
+    },
+    {
+      "questionId": "q-d4e4651757c00ee1",
+      "blanks": [
+        {
+          "partId": null,
+          "blankId": "ieee-hex"
+        }
+      ]
+    },
+    {
+      "questionId": "q-c448153415e0dd8d",
+      "blanks": [
+        {
+          "partId": "q-47cb6ca285432b91",
+          "blankId": "legacy-gap-2"
+        },
+        {
+          "partId": "q-47cb6ca285432b91",
+          "blankId": "legacy-gap-4"
+        },
+        {
+          "partId": "q-47cb6ca285432b91",
+          "blankId": "legacy-gap-6"
+        },
+        {
+          "partId": "q-47cb6ca285432b91",
+          "blankId": "legacy-gap-8"
+        },
+        {
+          "partId": "q-47cb6ca285432b91",
+          "blankId": "legacy-gap-10"
+        },
+        {
+          "partId": "q-47cb6ca285432b91",
+          "blankId": "legacy-gap-12"
+        },
+        {
+          "partId": "q-47cb6ca285432b91",
+          "blankId": "legacy-gap-16"
+        }
+      ]
+    },
+    {
+      "questionId": "q-ccb48327a3d8aa1c",
+      "blanks": [
+        {
+          "partId": null,
+          "blankId": "legacy-gap-0"
+        }
+      ]
+    },
+    {
+      "questionId": "q-96576bae25379ede",
+      "blanks": [
+        {
+          "partId": null,
+          "blankId": "reloc-1"
+        },
+        {
+          "partId": null,
+          "blankId": "reloc-2"
+        },
+        {
+          "partId": null,
+          "blankId": "reloc-6"
+        },
+        {
+          "partId": null,
+          "blankId": "reloc-9"
+        }
+      ]
+    },
+    {
+      "questionId": "q-8822d01d9bd945c4",
+      "blanks": [
+        {
+          "partId": null,
+          "blankId": "byte"
+        }
+      ]
+    },
+    {
+      "questionId": "q-ec6d93d31d3e4b20",
+      "blanks": [
+        {
+          "partId": null,
+          "blankId": "absolute"
+        },
+        {
+          "partId": null,
+          "blankId": "relative"
+        }
+      ]
+    },
+    {
+      "questionId": "q-ff636cc799254d87",
+      "blanks": [
+        {
+          "partId": null,
+          "blankId": "stack"
+        },
+        {
+          "partId": null,
+          "blankId": "pc"
+        }
+      ]
+    },
+    {
+      "questionId": "q-873f08e7b04463d8",
+      "blanks": [
+        {
+          "partId": null,
+          "blankId": "slot-4"
+        }
+      ]
+    },
+    {
+      "questionId": "q-492c07fd54f9b065",
+      "blanks": [
+        {
+          "partId": null,
+          "blankId": "physical-address"
+        },
+        {
+          "partId": null,
+          "blankId": "ia32-l1-pte"
+        },
+        {
+          "partId": null,
+          "blankId": "ia32-l2-pte"
+        }
+      ]
+    },
+    {
+      "questionId": "q-69a53f8a7ed107eb",
+      "blanks": [
+        {
+          "partId": null,
+          "blankId": "header-byte"
+        }
+      ]
+    },
+    {
+      "questionId": "q-0600000000000013",
+      "blanks": [
+        {
+          "partId": null,
+          "blankId": "co"
+        },
+        {
+          "partId": null,
+          "blankId": "ci"
+        },
+        {
+          "partId": null,
+          "blankId": "ct"
+        },
+        {
+          "partId": null,
+          "blankId": "byte"
+        }
+      ]
+    },
+    {
+      "questionId": "q-0600000000000014",
+      "blanks": [
+        {
+          "partId": null,
+          "blankId": "co"
+        },
+        {
+          "partId": null,
+          "blankId": "ci"
+        },
+        {
+          "partId": null,
+          "blankId": "ct"
+        }
+      ]
+    },
+    {
+      "questionId": "q-0600000000000015",
+      "blanks": [
+        {
+          "partId": null,
+          "blankId": "co"
+        },
+        {
+          "partId": null,
+          "blankId": "ci"
+        },
+        {
+          "partId": null,
+          "blankId": "ct"
+        }
+      ]
+    },
+    {
+      "questionId": "q-0600000000000016",
+      "blanks": [
+        {
+          "partId": null,
+          "blankId": "addr0"
+        },
+        {
+          "partId": null,
+          "blankId": "addr1"
+        },
+        {
+          "partId": null,
+          "blankId": "addr2"
+        },
+        {
+          "partId": null,
+          "blankId": "addr3"
+        }
+      ]
+    },
+    {
+      "questionId": "q-47b69e3b61cd3a23",
+      "blanks": [
+        {
+          "partId": null,
+          "blankId": "co"
+        },
+        {
+          "partId": null,
+          "blankId": "ci"
+        },
+        {
+          "partId": null,
+          "blankId": "ct"
+        }
+      ]
+    },
+    {
+      "questionId": "q-9b4b302d390c38b5",
+      "blanks": [
+        {
+          "partId": null,
+          "blankId": "f"
+        }
+      ]
+    },
+    {
+      "questionId": "q-ca5f55956d03145c",
+      "blanks": [
+        {
+          "partId": null,
+          "blankId": "co"
+        },
+        {
+          "partId": null,
+          "blankId": "ci"
+        },
+        {
+          "partId": null,
+          "blankId": "ct"
+        },
+        {
+          "partId": null,
+          "blankId": "value"
+        }
+      ]
+    },
+    {
+      "questionId": "q-292ff23f4274929e",
+      "blanks": [
+        {
+          "partId": "q-2d891b9552fe7a60",
+          "blankId": "sqrt-2"
+        },
+        {
+          "partId": "q-2d891b9552fe7a60",
+          "blankId": "sqrt-3"
+        },
+        {
+          "partId": "q-2d891b9552fe7a60",
+          "blankId": "sqrt-5"
+        },
+        {
+          "partId": "q-2d891b9552fe7a60",
+          "blankId": "sqrt-7"
+        },
+        {
+          "partId": "q-2d891b9552fe7a60",
+          "blankId": "sqrt-9"
+        }
+      ]
+    },
+    {
+      "questionId": "q-7c426adae1c5565a",
+      "blanks": [
+        {
+          "partId": null,
+          "blankId": "negative-hex"
+        },
+        {
+          "partId": null,
+          "blankId": "subnormal-hex"
+        }
+      ]
+    },
+    {
+      "questionId": "q-e79fe5b33df52e8d",
+      "blanks": [
+        {
+          "partId": "q-3969dec85485a1a1",
+          "blankId": "stack-12"
+        },
+        {
+          "partId": "q-3969dec85485a1a1",
+          "blankId": "stack-13"
+        },
+        {
+          "partId": "q-3969dec85485a1a1",
+          "blankId": "stack-14"
+        }
+      ]
+    },
+    {
+      "questionId": "q-24321282fb032032",
+      "blanks": [
+        {
+          "partId": null,
+          "blankId": "first-tlb-content"
+        },
+        {
+          "partId": null,
+          "blankId": "first-physical-address"
+        },
+        {
+          "partId": null,
+          "blankId": "second-tlb-content"
+        },
+        {
+          "partId": null,
+          "blankId": "second-pte-address"
+        },
+        {
+          "partId": null,
+          "blankId": "second-physical-address"
+        }
+      ]
+    },
+    {
+      "questionId": "q-f0b0ad5391aaad24",
+      "blanks": [
+        {
+          "partId": "q-906e831c908a1bd5",
+          "blankId": "reloc-2"
+        },
+        {
+          "partId": "q-906e831c908a1bd5",
+          "blankId": "reloc-3"
+        },
+        {
+          "partId": "q-906e831c908a1bd5",
+          "blankId": "reloc-5"
+        },
+        {
+          "partId": "q-906e831c908a1bd5",
+          "blankId": "reloc-9"
+        }
+      ]
+    },
+    {
+      "questionId": "q-4a1c8d2f730e6b90",
+      "blanks": [
+        {
+          "partId": null,
+          "blankId": "val-p"
+        },
+        {
+          "partId": null,
+          "blankId": "pc-final"
+        }
+      ]
+    },
+    {
+      "questionId": "q-6f25c4a8e31d709b",
+      "blanks": [
+        {
+          "partId": null,
+          "blankId": "val-p"
+        },
+        {
+          "partId": null,
+          "blankId": "pc-final"
+        }
+      ]
+    },
+    {
+      "questionId": "q-92d063a7c4be815f",
+      "blanks": [
+        {
+          "partId": null,
+          "blankId": "dest"
+        },
+        {
+          "partId": null,
+          "blankId": "valp"
+        },
+        {
+          "partId": null,
+          "blankId": "pc"
+        }
+      ]
+    },
+    {
+      "questionId": "q-815a59c08c78f7d8",
+      "blanks": [
+        {
+          "partId": null,
+          "blankId": "address"
+        },
+        {
+          "partId": null,
+          "blankId": "value"
+        }
+      ]
+    },
+    {
+      "questionId": "q-c4acdd4ef7f2a722",
+      "blanks": [
+        {
+          "partId": null,
+          "blankId": "relocation-value"
+        }
+      ]
+    },
+    {
+      "questionId": "q-d57b27992fe08d7d",
+      "blanks": [
+        {
+          "partId": null,
+          "blankId": "a"
+        },
+        {
+          "partId": null,
+          "blankId": "b"
+        }
+      ]
+    },
+    {
+      "questionId": "q-c799f2158ed1e841",
+      "blanks": [
+        {
+          "partId": "q-dc2cb1d34ff2b09f",
+          "blankId": "legacy-gap-0"
+        },
+        {
+          "partId": "q-dc2cb1d34ff2b09f",
+          "blankId": "legacy-gap-1"
+        },
+        {
+          "partId": "q-dc2cb1d34ff2b09f",
+          "blankId": "legacy-gap-2"
+        },
+        {
+          "partId": "q-dc2cb1d34ff2b09f",
+          "blankId": "legacy-gap-3"
+        },
+        {
+          "partId": "q-dc2cb1d34ff2b09f",
+          "blankId": "legacy-gap-4"
+        },
+        {
+          "partId": "q-dc2cb1d34ff2b09f",
+          "blankId": "legacy-gap-5"
+        },
+        {
+          "partId": "q-dc2cb1d34ff2b09f",
+          "blankId": "legacy-gap-6"
+        },
+        {
+          "partId": "q-dc2cb1d34ff2b09f",
+          "blankId": "legacy-gap-7"
+        },
+        {
+          "partId": "q-dc2cb1d34ff2b09f",
+          "blankId": "legacy-gap-8"
+        },
+        {
+          "partId": "q-dc2cb1d34ff2b09f",
+          "blankId": "legacy-gap-9"
+        }
+      ]
+    },
+    {
+      "questionId": "q-ddc156550a8238c1",
+      "blanks": [
+        {
+          "partId": "q-ffb00bcb6235a466",
+          "blankId": "stk-ffff0fe4"
+        },
+        {
+          "partId": "q-ffb00bcb6235a466",
+          "blankId": "stk-ffff0fe0"
+        },
+        {
+          "partId": "q-ffb00bcb6235a466",
+          "blankId": "stk-ffff0fcc"
+        },
+        {
+          "partId": "q-ffb00bcb6235a466",
+          "blankId": "stk-ffff0fc8"
+        },
+        {
+          "partId": "q-179b101190044f97",
+          "blankId": "esp-ret"
+        },
+        {
+          "partId": "q-179b101190044f97",
+          "blankId": "ebp-ret"
+        }
+      ]
+    },
+    {
+      "questionId": "q-0d7bc75a367777ab",
+      "blanks": [
+        {
+          "partId": null,
+          "blankId": "addr"
+        }
+      ]
+    },
+    {
+      "questionId": "q-28f1c9a4076bde35",
+      "blanks": [
+        {
+          "partId": null,
+          "blankId": "r1h"
+        },
+        {
+          "partId": null,
+          "blankId": "r2h"
+        },
+        {
+          "partId": null,
+          "blankId": "r3h"
+        },
+        {
+          "partId": null,
+          "blankId": "r4h"
+        },
+        {
+          "partId": null,
+          "blankId": "r5h"
+        }
+      ]
+    },
+    {
+      "questionId": "q-33c2e7a0d1489f56",
+      "blanks": [
+        {
+          "partId": null,
+          "blankId": "r1h"
+        },
+        {
+          "partId": null,
+          "blankId": "r2h"
+        },
+        {
+          "partId": null,
+          "blankId": "r3h"
+        },
+        {
+          "partId": null,
+          "blankId": "r4h"
+        },
+        {
+          "partId": null,
+          "blankId": "r5h"
+        }
+      ]
+    },
+    {
+      "questionId": "q-55312298cd5561c9",
+      "blanks": [
+        {
+          "partId": null,
+          "blankId": "a2"
+        },
+        {
+          "partId": null,
+          "blankId": "b2"
+        },
+        {
+          "partId": null,
+          "blankId": "c2"
+        },
+        {
+          "partId": null,
+          "blankId": "d2"
+        },
+        {
+          "partId": null,
+          "blankId": "e2"
+        },
+        {
+          "partId": null,
+          "blankId": "f2"
+        }
+      ]
+    },
+    {
+      "questionId": "q-5f12f6a45391e7cb",
+      "blanks": [
+        {
+          "partId": null,
+          "blankId": "a"
+        },
+        {
+          "partId": null,
+          "blankId": "b"
+        },
+        {
+          "partId": null,
+          "blankId": "c"
+        },
+        {
+          "partId": null,
+          "blankId": "d"
+        }
+      ]
+    },
+    {
+      "questionId": "q-891259272b9c30b2",
+      "blanks": [
+        {
+          "partId": null,
+          "blankId": "aH"
+        },
+        {
+          "partId": null,
+          "blankId": "bH"
+        },
+        {
+          "partId": null,
+          "blankId": "cH"
+        },
+        {
+          "partId": null,
+          "blankId": "dH"
+        },
+        {
+          "partId": null,
+          "blankId": "eH"
+        }
+      ]
+    },
+    {
+      "questionId": "q-a4f9ce18fd730b62",
+      "blanks": [
+        {
+          "partId": null,
+          "blankId": "andbit"
+        },
+        {
+          "partId": null,
+          "blankId": "andlogic"
+        },
+        {
+          "partId": null,
+          "blankId": "orbit"
+        },
+        {
+          "partId": null,
+          "blankId": "orlogic"
+        },
+        {
+          "partId": null,
+          "blankId": "notor"
+        },
+        {
+          "partId": null,
+          "blankId": "notlogic"
+        },
+        {
+          "partId": null,
+          "blankId": "andnot"
+        },
+        {
+          "partId": null,
+          "blankId": "logicnot"
+        }
+      ]
+    },
+    {
+      "questionId": "q-a8c2f17d390b51e4",
+      "blanks": [
+        {
+          "partId": "q-a8c2f17d390b51e4-B",
+          "blankId": "answer"
+        },
+        {
+          "partId": "q-a8c2f17d390b51e4-D",
+          "blankId": "answer"
+        }
+      ]
+    },
+    {
+      "questionId": "q-a9f71c06b3d5482e",
+      "blanks": [
+        {
+          "partId": "q-a9f71c06b3d5482e-A",
+          "blankId": "a1"
+        },
+        {
+          "partId": "q-a9f71c06b3d5482e-A",
+          "blankId": "a2"
+        },
+        {
+          "partId": "q-a9f71c06b3d5482e-A",
+          "blankId": "b1"
+        },
+        {
+          "partId": "q-a9f71c06b3d5482e-A",
+          "blankId": "b2"
+        },
+        {
+          "partId": "q-a9f71c06b3d5482e-A",
+          "blankId": "c1"
+        },
+        {
+          "partId": "q-a9f71c06b3d5482e-A",
+          "blankId": "c2"
+        },
+        {
+          "partId": "q-a9f71c06b3d5482e-A",
+          "blankId": "d1"
+        },
+        {
+          "partId": "q-a9f71c06b3d5482e-A",
+          "blankId": "d2"
+        }
+      ]
+    },
+    {
+      "questionId": "q-cc914b78fe5d3206",
+      "blanks": [
+        {
+          "partId": null,
+          "blankId": "r19h"
+        },
+        {
+          "partId": null,
+          "blankId": "r14h"
+        },
+        {
+          "partId": null,
+          "blankId": "r17h"
+        },
+        {
+          "partId": null,
+          "blankId": "r5h"
+        }
+      ]
+    },
+    {
+      "questionId": "q-ef31a28c64d79b05",
+      "blanks": [
+        {
+          "partId": null,
+          "blankId": "c3lh"
+        },
+        {
+          "partId": null,
+          "blankId": "c3qh"
+        },
+        {
+          "partId": null,
+          "blankId": "c3ah"
+        },
+        {
+          "partId": null,
+          "blankId": "h75lh"
+        },
+        {
+          "partId": null,
+          "blankId": "h75qh"
+        },
+        {
+          "partId": null,
+          "blankId": "h75ah"
+        },
+        {
+          "partId": null,
+          "blankId": "h87lh"
+        },
+        {
+          "partId": null,
+          "blankId": "h87qh"
+        },
+        {
+          "partId": null,
+          "blankId": "h87ah"
+        },
+        {
+          "partId": null,
+          "blankId": "h66lh"
+        },
+        {
+          "partId": null,
+          "blankId": "h66qh"
+        },
+        {
+          "partId": null,
+          "blankId": "h66ah"
+        }
+      ]
+    },
+    {
+      "questionId": "q-0300000000000015",
+      "blanks": [
+        {
+          "partId": null,
+          "blankId": "a"
+        },
+        {
+          "partId": null,
+          "blankId": "b"
+        },
+        {
+          "partId": null,
+          "blankId": "c-ja"
+        },
+        {
+          "partId": null,
+          "blankId": "c-pop"
+        },
+        {
+          "partId": null,
+          "blankId": "d"
+        }
+      ]
+    },
+    {
+      "questionId": "q-0300000000000046",
+      "blanks": [
+        {
+          "partId": "q-0300000000000046-C",
+          "blankId": "ret"
+        }
+      ]
+    },
+    {
+      "questionId": "q-7c3a0e945bd1682f",
+      "blanks": [
+        {
+          "partId": null,
+          "blankId": "f1pc"
+        },
+        {
+          "partId": null,
+          "blankId": "f1sp"
+        },
+        {
+          "partId": null,
+          "blankId": "f1top"
+        },
+        {
+          "partId": null,
+          "blankId": "f2pc"
+        },
+        {
+          "partId": null,
+          "blankId": "f2sp"
+        },
+        {
+          "partId": null,
+          "blankId": "f2top"
+        },
+        {
+          "partId": null,
+          "blankId": "f3pc"
+        },
+        {
+          "partId": null,
+          "blankId": "f3sp"
+        },
+        {
+          "partId": null,
+          "blankId": "f3top"
+        },
+        {
+          "partId": null,
+          "blankId": "l1pc"
+        },
+        {
+          "partId": null,
+          "blankId": "l1sp"
+        },
+        {
+          "partId": null,
+          "blankId": "l1top"
+        },
+        {
+          "partId": null,
+          "blankId": "l2pc"
+        },
+        {
+          "partId": null,
+          "blankId": "l2sp"
+        },
+        {
+          "partId": null,
+          "blankId": "l2top"
+        },
+        {
+          "partId": null,
+          "blankId": "l3pc"
+        },
+        {
+          "partId": null,
+          "blankId": "l3sp"
+        },
+        {
+          "partId": null,
+          "blankId": "l3top"
+        },
+        {
+          "partId": null,
+          "blankId": "f4pc"
+        },
+        {
+          "partId": null,
+          "blankId": "f4sp"
+        },
+        {
+          "partId": null,
+          "blankId": "f4top"
+        },
+        {
+          "partId": null,
+          "blankId": "m2pc"
+        },
+        {
+          "partId": null,
+          "blankId": "m2sp"
+        }
+      ]
+    },
+    {
+      "questionId": "q-0db09198d5c9f64c",
+      "blanks": [
+        {
+          "partId": null,
+          "blankId": "reloc-1"
+        },
+        {
+          "partId": null,
+          "blankId": "reloc-3"
+        },
+        {
+          "partId": null,
+          "blankId": "reloc-4"
+        },
+        {
+          "partId": null,
+          "blankId": "reloc-9"
+        },
+        {
+          "partId": null,
+          "blankId": "reloc-11"
+        }
+      ]
+    },
+    {
+      "questionId": "q-3def6f4fcf70faae",
+      "blanks": [
+        {
+          "partId": null,
+          "blankId": "q1-b-hex"
+        },
+        {
+          "partId": null,
+          "blankId": "q1-and"
+        },
+        {
+          "partId": null,
+          "blankId": "q1-not"
+        }
+      ]
+    },
+    {
+      "questionId": "q-6cf7fdea35ca7215",
+      "blanks": [
+        {
+          "partId": null,
+          "blankId": "q23-word-0"
+        },
+        {
+          "partId": null,
+          "blankId": "q23-word-1"
+        }
+      ]
+    },
+    {
+      "questionId": "q-70a59d239438b38a",
+      "blanks": [
+        {
+          "partId": null,
+          "blankId": "q9-address-1"
+        },
+        {
+          "partId": null,
+          "blankId": "q9-address-2"
+        }
+      ]
+    },
+    {
+      "questionId": "q-72523787bc625042",
+      "blanks": [
+        {
+          "partId": null,
+          "blankId": "q4-infinity"
+        }
+      ]
+    },
+    {
+      "questionId": "q-c43f907076bd5a56",
+      "blanks": [
+        {
+          "partId": null,
+          "blankId": "q3-first-byte"
+        }
+      ]
+    },
+    {
+      "questionId": "q-dbff5f97713c99d7",
+      "blanks": [
+        {
+          "partId": "q-d88a44aeb2ce10d9",
+          "blankId": "q16-rsp-after-call"
+        },
+        {
+          "partId": "q-d88a44aeb2ce10d9",
+          "blankId": "q16-return-address"
+        },
+        {
+          "partId": "q-d88a44aeb2ce10d9",
+          "blankId": "q16-rsp-after-ret"
+        }
+      ]
+    },
+    {
+      "questionId": "q-5a39736ee882403b",
+      "blanks": [
+        {
+          "partId": null,
+          "blankId": "negative-three-over-256"
+        }
+      ]
+    },
+    {
+      "questionId": "q-9270f741d613d9a2",
+      "blanks": [
+        {
+          "partId": "q-df98089e83ddf0c0",
+          "blankId": "q3-5-displacement"
+        },
+        {
+          "partId": "q-df98089e83ddf0c0",
+          "blankId": "q3-6-branch-target"
+        },
+        {
+          "partId": "q-df98089e83ddf0c0",
+          "blankId": "q3-8-branch-target"
+        },
+        {
+          "partId": "q-454a1151ce796abd",
+          "blankId": "q3-11"
+        },
+        {
+          "partId": "q-454a1151ce796abd",
+          "blankId": "q3-12"
+        },
+        {
+          "partId": "q-454a1151ce796abd",
+          "blankId": "q3-13"
+        },
+        {
+          "partId": "q-454a1151ce796abd",
+          "blankId": "q3-14"
+        }
+      ]
+    },
+    {
+      "questionId": "q-b0ef359a9e930155",
+      "blanks": [
+        {
+          "partId": "q-793aaab0d5e579d8",
+          "blankId": "q6-7-hex"
+        }
+      ]
+    },
+    {
+      "questionId": "q-beb1170e1a0ed2fe",
+      "blanks": [
+        {
+          "partId": null,
+          "blankId": "hex-value"
+        }
+      ]
+    }
+  ]
+}

@@ -13,6 +13,8 @@ test('all published MCP projections preserve Markdown, isolate answers, resolve 
     assert.equal(projected.stem.text, source.stem.text);
     assert.equal(answer.solution.reference.text, source.solution.reference.text);
     assert.equal(projected.type, source.type);
+    for (let i = 0; i < (source.stem.blanks || []).length; i++) assert.equal(projected.stem.blanks[i].prefix, source.stem.blanks[i].prefix);
+    for (let i = 0; i < (source.solution.blankAnswers || []).length; i++) assert.deepEqual(answer.solution.blankAnswers[i].normalize, source.solution.blankAnswers[i].normalize);
     for (let i = 0; i < (source.options || []).length; i++) assert.equal(projected.options[i].content.text, source.options[i].content.text);
     for (let i = 0; i < (source.parts || []).length; i++) compare(source.parts[i], projected.parts[i], answer.parts[i]);
   }

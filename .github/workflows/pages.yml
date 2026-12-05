@@ -60,6 +60,7 @@ jobs:
           node tests/browser-prompt-images.cjs
           node tests/browser-community.cjs
           node tests/browser-reveal.cjs
+          node tests/browser-hex-inputs.cjs
           node tests/browser-favorites.cjs
           node tests/browser-layout.cjs
           node tests/browser-math-authoring.cjs

@@ -2,7 +2,7 @@
 {
   "schemaVersion": "5",
   "id": "q-ccb48327a3d8aa1c",
-  "revision": 3,
+  "revision": 4,
   "paperId": "p-7016510094998ec2",
   "paperOrder": 10,
   "number": {
@@ -53,7 +53,8 @@
         "id": "legacy-gap-0",
         "marker": "{{blank:legacy-gap-0}}",
         "occurrence": 0,
-        "width": "medium"
+        "width": "medium",
+        "prefix": "0x"
       }
     ]
   },
@@ -71,7 +72,7 @@
     "blankAnswers": [
       {
         "blankId": "legacy-gap-0",
-        "method": "exact", "acceptedAnswers":["0x295","295"], "normalize":{"caseSensitive":false,"trimWhitespace":true}
+        "method": "exact", "acceptedAnswers":["0x295","295"], "normalize":{"caseSensitive":false,"trimWhitespace":true,"syntax":"hex-integer"}
       }
     ]
   }

@@ -315,6 +315,7 @@
           "type": "string"
         },
         "input": { "$ref": "#/$defs/blankInput" },
+        "prefix": { "const": "0x", "description": "Explicit scalar hexadecimal input; 0x is printed outside the field." },
         "width": {
           "enum": [
             "short",
@@ -548,8 +549,8 @@
               "type": "boolean"
             },
             "syntax": {
-              "enum": ["c-tokens", "att-operand", "att-instruction"],
-              "description": "Opt-in lexical whitespace comparison for reviewed code fragments; absent means literal exact matching."
+              "enum": ["c-tokens", "att-operand", "att-instruction", "hex-integer"],
+              "description": "Explicit reviewed code-token or scalar hexadecimal comparison; absent means literal exact matching."
             }
           },
           "allOf": [
@@ -560,6 +561,10 @@
             {
               "if": { "properties": { "syntax": { "const": "c-tokens" } }, "required": ["syntax"] },
               "then": { "properties": { "caseSensitive": { "const": true } } }
+            },
+            {
+              "if": { "properties": { "syntax": { "const": "hex-integer" } }, "required": ["syntax"] },
+              "then": { "properties": { "caseSensitive": { "const": false } } }
             }
           ]
         }

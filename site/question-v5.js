@@ -116,6 +116,15 @@
     return tokens === null ? null : JSON.stringify(tokens);
   }
 
+  // Explicit scalar hexadecimal format only. Compare digit strings so large
+  // addresses never lose precision; this does not evaluate expressions or bytes.
+  function normalizeHexInteger(value) {
+    if (typeof value !== 'string' || value.length > 4096) return null;
+    const text = value.trim();
+    if (!/^(?:0x)?[0-9a-f]+$/i.test(text)) return null;
+    return text.replace(/^0x/i, '').replace(/^0+(?=[0-9a-f])/i, '').toLowerCase();
+  }
+
   function gradeBlank(value, rule) {
     if (!rule || (rule.method !== 'exact' && rule.method !== 'selection')) return null;
     if (rule.method === 'selection') {
@@ -132,6 +141,10 @@
       return result;
     }
     if (value == null || Array.isArray(value)) return false;
+    if (rule.normalize.syntax === 'hex-integer') {
+      const actual = normalizeHexInteger(String(value));
+      return actual !== null && rule.acceptedAnswers.some(function (accepted) { return normalizeHexInteger(accepted) === actual; });
+    }
     if (rule.normalize.syntax) {
       const actual = normalizeCodeAnswer(String(value), rule.normalize);
       return actual !== null && rule.acceptedAnswers.some(function (accepted) {
@@ -151,7 +164,10 @@
 
   function blankReferenceText(rule, blank) {
     if (!rule) return null;
-    if (rule.method === 'exact') return rule.acceptedAnswers[0] ?? null;
+    if (rule.method === 'exact') {
+      const answer = rule.acceptedAnswers[0] ?? null;
+      return answer !== null && blank?.prefix === '0x' ? answer.trim().replace(/^0x/i, '') : answer;
+    }
     if (rule.method === 'selection' && blank && blank.input) {
       return rule.correctValues.map(function (value) {
         const option = blank.input.options.find(function (item) { return item.value === value; });
@@ -164,5 +180,5 @@
 
   return { VERSION: VERSION, EXAM_LABELS: EXAM_LABELS, assertVersion: assertVersion, paperCollection: paperCollection,
     blankSpans: blankSpans, gradeChoice: gradeChoice, gradeBlank: gradeBlank, gradeBlanks: gradeBlanks,
-    blankReferenceText: blankReferenceText };
+    blankReferenceText: blankReferenceText, normalizeHexInteger: normalizeHexInteger };
 }));

@@ -2,7 +2,7 @@
 {
   "schemaVersion": "5",
   "id": "q-6cf7fdea35ca7215",
-  "revision": 1,
+  "revision": 2,
   "paperId": "p-febcfbeee0f364b2",
   "paperOrder": 23,
   "number": {
@@ -53,13 +53,15 @@
         "id": "q23-word-0",
         "marker": "{{blank:q23-word-0}}",
         "occurrence": 0,
-        "width": "medium"
+        "width": "medium",
+        "prefix": "0x"
       },
       {
         "id": "q23-word-1",
         "marker": "{{blank:q23-word-1}}",
         "occurrence": 0,
-        "width": "medium"
+        "width": "medium",
+        "prefix": "0x"
       }
     ]
   },
@@ -84,7 +86,8 @@
         ],
         "normalize": {
           "caseSensitive": false,
-          "trimWhitespace": true
+          "trimWhitespace": true,
+          "syntax": "hex-integer"
         }
       },
       {
@@ -96,7 +99,8 @@
         ],
         "normalize": {
           "caseSensitive": false,
-          "trimWhitespace": true
+          "trimWhitespace": true,
+          "syntax": "hex-integer"
         }
       }
     ]

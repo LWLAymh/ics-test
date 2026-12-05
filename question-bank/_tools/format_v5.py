@@ -210,19 +210,37 @@ def validate_response(node):
         if len(answers) != len(set(answers)) or set(answers) != bindings:
             raise ValueError("blank answer IDs must match all declared blanks exactly")
     inputs = {}
+    prefixes = {}
     for blank in stem.get("blanks", []):
         widget = blank.get("input")
         if blank["id"] in inputs and inputs[blank["id"]] != widget:
             raise ValueError("repeated blank must use identical input configuration")
         inputs[blank["id"]] = widget
+        if blank["id"] in prefixes and prefixes[blank["id"]] != blank.get("prefix"):
+            raise ValueError("repeated blank must use identical prefix")
+        prefixes[blank["id"]] = blank.get("prefix")
+        if blank.get("prefix"):
+            if widget:
+                raise ValueError("hexadecimal prefix requires a text input")
         if widget:
             values = [option["value"] for option in widget["options"]]
             if len(values) != len(set(values)):
                 raise ValueError("duplicate blank option values")
             if not set(widget.get("exclusiveValues", [])) <= set(values):
                 raise ValueError("exclusive blank value references missing option")
+    for start, end, blank in blank_spans(stem):
+        if blank.get("prefix") and re.search(r"0[xX]$", stem["text"][:start]):
+            raise ValueError("hexadecimal prefix must not be repeated in the stem")
     for rule in solution.get("blankAnswers", []):
         widget = inputs.get(rule["blankId"])
+        hex_rule = rule.get("normalize", {}).get("syntax") == "hex-integer"
+        if hex_rule:
+            if prefixes.get(rule["blankId"]) != "0x" or widget:
+                raise ValueError("hex-integer rule requires an explicit 0x text-input prefix")
+            if any(len(a) > 4096 or not re.fullmatch(r"(?:0[xX])?[0-9a-fA-F]+", a.strip()) for a in rule["acceptedAnswers"]):
+                raise ValueError("hex-integer accepts only scalar hexadecimal keys")
+        elif prefixes.get(rule["blankId"]) and rule["method"] != "self":
+            raise ValueError("0x prefix requires hex-integer or self grading")
         if rule["method"] == "selection":
             if not widget:
                 raise ValueError("selection rule requires explicit select input")

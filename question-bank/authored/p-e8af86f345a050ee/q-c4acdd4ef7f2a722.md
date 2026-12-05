@@ -1,10 +1,10 @@
 +++json
 {
-  "schemaVersion":"5","id":"q-c4acdd4ef7f2a722","revision":1,"paperId":"p-e8af86f345a050ee","paperOrder":5,
+  "schemaVersion":"5","id":"q-c4acdd4ef7f2a722","revision":2,"paperId":"p-e8af86f345a050ee","paperOrder":5,
   "number":{"display":"7.5","major":{"display":"第 7 章","value":"7"},"minor":{"display":"7.5","value":"5"},"parts":[]},
   "classification":{"primaryModuleId":"compilation_linking","moduleIds":["compilation_linking"],"tags":["csapp","practice","chapter-7"]},
-  "type":"fill","stem":{"format":"markdown","blanks":[{"id":"relocation-value","marker":"{{blank:relocation-value}}","occurrence":0,"width":"short"}]},
-  "solution":{"state":"available","grading":"blanks","blankAnswers":[{"blankId":"relocation-value","method":"exact","acceptedAnswers":["0xa"],"normalize":{"trimWhitespace":true,"caseSensitive":false}}],"reference":{"format":"markdown"},"provenance":{"origin":"unknown","crossChecked":false,"note":"答案据来源仓库《练习题答案.md》；未独立交叉复核。"}},
+  "type":"fill","stem":{"format":"markdown","blanks":[{"id":"relocation-value","marker":"{{blank:relocation-value}}","occurrence":0,"width":"short", "prefix":"0x"}]},
+  "solution":{"state":"available","grading":"blanks","blankAnswers":[{"blankId":"relocation-value","method":"exact","acceptedAnswers":["0xa"],"normalize":{"trimWhitespace":true,"caseSensitive":false,"syntax":"hex-integer"}}],"reference":{"format":"markdown"},"provenance":{"origin":"unknown","crossChecked":false,"note":"答案据来源仓库《练习题答案.md》；未独立交叉复核。"}},
   "publication":{"state":"published","basis":"source-import","reviewer":null,"reviewedAt":null,"issues":[]},
   "sources":[{"document":"https://github.com/SunnyMaria/csapp-zh-markdown/blob/7fe0d4f79d65ba63cc3c8723c24d2d2e99b84c66/第07章-链接/chapter.md#L920-L941","provenance":"rewritten"},{"document":"https://github.com/SunnyMaria/csapp-zh-markdown/blob/7fe0d4f79d65ba63cc3c8723c24d2d2e99b84c66/第07章-链接/练习题答案.md#L70-L103","provenance":"reflow"}]
 }
