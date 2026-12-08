@@ -68810,7 +68810,7 @@
     {
       "schemaVersion": "5",
       "id": "q-0a47c74a88ca5ef6",
-      "revision": 1,
+      "revision": 2,
       "paperId": "p-9c11139ca386240d",
       "paperOrder": 26,
       "number": {
@@ -68856,7 +68856,7 @@
       "type": "single-choice",
       "stem": {
         "format": "markdown",
-        "text": "26. （2分）在ArchLab Part B中，我们需要在SEQ架构的基础上实现iopq指令。该\n指令的定义如下：iopq V, rB：计算rB op V，并将结果存入寄存器`rB`。下面是\nSEQ架构中的部分HCL-rs定义，其中哪些位置需要添加IOPQ？\n```\nu8 srcA = [\n    icode in { CMOVX, RMMOVQ, OPQ, PUSHQ  } : ialign.rA;  // (1)\n    icode in { POPQ, RET } : RSP;\n    true : RNONE;\n];\nu8 dstE = [\n    icode in { CMOVX } && cnd : ialign.rB;\n    icode in { IRMOVQ, OPQ } : ialign.rB;                   // (2)\n    icode in { PUSHQ, POPQ, CALL, RET } : RSP;\n    true : RNONE;\n];\nu64 aluA = [\n    icode in { CMOVX, OPQ } : reg_read.valA;               // (3)\n    icode in { IRMOVQ, RMMOVQ, MRMOVQ } : ialign.valC;   // (4)\n    icode in { CALL, PUSHQ } : NEG_8;\n    icode in { RET, POPQ } : 8;\n];\nu8 alufun = [\n    icode == OPQ : ifun;                                        // (5)\n    true : ADD;\n];\n```"
+        "text": "26. （2分）在ArchLab Part B中，我们需要在SEQ架构的基础上实现iopq指令。该\n指令的定义如下：`iopq V, rB`：计算 `rB op V`，并将结果存入寄存器 `rB`。下面是\nSEQ架构中的部分HCL-rs定义，其中哪些位置需要添加IOPQ？\n```text\nu8 srcA = [\n    icode in { CMOVX, RMMOVQ, OPQ, PUSHQ  } : ialign.rA;  // (1)\n    icode in { POPQ, RET } : RSP;\n    true : RNONE;\n];\nu8 dstE = [\n    icode in { CMOVX } && cnd : ialign.rB;\n    icode in { IRMOVQ, OPQ } : ialign.rB;                   // (2)\n    icode in { PUSHQ, POPQ, CALL, RET } : RSP;\n    true : RNONE;\n];\nu64 aluA = [\n    icode in { CMOVX, OPQ } : reg_read.valA;               // (3)\n    icode in { IRMOVQ, RMMOVQ, MRMOVQ } : ialign.valC;   // (4)\n    icode in { CALL, PUSHQ } : NEG_8;\n    icode in { RET, POPQ } : 8;\n];\nu8 alufun = [\n    icode == OPQ : ifun;                                        // (5)\n    true : ADD;\n];\n```"
       },
       "solution": {
         "state": "available",
@@ -69206,7 +69206,7 @@
     {
       "schemaVersion": "5",
       "id": "q-1d0faf42a8c296cf",
-      "revision": 1,
+      "revision": 2,
       "paperId": "p-9c11139ca386240d",
       "paperOrder": 5,
       "number": {
@@ -69252,14 +69252,14 @@
       "type": "single-choice",
       "stem": {
         "format": "markdown",
-        "text": "5.  （2分）使用 ssh-keygen 命令可以生成用于 SSH 登录的密钥。该命令通常生成两\n个文件：公钥 `key.pub` 和私钥 `key`。这两个文件应存放在："
+        "text": "5.（2分）在本机使用 `ssh-keygen` 生成公钥 `key.pub` 和私钥 `key` 后，要配置从本机到远程服务器的 SSH 公钥认证。假设服务器尚未配置该公钥，以下哪种密钥部署方式正确？"
       },
       "solution": {
         "state": "available",
         "grading": "choice",
         "reference": {
           "format": "markdown",
-          "text": "答案：C\n\n解析：私钥 `key` 必须只留在本地，公钥 `key.pub` 的内容要追加到服务器的 ~/.ssh/authorized_keys 供服务器验证身份；私钥上传等于把身份交出去。故选 C。\n\n> ⚠️ 原卷及配套材料均无官方答案；本题由 AI 推导（deepseek v4.1 flash · 大肥鱼小姐），未与官方答案核对。"
+          "text": "答案：C\n\n解析：应在服务器配置对应公钥，例如将其内容追加到远端用户的 `~/.ssh/authorized_keys`；本机使用私钥完成认证，无需把私钥上传到被登录服务器，故选 C。公钥文件本身也可以继续保留在本机，不要求上传后删除。\n\n`ssh-keygen` 刚生成密钥时，两个文件默认都位于本机；这与之后的公钥认证部署是两回事。原题只问“存放在”容易混淆这两个阶段，网页已明确询问服务器尚未获得公钥时的认证配置。\n\n> ⚠️ 原卷及配套材料均无官方答案；本题由 AI 推导（deepseek v4.1 flash · 大肥鱼小姐），未与官方答案核对。"
         },
         "provenance": {
           "origin": "ai-derived",
@@ -69276,7 +69276,7 @@
           "id": "A",
           "content": {
             "format": "markdown",
-            "text": "公钥留存在本地；私钥留存在本地"
+            "text": "公钥只留在本机，不在服务器配置；私钥留在本机"
           }
         },
         {
@@ -69602,7 +69602,7 @@
     {
       "schemaVersion": "5",
       "id": "q-23de3bd6db6e2bd9",
-      "revision": 3,
+      "revision": 4,
       "paperId": "p-9c11139ca386240d",
       "paperOrder": 13,
       "number": {
@@ -69648,7 +69648,7 @@
       "type": "single-choice",
       "stem": {
         "format": "markdown",
-        "text": "13. （2分）下面给出了`float_half`函数的代码，该函数给出单精度浮点数`f`的一半（即\n\n0.5 * f）的位模式。下面哪一个选项正确给出了(1)和(2)处应当填写的值？\n```\n/*\n * float_half - Return bit-level equivalent of expression 0.5*f for\n *   floating point argument f.\n *   Both the argument and result are passed as unsigned int's, but\n *   they are to be interpreted as the bit-level representation of\n *   single-precision floating point values.\n *   When argument is NaN, return argument\n*/\nunsigned float_half(unsigned uf) {\n  unsigned sign = uf >> 31;\n  unsigned exp = (uf >> 23) & 0xFF;\n  unsigned frac = uf & 0x7FFFFF;\n  /* Only roundup case will be when rounding to even */\n  unsigned roundup = (frac & 0x3) == 3;\n  if (exp == 0) {\n    /* Denormalized. Must halve fraction */\n    frac = (frac >> 1) + roundup;\n  } else if (exp < 0xFF) {\n    /* Normalized. Decrease exponent */\n    exp--;\n    if (exp == 0) {\n      /* Denormalize adding back leading one */\n      frac = (frac >> 1) + roundup + _____(1)_____;\n    }\n  }\n  /* NaN Infinity do not require any changes */\n  return (sign << 31) | (exp << _____(2)_____) | frac;\n}\n```"
+        "text": "13.（2分）下面给出了 `float_half` 函数的代码，该函数给出单精度浮点数 `f` 的一半（即 `0.5 * f`）的位模式。下面哪一个选项正确给出了 (1) 和 (2) 处应当填写的值？\n\n```c\n/*\n * float_half - Return bit-level equivalent of expression 0.5*f for\n *   floating point argument f.\n *   Both the argument and result are passed as unsigned int's, but\n *   they are to be interpreted as the bit-level representation of\n *   single-precision floating point values.\n *   When argument is NaN, return argument\n*/\nunsigned float_half(unsigned uf) {\n  unsigned sign = uf >> 31;\n  unsigned exp = (uf >> 23) & 0xFF;\n  unsigned frac = uf & 0x7FFFFF;\n  /* Only roundup case will be when rounding to even */\n  unsigned roundup = (frac & 0x3) == 3;\n  if (exp == 0) {\n    /* Denormalized. Must halve fraction */\n    frac = (frac >> 1) + roundup;\n  } else if (exp < 0xFF) {\n    /* Normalized. Decrease exponent */\n    exp--;\n    if (exp == 0) {\n      /* Denormalize adding back leading one */\n      frac = (frac >> 1) + roundup + _____(1)_____;\n    }\n  }\n  /* NaN Infinity do not require any changes */\n  return (sign << 31) | (exp << _____(2)_____) | frac;\n}\n```"
       },
       "solution": {
         "state": "available",
@@ -69800,7 +69800,7 @@
     {
       "schemaVersion": "5",
       "id": "q-341c76bbc255a947",
-      "revision": 2,
+      "revision": 3,
       "paperId": "p-9c11139ca386240d",
       "paperOrder": 22,
       "number": {
@@ -69853,7 +69853,7 @@
         "grading": "choice",
         "reference": {
           "format": "markdown",
-          "text": "答案：A\n\n解析：三个 target 的溢出点都在 getbuf / getbuf_withcanary 的栈帧里（Gets 不做边界检查），故 A 对。writeup 里并没有 `nop sled` 攻击（B 错）；`rtarget`、starget 既做了栈地址随机化又把栈设为不可执行（C 错）；金丝雀只出现在 starget 的 getbuf_withcanary 中，而必须用 ROP 的原因是栈不可执行，与金丝雀无关（D 错）。\n\n> ⚠️ 原卷及配套材料均无官方答案；本题由 AI 推导（deepseek v4.1 flash · 大肥鱼小姐），未与官方答案核对。"
+          "text": "答案：A\n\n解析：课程要求利用的输入溢出点在 `getbuf` 或 `getbuf_withcanary` 读取输入的栈缓冲区中，A 正确。这不等于声称目标程序里绝无其他潜在漏洞。\n\n课程指定的解法是代码注入与 ROP，未要求 NOP sled，B 不符合本实验任务。writeup 明确说明 `rtarget` 使用栈随机化和不可执行栈，仅此就足以否定 C 对三个目标的笼统断言。D 混淆了不同防护：不可执行栈阻止从栈执行注入指令，金丝雀用于检测越界写对其值的破坏；单凭“有金丝雀”不能推出“栈不可执行”或“必须使用 ROP”。本课程 `starget` 要求在带金丝雀的变体中实现 ROP，并不改变这一区别。\n\n> ⚠️ 原卷及配套材料均无官方答案；本题由 AI 推导（deepseek v4.1 flash · 大肥鱼小姐），未与官方答案核对。"
         },
         "provenance": {
           "origin": "ai-derived",
@@ -69998,7 +69998,7 @@
     {
       "schemaVersion": "5",
       "id": "q-3bcc0cbc2e2f23b2",
-      "revision": 1,
+      "revision": 2,
       "paperId": "p-9c11139ca386240d",
       "paperOrder": 29,
       "number": {
@@ -70051,7 +70051,7 @@
         "grading": "choice",
         "reference": {
           "format": "markdown",
-          "text": "答案：D\n\n解析：评分 `c = cpe + 2*ac` 中 `ac` 的权重是 `cpe` 的两倍，而且 `cpe` 与架构设计直接相关（停顿、转发都由 HCL 决定），所以 A、B 都错；`cpe` 与 `ac` 也不互相独立——例如把流水线切得更细能缩短每级关键路径（降 `ac`），却会带来更多冒险与气泡（升 `cpe`），故 C 错、D 对。\n\n> ⚠️ 原卷及配套材料均无官方答案；本题由 AI 推导（deepseek v4.1 flash · 大肥鱼小姐），未与官方答案核对。"
+          "text": "答案：D\n\n解析：D 说的是一种可能的权衡：细分流水线可缩短每级组合逻辑的关键路径、降低 `ac`，但更多流水级也可能增大冒险或分支恢复开销，使 `cpe` 上升；并非任意加一级都必然降低 `ac`。\n\n应比较一次改动带来的总变化 `Δc = Δcpe + 2 * Δac`，不能仅凭系数 2 就认定总应先优化 `ac`。例如减少 5 个单位的 `cpe` 比减少 1 个单位的 `ac` 更有利。A 错在断言 `cpe` 不依赖架构；B 无条件指定优化优先级，也把模拟器执行、调试所需的实际时间与被模拟 CPU 的关键路径指标混为一谈；C 错在认为两个指标互不影响。因此选 D。\n\n> ⚠️ 原卷及配套材料均无官方答案；本题由 AI 推导（deepseek v4.1 flash · 大肥鱼小姐），未与官方答案核对。"
         },
         "provenance": {
           "origin": "ai-derived",
@@ -70592,7 +70592,7 @@
     {
       "schemaVersion": "5",
       "id": "q-5e2b5c6f170c5ce6",
-      "revision": 1,
+      "revision": 2,
       "paperId": "p-9c11139ca386240d",
       "paperOrder": 49,
       "number": {
@@ -70638,14 +70638,14 @@
       "type": "multiple-choice",
       "stem": {
         "format": "markdown",
-        "text": "49. （2分）用个人笔记本连接北大无线网，可能获得的IP地址是10.7.74.125，这个\nIP地址属于："
+        "text": "49.（2分，多选）用个人笔记本连接北大无线网，可能获得的 IP 地址是 `10.7.74.125`。以下哪些分类适用于这个地址？选择所有正确选项。"
       },
       "solution": {
         "state": "available",
         "grading": "choice",
         "reference": {
           "format": "markdown",
-          "text": "答案：A、D。\n\n解析：10.7.74.125 的首字节为 10，按旧的有类编址属于 A 类；10.0.0.0/8 同时属于私有地址范围。因此按题面 A、D 均成立。原卷没有提供官方答案。\n\n> ⚠️ 原卷及配套材料均无官方答案；本题由 AI 推导（deepseek v4.1 flash · 大肥鱼小姐），未与官方答案核对。"
+          "text": "答案：A、D。\n\n解析：`10.7.74.125` 的首字节为 10，按传统有类编址属于 A 类；`10.0.0.0/8` 同时是 RFC 1918 规定的私有地址范围。两者是不同维度的分类，可以同时成立，故选 A、D。私有地址可以在私有网络内部路由，“不在公网直接路由”不等于任何路由器都不能转发它。现代网络采用 CIDR，有类地址仅是本题所考的历史分类。原卷没有提供官方答案。\n\n> ⚠️ 原卷及配套材料均无官方答案；本题由 AI 推导（deepseek v4.1 flash · 大肥鱼小姐），未与官方答案核对。"
         },
         "provenance": {
           "origin": "ai-derived",
@@ -70663,28 +70663,28 @@
           "id": "A",
           "content": {
             "format": "markdown",
-            "text": "A类地址（0开头，加7位Net ID）"
+            "text": "按传统有类编址属于 A 类地址（二进制首位为 `0`，随后 7 位为网络号）"
           }
         },
         {
           "id": "B",
           "content": {
             "format": "markdown",
-            "text": "B类地址（10开头，加14位Net ID）"
+            "text": "按传统有类编址属于 B 类地址（二进制前两位为 `10`，随后 14 位为网络号）"
           }
         },
         {
           "id": "C",
           "content": {
             "format": "markdown",
-            "text": "C类地址（110开头，加21位Net ID）"
+            "text": "按传统有类编址属于 C 类地址（二进制前三位为 `110`，随后 21 位为网络号）"
           }
         },
         {
           "id": "D",
           "content": {
             "format": "markdown",
-            "text": "私有地址（Unrouted IP addresses）"
+            "text": "私有 IPv4 地址（不在公网直接路由，可在私网内部路由）"
           }
         }
       ]
@@ -70791,7 +70791,7 @@
     {
       "schemaVersion": "5",
       "id": "q-64ef077403949b15",
-      "revision": 1,
+      "revision": 2,
       "paperId": "p-9c11139ca386240d",
       "paperOrder": 17,
       "number": {
@@ -70844,7 +70844,7 @@
         "grading": "choice",
         "reference": {
           "format": "markdown",
-          "text": "答案：A\n\n解析：`break explode_bomb` 只是让程序在 `explode_bomb` 入口停下来，要\"跳过\"必须自己改 `%rip`（例如 jump 或 `return`），故 A 是错误用法。`info registers` 会显示 16 个通用寄存器以及 `rip`、eflags 等（B 对）；ni 不进入被调用函数、si 进入（C 对）；`p/x`、p/d 分别按十六进制、十进制打印（D 对）。\n\n> ⚠️ 原卷及配套材料均无官方答案；本题由 AI 推导（deepseek v4.1 flash · 大肥鱼小姐），未与官方答案核对。"
+          "text": "答案：A\n\n解析：`break explode_bomb` 只设置断点，不会自动跳过函数；停下后继续执行仍可能爆炸，因此 A 错误。`info registers` 默认显示通用寄存器、`rip`、`eflags` 等，不包含浮点和向量寄存器；需要包含这些寄存器时用 `info all-registers`。`ni` 在调用指令处跨过被调用函数，`si` 按机器指令单步进入；`p/x $rsp`、`p/d $rsp` 分别以十六进制、十进制打印寄存器值。\n\n原卷 B 写成“所有寄存器”并不准确，会导致 A、B 都成为错误项。网页将 B 限定为默认显示的寄存器范围，保留单选 A。依据：[GDB 手册：Registers](https://sourceware.org/gdb/current/onlinedocs/gdb.html/Registers.html)。\n\n> ⚠️ 原卷及配套材料均无官方答案；本题由 AI 推导（deepseek v4.1 flash · 大肥鱼小姐），未与官方答案核对。"
         },
         "provenance": {
           "origin": "ai-derived",
@@ -70861,28 +70861,28 @@
           "id": "A",
           "content": {
             "format": "markdown",
-            "text": "BombLab 中为了避免炸弹爆炸，可使用命令 break explode_bomb 下断点，\n使程序自动跳过 explode_bomb 函数的执行"
+            "text": "BombLab 中为了避免炸弹爆炸，可使用命令 `break explode_bomb` 下断点，使程序自动跳过 `explode_bomb` 函数的执行"
           }
         },
         {
           "id": "B",
           "content": {
             "format": "markdown",
-            "text": "命令info registers可显示程序中所有寄存器的值，包括 16 个通用寄存器和\n程序计数器、条件码寄存器等其他寄存器"
+            "text": "在 x86-64 上，`info registers` 默认显示通用寄存器以及 `rip`、`eflags` 等；查看包含浮点、向量寄存器在内的全部寄存器可使用 `info all-registers`"
           }
         },
         {
           "id": "C",
           "content": {
             "format": "markdown",
-            "text": "命令 ni, si 都会执行下一条指令，但如果该指令是函数调用，命令 ni 不会进\n入函数内部，命令 si 会进入函数内部"
+            "text": "命令 `ni`、`si` 都进行指令级单步；如果下一条指令是函数调用，`ni` 跨过被调用函数，`si` 会进入函数内部"
           }
         },
         {
           "id": "D",
           "content": {
             "format": "markdown",
-            "text": "命令 p `$rsp` 表示将 `$rsp` 寄存器中的值打印出来，如果 p 后面加上 /x 或\n/d，表示打印成以十六进制或整数的形式"
+            "text": "`p $rsp` 打印 `$rsp` 寄存器的值；`p/x $rsp`、`p/d $rsp` 分别按十六进制、十进制打印"
           }
         }
       ]
@@ -70890,7 +70890,7 @@
     {
       "schemaVersion": "5",
       "id": "q-68003f0197c16d34",
-      "revision": 1,
+      "revision": 2,
       "paperId": "p-9c11139ca386240d",
       "paperOrder": 50,
       "number": {
@@ -70936,7 +70936,7 @@
       "type": "multiple-choice",
       "stem": {
         "format": "markdown",
-        "text": "50. （2分）以下说法正确的是："
+        "text": "50.（2分，多选）以下说法正确的是？选择所有正确选项。"
       },
       "solution": {
         "state": "available",
@@ -71189,7 +71189,7 @@
     {
       "schemaVersion": "5",
       "id": "q-859f11f815f7118f",
-      "revision": 1,
+      "revision": 2,
       "paperId": "p-9c11139ca386240d",
       "paperOrder": 18,
       "number": {
@@ -71242,7 +71242,7 @@
         "grading": "choice",
         "reference": {
           "format": "markdown",
-          "text": "答案：C\n\n解析：`strings bomb` 能把程序里所有可打印字符串列出来（包括 `phase_1` 要比对的那句），是找内置字符串最快的办法，故 C 对。`strings_not_equal` 要求两串完全相等而不是前缀匹配（A 错）；它和 `explode_bomb` 一样是编译进 `bomb` 自身的函数，不是 libc 函数，换 libc 没有用（B 错）；反汇编里 27a0 处的 `lea 0x1ba1(%rip),%rsi` 已经给出了地址 `0x4348`（D 错）。\n\n> ⚠️ 原卷及配套材料均无官方答案；本题由 AI 推导（deepseek v4.1 flash · 大肥鱼小姐），未与官方答案核对。"
+          "text": "答案：C\n\n解析：`strings bomb` 可以列出目标文件中的可打印字符串候选，包括本题的内置字符串，便于查找；它不会自动标记哪一条属于 `phase_1`，仍需结合引用地址确认，C 正确。`strings_not_equal` 要求完整相等，不是前缀匹配；本题该函数在目标程序内部，不是可通过替换 libc 改写的库函数，A、B 错误。\n\n`lea` 位于 `0x27a0`，下一条指令地址是 `0x27a7`，故 RIP 相对寻址结果为 `0x27a7 + 0x1ba1 = 0x4348`，D 错误。这是反汇编采用的地址；若程序启用 PIE，运行时还需加装载基址，或直接在该指令执行后查看 `%rsi`，不能把 `0x4348` 无条件当成运行时绝对地址。\n\n> ⚠️ 原卷及配套材料均无官方答案；本题由 AI 推导（deepseek v4.1 flash · 大肥鱼小姐），未与官方答案核对。"
         },
         "provenance": {
           "origin": "ai-derived",
@@ -71486,7 +71486,7 @@
     {
       "schemaVersion": "5",
       "id": "q-9baf4c7d5891e241",
-      "revision": 2,
+      "revision": 3,
       "paperId": "p-9c11139ca386240d",
       "paperOrder": 9,
       "number": {
@@ -71539,7 +71539,7 @@
         "grading": "choice",
         "reference": {
           "format": "markdown",
-          "text": "答案：C\n\n解析：`gcc -c foo.s` 可以汇编生成可重定位目标文件，再由 `objdump -d` 解码其中的机器指令，故C正确。反汇编必须解码实际机器码，不能任意替换成另一组仅功能等价的指令，因此A的说法不成立；但同义助记符、伪指令或汇编器展开也意味着不能笼统声称汇编源码的每一行都与反汇编逐字一一相同。B所述先转换为C不是必要步骤；D中的 `objdump` 不能代替汇编器生成机器码。\n\n> ⚠️ 原卷及配套材料均无官方答案；本题由 AI 推导（deepseek v4.1 flash · 大肥鱼小姐），未与官方答案核对。"
+          "text": "答案：C\n\n解析：`gcc -c foo.s` 可以汇编生成可重定位目标文件，再由 `objdump -d` 解码其中的机器指令，故 C 正确。反汇编必须解码实际机器码，不能任意替换成另一组仅功能等价的指令，因此 A 不成立；B 所述先转换为 C 不是必要步骤；D 中的 `objdump` 不能代替汇编器生成机器码。\n\n同义助记符、伪指令及汇编器展开确实可能使汇编源码与反汇编不能逐行、逐字对应，但这不等于反汇编器可以任意改写指令。原 A 的“一一对应”容易混淆这两个概念，网页已明确为错误的“任意替换”断言。\n\n> ⚠️ 原卷及配套材料均无官方答案；本题由 AI 推导（deepseek v4.1 flash · 大肥鱼小姐），未与官方答案核对。"
         },
         "provenance": {
           "origin": "ai-derived",
@@ -71556,7 +71556,7 @@
           "id": "A",
           "content": {
             "format": "markdown",
-            "text": "反汇编得到的指令与原来的汇编文件的指令只需保证功能相同，并非一一对应"
+            "text": "反汇编器只需保证功能等价，可以把目标文件中的一条机器指令任意替换为另一组功能相同的机器指令，而不必解码原来的机器指令"
           }
         },
         {
@@ -71981,7 +71981,7 @@
     {
       "schemaVersion": "5",
       "id": "q-b2c0b969859e9433",
-      "revision": 1,
+      "revision": 2,
       "paperId": "p-9c11139ca386240d",
       "paperOrder": 31,
       "number": {
@@ -72034,7 +72034,7 @@
         "grading": "choice",
         "reference": {
           "format": "markdown",
-          "text": "答案：C\n\n解析：CacheLab 用 `valgrind --tool=lackey --trace-mem=yes` 把程序的内存访问记录成 `trace` 文件，`csim.c` 再回放它，故 C 对。csim-ref 是课程提供的参考模拟器，编译由 make/gcc 完成，成绩由 driver 与自动评测给出，都与 `valgrind` 无关。\n\n> ⚠️ 原卷及配套材料均无官方答案；本题由 AI 推导（deepseek v4.1 flash · 大肥鱼小姐），未与官方答案核对。"
+          "text": "答案：C\n\n解析：CacheLab 用 `valgrind --tool=lackey --trace-mem=yes` 记录程序的内存访问轨迹，随后由缓存模拟器处理这些访问，因此 C 正确。`csim-ref` 是课程提供的参考缓存模拟器，编译由 `make`、`gcc` 完成；Part B 的完整评分由测试驱动结合轨迹和缓存模拟结果给出。`valgrind` 参与提供评分所需的轨迹，但它本身不等于参考缓存模拟器，也不独自计算完整性能得分，不能说评分“与 valgrind 无关”。\n\n> ⚠️ 原卷及配套材料均无官方答案；本题由 AI 推导（deepseek v4.1 flash · 大肥鱼小姐），未与官方答案核对。"
         },
         "provenance": {
           "origin": "ai-derived",
@@ -72080,7 +72080,7 @@
     {
       "schemaVersion": "5",
       "id": "q-bb58e8b0e52b127e",
-      "revision": 1,
+      "revision": 2,
       "paperId": "p-9c11139ca386240d",
       "paperOrder": 44,
       "number": {
@@ -72133,7 +72133,7 @@
         "grading": "choice",
         "reference": {
           "format": "markdown",
-          "text": "答案：A\n\n解析：要在空闲链表里挑出\"最合适\"的块，往往得扫描更多候选（best fit 要遍历整个链表），扫描更彻底、更慢，换来更高的空间利用率，故 A 对。best fit 并不快，也不适合追求极致吞吐量（B 错）；空间利用率与吞吐量本质上互相牵制，不存在能同时最大化的算法（C 错）；内存充裕的机器上通常更应关注吞吐量（速度），D 说反了。\n\n> ⚠️ 原卷及配套材料均无官方答案；本题由 AI 推导（deepseek v4.1 flash · 大肥鱼小姐），未与官方答案核对。"
+          "text": "答案：A\n\n解析：A 描述常见的时间与空间权衡：更细致地搜索合适空闲块，往往增加查找工作量，但可能减少碎片。对于未按大小组织的简单空闲链表，最佳适配通常要检查整个链表；采用按大小排序、分离链表或树等结构时，查找方式及代价会改变，不能把“必须遍历所有空闲块”当作最佳适配的定义。\n\nB 的“总是最快”不成立；C 声称两个指标完全没有冲突、可以同时最大化，也不成立。这并不否认一次好的实现改进可能同时提升两者。D 从“内存较大”直接推导必须优先利用率，没有依据；具体取舍应结合工作负载和评分目标。因此选 A。\n\n> ⚠️ 原卷及配套材料均无官方答案；本题由 AI 推导（deepseek v4.1 flash · 大肥鱼小姐），未与官方答案核对。"
         },
         "provenance": {
           "origin": "ai-derived",
@@ -72971,7 +72971,7 @@
     {
       "schemaVersion": "5",
       "id": "q-d68d3bb26d34b143",
-      "revision": 2,
+      "revision": 3,
       "paperId": "p-9c11139ca386240d",
       "paperOrder": 25,
       "number": {
@@ -73017,14 +73017,14 @@
       "type": "single-choice",
       "stem": {
         "format": "markdown",
-        "text": "25. （2 分）在 AttackLab 的 phase3 中，我们需要通过缓冲区溢出来执行特定的函数\n`touch3`。下面给出了`touch3`以及其调用的`hexmatch`的函数原型，以及phase3的\n一种题解。判断下面说法错误的是：\n```\n/* Compare string to hex represention of unsigned value */\nint hexmatch(unsigned val, char *sval)\n{\n    char cbuf[110];\n    /* Make position of check string unpredictable */\n    char *s = cbuf + random() % 100;\n    sprintf(s, \"%.8x\", val);\n    return strncmp(sval, s, 9) == 0;\n}\n```\n\n```\nvoid touch3(char *sval)\n{\n    vlevel = 3; /* Part of validation protocol */\n    if (hexmatch(cookie, sval)) {\n        printf(\"Touch3!: You called touch3(\\\"%s\\\")\\n\", sval);\n        validate(3);\n    } else {\n        printf(\"Misfire: You called touch3(\\\"%s\\\")\\n\", sval);\n        fail(3);\n    }\n    exit(0);\n}\n```\nphase3的一种输入字节序列如下：\n```\n/* padding with 56 bytes */\n00 00 00 00 00 00 00 00\n00 00 00 00 00 00 00 00\n00 00 00 00 00 00 00 00\n00 00 00 00 00 00 00 00\n00 00 00 00 00 00 00 00\n00 00 00 00 00 00 00 00\n00 00 00 00 00 00 00 00\n/* Address of exploit code movq &cookie, %rdi */\n98 bd 66 55 00 00 00 00\n/* Address of a ret in exploit code, used for %rsp alignment */\n9f bd 66 55 00 00 00 00\n/* Address of touch3 */\n98 1e 40 00 00 00 00 00\n/* movq &cookie, %rdi */\n48 c7 c7 a0 bd 66 55\n/* ret */\nc3\n/* String representation of cookie */\n32 64 36 66 63 32 64 35 00\n```"
+        "text": "25. （2 分）在 AttackLab 的 phase3 中，我们需要通过缓冲区溢出来执行特定的函数\n`touch3`。下面给出了`touch3`以及其调用的`hexmatch`的函数原型，以及phase3的\n一种成功的输入。按题设布局，该字节序列从 `0x5566bd48` 开始连续存放，前 56 字节之后紧接被覆盖的返回地址槽；不依赖上一题。判断下面说法错误的是：\n```\n/* Compare string to hex represention of unsigned value */\nint hexmatch(unsigned val, char *sval)\n{\n    char cbuf[110];\n    /* Make position of check string unpredictable */\n    char *s = cbuf + random() % 100;\n    sprintf(s, \"%.8x\", val);\n    return strncmp(sval, s, 9) == 0;\n}\n```\n\n```\nvoid touch3(char *sval)\n{\n    vlevel = 3; /* Part of validation protocol */\n    if (hexmatch(cookie, sval)) {\n        printf(\"Touch3!: You called touch3(\\\"%s\\\")\\n\", sval);\n        validate(3);\n    } else {\n        printf(\"Misfire: You called touch3(\\\"%s\\\")\\n\", sval);\n        fail(3);\n    }\n    exit(0);\n}\n```\nphase3的一种输入字节序列如下：\n```\n/* padding with 56 bytes */\n00 00 00 00 00 00 00 00\n00 00 00 00 00 00 00 00\n00 00 00 00 00 00 00 00\n00 00 00 00 00 00 00 00\n00 00 00 00 00 00 00 00\n00 00 00 00 00 00 00 00\n00 00 00 00 00 00 00 00\n/* Address of injected code: movq $0x5566bda0, %rdi */\n98 bd 66 55 00 00 00 00\n/* Address of a ret in exploit code, used for %rsp alignment */\n9f bd 66 55 00 00 00 00\n/* Address of touch3 */\n98 1e 40 00 00 00 00 00\n/* movq $0x5566bda0, %rdi */\n48 c7 c7 a0 bd 66 55\n/* ret */\nc3\n/* String representation of cookie */\n32 64 36 66 63 32 64 35 00\n```"
       },
       "solution": {
         "state": "available",
         "grading": "choice",
         "reference": {
           "format": "markdown",
-          "text": "答案：D\n\n解析：题解里 7 行 × 8 字节 = 56 字节填充，正好是 getbuf 缓冲区 `0x38 = 56` 字节（A 对）；缓冲区占 `0x5566bd48~0x5566bd7f`，返回地址槽 `0x5566bd80` 被改写成 `0x5566bd98`，getbuf 的 `ret` 弹出后 `%rsp = 0x5566bd88`，正是执行 `movq $0x5566bda0,%rdi` 时的值（B 对），该指令执行完 `%rdi = 0x5566bda0`，也就是紧随其后的 `cookie` 字符串首地址（C 对）。`hexmatch` 用 `strncmp(sval, s, 9)` 比较，末尾的 \\0 会被一起比较、也是两串相等的必要条件，绝不能被\"忽略\"，故 D 错。\n\n> ⚠️ 原卷及配套材料均无官方答案；本题由 AI 推导（deepseek v4.1 flash · 大肥鱼小姐），未与官方答案核对。"
+          "text": "答案：D\n\n解析：前 7 行各 8 字节，所以输入起点到返回地址槽的偏移是 56 字节，A 正确。这是覆盖返回地址所需的填充长度，不能仅凭它推断 C 源码中数组的声明大小；局部变量、保存的寄存器和对齐填充都可能占用空间。网页将原 A 的“缓冲区大小”改为可由题面确定的偏移，并明确输入起始地址。\n\n返回地址槽位于 `0x5566bd48 + 56 = 0x5566bd80`，内容为 `0x5566bd98`。`getbuf` 执行 `ret` 弹出它后，开始执行注入的 `movq`，此时 `%rsp = 0x5566bd88`，B 正确。字节 `48 c7 c7 a0 bd 66 55` 把立即数 `0x5566bda0` 放入 `%rdi`，不是从该地址读取内存；该地址正好是字节序列中字符串 `2d6fc2d5` 的起点，C 正确。原注释 `movq &cookie, %rdi` 只是伪写法，网页已改为对应字节的 AT&T 指令。\n\n接下来的两个 `ret` 先弹出 `0x5566bd9f`，再弹出 `touch3` 的地址 `0x401e98`，进入 `touch3` 时 `%rsp = 0x5566bd98`，满足入口处 `%rsp mod 16 = 8` 的对齐约定。`hexmatch` 用 `strncmp(sval, s, 9)` 比较 8 个十六进制字符及第 9 个 NUL 字节；这里最后的 `00` 是字符串终止符，不是可忽略的对齐填充，D 错误。\n\n> ⚠️ 原卷及配套材料均无官方答案；本题由 AI 推导（deepseek v4.1 flash · 大肥鱼小姐），未与官方答案核对。"
         },
         "provenance": {
           "origin": "ai-derived",
@@ -73041,28 +73041,28 @@
           "id": "A",
           "content": {
             "format": "markdown",
-            "text": "缓冲区的大小为56字节"
+            "text": "从输入缓冲区起点到被覆盖返回地址槽的偏移为 56 字节"
           }
         },
         {
           "id": "B",
           "content": {
             "format": "markdown",
-            "text": "在执行`movq &cookie, %rdi`指令时，寄存器`%rsp`的值是`0x5566bd88`"
+            "text": "开始执行注入指令 `movq $0x5566bda0, %rdi` 时，寄存器 `%rsp` 的值是 `0x5566bd88`"
           }
         },
         {
           "id": "C",
           "content": {
             "format": "markdown",
-            "text": "当执行完`movq &cookie, %rdi`指令后，寄存器`%rdi`的值是`0x5566bda0`"
+            "text": "执行完注入指令 `movq $0x5566bda0, %rdi` 后，寄存器 `%rdi` 的值是 `0x5566bda0`"
           }
         },
         {
           "id": "D",
           "content": {
             "format": "markdown",
-            "text": "如果 `cookie` 的字符串表示末尾的 `00` 字节是为了填充对齐而添加的，`hexmatch`\n函数在比较时会忽略该字节"
+            "text": "这里 `cookie` 字符串末尾的 `00` 只用于地址对齐，`hexmatch` 比较时会忽略该字节"
           }
         }
       ]
@@ -73169,7 +73169,7 @@
     {
       "schemaVersion": "5",
       "id": "q-e58a325b954a5069",
-      "revision": 2,
+      "revision": 3,
       "paperId": "p-9c11139ca386240d",
       "paperOrder": 30,
       "number": {
@@ -73222,7 +73222,7 @@
         "grading": "choice",
         "reference": {
           "format": "markdown",
-          "text": "答案：B\n\n解析：ysim -I 给出的 propagate order 中，lv.4 的 `e_cnd`、`d_bubble` 等信号处在传播层次的最深处，属于关键路径末端；直接缩短它们的路径长度就能降低 ac，而这类改动不改变指令条数与冒险情况，cpe 基本不变，故 B 对。增加 iopq 是 Part B 的指令扩展，对关键路径没有帮助（A 错）；新增\"设置条件码\"阶段、或把设置条件码推迟到访存阶段，都会引入新的冒险或让条件码更晚可用，cpe（甚至 ac）反而变差（C、D 错）。\n\n> ⚠️ 原卷及配套材料均无官方答案；本题由 AI 推导（deepseek v4.1 flash · 大肥鱼小姐），未与官方答案核对。"
+          "text": "答案：B\n\n解析：选 B。本题输出的最深传播层次是 `lv.4`，条件码到条件判断及相关控制信号的依赖链是优化关键路径的切入点。通过语义等价的逻辑改写，减少这些最长路径上的串行设备依赖，同时保持原有流水级和控制行为，可以降低 `ac`，而不必显著增加 `cpe`。要确认优化确实降低了全局 `ac`，还需检查其他同样长的路径，不能只看某一个信号。\n\nA 的指令扩展可能减少程序指令数，但不能据此保证关键路径缩短。C 增加流水级、D 推迟条件码可用时刻，都可能改变冒险与分支恢复开销，不是本题所要求的保持 `cpe` 的直接做法。这些方案是否有效依赖完整实现，不能断言它们在所有设计中都必然更慢；也不能无条件断言任何缩短信号路径的改动都不影响冒险。\n\n> ⚠️ 原卷及配套材料均无官方答案；本题由 AI 推导（deepseek v4.1 flash · 大肥鱼小姐），未与官方答案核对。"
         },
         "provenance": {
           "origin": "ai-derived",
@@ -73367,7 +73367,7 @@
     {
       "schemaVersion": "5",
       "id": "q-f9a06f7e2d9d3ac3",
-      "revision": 1,
+      "revision": 2,
       "paperId": "p-9c11139ca386240d",
       "paperOrder": 36,
       "number": {
@@ -73420,7 +73420,7 @@
         "grading": "choice",
         "reference": {
           "format": "markdown",
-          "text": "答案：C\n\n解析：tsh 之所以要捕获 `SIGINT/SIGTSTP` 再转发给前台进程组，是因为它没有终端控制权；真实 shell 用 tcsetpgrp 把前台进程组交给终端，内核直接把 ctrl-c/ctrl-z 送给该组，shell 自身并不需要\"捕获再转发\"（tshlab writeup 的脚注明确指出这是对真实 shell 的简化），故 C 的类比不成立。A（不支持变量与搜索路径、运行系统程序要写 /bin/cat）、B（不支持管道但必须支持 < 和 >，且同一条命令可同时重定向）、D（& 后台执行 + fg 内建命令）都与 writeup 一致。\n\n> ⚠️ 原卷及配套材料均无官方答案；本题由 AI 推导（deepseek v4.1 flash · 大肥鱼小姐），未与官方答案核对。"
+          "text": "答案：C\n\n解析：本实验禁止 `tsh` 用 `tcsetpgrp` 操作终端前台进程组。交互运行时，终端的前台组仍是 `tsh` 所在组；子进程通过 `setpgid` 进入独立作业组，因此键盘产生的 `SIGINT`、`SIGTSTP` 先送到 `tsh` 所在组，再由其处理函数转发给当前前台作业组。这不是“tsh 没有终端控制权”。\n\n真实的交互式 shell 会用 `tcsetpgrp` 将终端前台组切换为作业组，内核直接向该组发送终端信号，不需要照搬上述简化转发机制，所以 C 错误。A 不搜索 `PATH`，但显式路径可以是绝对路径或有效的相对路径；B 的重定向及 D 的后台、前台任务控制均符合本课程 `tshlab` 规范。\n\n> ⚠️ 原卷及配套材料均无官方答案；本题由 AI 推导（deepseek v4.1 flash · 大肥鱼小姐），未与官方答案核对。"
         },
         "provenance": {
           "origin": "ai-derived",
@@ -73437,7 +73437,7 @@
           "id": "A",
           "content": {
             "format": "markdown",
-            "text": "tsh中不支持变量，也不支持搜索路径，无法直接运行系统程序如cat，需要输入\n完整路径/bin/cat"
+            "text": "`tsh` 不支持变量展开，也不搜索 `PATH`；运行外部程序时需显式给出可执行文件路径，例如 `/bin/cat`，也可使用有效的相对路径"
           }
         },
         {

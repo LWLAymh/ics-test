@@ -12,6 +12,7 @@ require('./issues-2026-11-15.test.cjs');
 require('./relocation-blanks.test.cjs');
 require('./answer-slots.test.cjs');
 require('./hex-inputs.test.cjs');
+require('./labtest-2025.test.cjs');
 
 test('inline reference display uses explicit exact/select keys, never a prose parser or grading mutation', () => {
   const exact = { method: 'exact', acceptedAnswers: ['x != 1', '1 != x'] };

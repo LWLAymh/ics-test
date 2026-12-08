@@ -275,7 +275,7 @@
     {
       "schemaVersion": "5",
       "id": "p-9c11139ca386240d",
-      "revision": 2,
+      "revision": 3,
       "displayName": "2025Lab测验",
       "title": null,
       "year": 2025,
@@ -336,8 +336,8 @@
         "q-68003f0197c16d34"
       ],
       "coverage": {
-        "state": "unknown",
-        "note": "旧 complete 字段只表示有无答案，不能证明原卷收录完整。"
+        "state": "complete",
+        "note": "2026-12-08 对照无答案原卷全部28页，核对L0至L8、题号1至50连续完整；47道单选、3道多选。完整仅指收录范围，不代表存在官方答案。逐题记录见 docs/LABTEST_2025_AUDIT_2026-12-08.md。"
       },
       "sourceDocuments": [
         "原文/Lab测验/2025Lab测验-无答案.md"
