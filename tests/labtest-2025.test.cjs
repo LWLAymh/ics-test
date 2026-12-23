@@ -7,7 +7,7 @@ const questions = paper.questionIds.map(id => bank.find(q => q.id === id));
 const question = n => questions[n - 1];
 
 test('2025 Labtest preserves all fifty source questions and grades the reviewed single/multiple choices', () => {
-  const expected = 'B C A C C B B B C A C A D A B B A C D B D A C C D D B D D B C D B C B C A AD A C B C B A A B A B AD CD'.split(' ');
+  const expected = 'B C A C C B B B C A C A D A B B A C D B D A C C D D B D D D C D B C B C A AD A C B C B A A B A B AD CD'.split(' ');
   assert.equal(questions.length, 50); assert.equal(expected.length, 50);
   assert.equal(paper.coverage.state, 'complete');
   for (const [i, q] of questions.entries()) {

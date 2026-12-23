@@ -46,22 +46,33 @@ async function run() {
       }
     }
     await page.evaluate(() => document.documentElement.setAttribute('data-theme', 'light'));
-    await input.fill('0X00295'); assert.equal(await input.inputValue(), '00295');
+    await input.fill('0X005D5'); assert.equal(await input.inputValue(), '005D5');
     await page.locator('#ics-submit').click();
     assert.equal(await page.evaluate(() => window.__test.state.records[0].points), 1);
-    assert.match(await page.evaluate(() => window.__test.state.records[0].answer), /0x00295/);
+    assert.match(await page.evaluate(() => window.__test.state.records[0].answer), /0x005D5/);
     assert.equal(await page.locator('.ics-inline-blank[data-result="correct"]').count(), 1);
-    await fixture(page, reported); await input.fill('296'); await page.locator('#ics-submit').click();
+    await fixture(page, reported); await input.fill('0x0295'); await page.locator('#ics-submit').click();
     assert.equal(await page.evaluate(() => window.__test.state.records[0].points), 0);
     assert.equal(await page.locator('.ics-inline-blank[data-result="incorrect"]').count(), 1);
 
     // Reference reveal keeps one prefix, shows just the digits, and creates no attempt.
     await fixture(page, reported); const attemptsBefore = await page.locator('#ics-local-attempts').innerText();
     await page.locator('#ics-show-answer').click();
-    assert.equal(await page.locator('.ics-blank-reference').innerText(), '295');
+    assert.equal(await page.locator('.ics-blank-reference').innerText(), '5d5');
     assert.equal(await page.locator('.ics-blank-prefix').count(), 1);
     assert.equal(await page.locator('#ics-local-attempts').innerText(), attemptsBefore);
     assert.equal(await page.evaluate(() => window.__test.state.records[0].mode), 'skipped');
+    assert.equal(await page.locator('#ics-question-content table').count(), 3);
+    await page.evaluate(async () => { await MathJax.startup.promise; await MathJax.typesetPromise([document.querySelector('#ics-question-content'), document.querySelector('#ics-reference')]); });
+    assert.equal(await page.locator('mjx-merror').count(), 0);
+    if (process.env.ICS_SCREENSHOTS) {
+      for (const width of [1280, 390]) {
+        await page.setViewportSize({ width, height: 950 });
+        assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
+        await page.locator('#ics-quiz').screenshot({ path: path.join(process.env.ICS_SCREENSHOTS, 'restored-translation-' + width + '.png') });
+      }
+      await page.setViewportSize({ width: 1280, height: 950 });
+    }
 
     // Actual composite, inline-code and table layouts, including a pre-existing source prefix.
     for (const id of ['q-25dbe016122b4a0d', 'q-3469f6f994d8a49f', 'q-766f1527a77ef647', 'q-beb1170e1a0ed2fe']) {

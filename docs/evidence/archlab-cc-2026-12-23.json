@@ -1,0 +1,657 @@
+{
+  "upstream": "https://github.com/sshwy/y86-pipe-rs",
+  "commit": "c302797ff3a585d92c77a0145e6354877eeec375",
+  "compiler": "rustc 1.95.0",
+  "sharedExtension": "IOPQ for all variants",
+  "verification": "Exact destination bytes and positive count checked for every variant; cycle counts identical within each input case.",
+  "results": [
+    {
+      "arch": "issue_baseline",
+      "n": 0,
+      "pattern": 0,
+      "cycles": 11,
+      "ac": 4,
+      "positive": 0
+    },
+    {
+      "arch": "issue_inline",
+      "n": 0,
+      "pattern": 0,
+      "cycles": 11,
+      "ac": 4,
+      "positive": 0
+    },
+    {
+      "arch": "issue_memory_cc",
+      "n": 0,
+      "pattern": 0,
+      "cycles": 11,
+      "ac": 3,
+      "positive": 0
+    },
+    {
+      "arch": "issue_baseline",
+      "n": 0,
+      "pattern": 1,
+      "cycles": 11,
+      "ac": 4,
+      "positive": 0
+    },
+    {
+      "arch": "issue_inline",
+      "n": 0,
+      "pattern": 1,
+      "cycles": 11,
+      "ac": 4,
+      "positive": 0
+    },
+    {
+      "arch": "issue_memory_cc",
+      "n": 0,
+      "pattern": 1,
+      "cycles": 11,
+      "ac": 3,
+      "positive": 0
+    },
+    {
+      "arch": "issue_baseline",
+      "n": 0,
+      "pattern": 2,
+      "cycles": 11,
+      "ac": 4,
+      "positive": 0
+    },
+    {
+      "arch": "issue_inline",
+      "n": 0,
+      "pattern": 2,
+      "cycles": 11,
+      "ac": 4,
+      "positive": 0
+    },
+    {
+      "arch": "issue_memory_cc",
+      "n": 0,
+      "pattern": 2,
+      "cycles": 11,
+      "ac": 3,
+      "positive": 0
+    },
+    {
+      "arch": "issue_baseline",
+      "n": 1,
+      "pattern": 0,
+      "cycles": 26,
+      "ac": 4,
+      "positive": 1
+    },
+    {
+      "arch": "issue_inline",
+      "n": 1,
+      "pattern": 0,
+      "cycles": 26,
+      "ac": 4,
+      "positive": 1
+    },
+    {
+      "arch": "issue_memory_cc",
+      "n": 1,
+      "pattern": 0,
+      "cycles": 26,
+      "ac": 3,
+      "positive": 1
+    },
+    {
+      "arch": "issue_baseline",
+      "n": 1,
+      "pattern": 1,
+      "cycles": 23,
+      "ac": 4,
+      "positive": 0
+    },
+    {
+      "arch": "issue_inline",
+      "n": 1,
+      "pattern": 1,
+      "cycles": 23,
+      "ac": 4,
+      "positive": 0
+    },
+    {
+      "arch": "issue_memory_cc",
+      "n": 1,
+      "pattern": 1,
+      "cycles": 23,
+      "ac": 3,
+      "positive": 0
+    },
+    {
+      "arch": "issue_baseline",
+      "n": 1,
+      "pattern": 2,
+      "cycles": 23,
+      "ac": 4,
+      "positive": 0
+    },
+    {
+      "arch": "issue_inline",
+      "n": 1,
+      "pattern": 2,
+      "cycles": 23,
+      "ac": 4,
+      "positive": 0
+    },
+    {
+      "arch": "issue_memory_cc",
+      "n": 1,
+      "pattern": 2,
+      "cycles": 23,
+      "ac": 3,
+      "positive": 0
+    },
+    {
+      "arch": "issue_baseline",
+      "n": 2,
+      "pattern": 0,
+      "cycles": 37,
+      "ac": 4,
+      "positive": 2
+    },
+    {
+      "arch": "issue_inline",
+      "n": 2,
+      "pattern": 0,
+      "cycles": 37,
+      "ac": 4,
+      "positive": 2
+    },
+    {
+      "arch": "issue_memory_cc",
+      "n": 2,
+      "pattern": 0,
+      "cycles": 37,
+      "ac": 3,
+      "positive": 2
+    },
+    {
+      "arch": "issue_baseline",
+      "n": 2,
+      "pattern": 1,
+      "cycles": 31,
+      "ac": 4,
+      "positive": 0
+    },
+    {
+      "arch": "issue_inline",
+      "n": 2,
+      "pattern": 1,
+      "cycles": 31,
+      "ac": 4,
+      "positive": 0
+    },
+    {
+      "arch": "issue_memory_cc",
+      "n": 2,
+      "pattern": 1,
+      "cycles": 31,
+      "ac": 3,
+      "positive": 0
+    },
+    {
+      "arch": "issue_baseline",
+      "n": 2,
+      "pattern": 2,
+      "cycles": 31,
+      "ac": 4,
+      "positive": 0
+    },
+    {
+      "arch": "issue_inline",
+      "n": 2,
+      "pattern": 2,
+      "cycles": 31,
+      "ac": 4,
+      "positive": 0
+    },
+    {
+      "arch": "issue_memory_cc",
+      "n": 2,
+      "pattern": 2,
+      "cycles": 31,
+      "ac": 3,
+      "positive": 0
+    },
+    {
+      "arch": "issue_baseline",
+      "n": 4,
+      "pattern": 0,
+      "cycles": 59,
+      "ac": 4,
+      "positive": 4
+    },
+    {
+      "arch": "issue_inline",
+      "n": 4,
+      "pattern": 0,
+      "cycles": 59,
+      "ac": 4,
+      "positive": 4
+    },
+    {
+      "arch": "issue_memory_cc",
+      "n": 4,
+      "pattern": 0,
+      "cycles": 59,
+      "ac": 3,
+      "positive": 4
+    },
+    {
+      "arch": "issue_baseline",
+      "n": 4,
+      "pattern": 1,
+      "cycles": 47,
+      "ac": 4,
+      "positive": 0
+    },
+    {
+      "arch": "issue_inline",
+      "n": 4,
+      "pattern": 1,
+      "cycles": 47,
+      "ac": 4,
+      "positive": 0
+    },
+    {
+      "arch": "issue_memory_cc",
+      "n": 4,
+      "pattern": 1,
+      "cycles": 47,
+      "ac": 3,
+      "positive": 0
+    },
+    {
+      "arch": "issue_baseline",
+      "n": 4,
+      "pattern": 2,
+      "cycles": 50,
+      "ac": 4,
+      "positive": 1
+    },
+    {
+      "arch": "issue_inline",
+      "n": 4,
+      "pattern": 2,
+      "cycles": 50,
+      "ac": 4,
+      "positive": 1
+    },
+    {
+      "arch": "issue_memory_cc",
+      "n": 4,
+      "pattern": 2,
+      "cycles": 50,
+      "ac": 3,
+      "positive": 1
+    },
+    {
+      "arch": "issue_baseline",
+      "n": 8,
+      "pattern": 0,
+      "cycles": 103,
+      "ac": 4,
+      "positive": 8
+    },
+    {
+      "arch": "issue_inline",
+      "n": 8,
+      "pattern": 0,
+      "cycles": 103,
+      "ac": 4,
+      "positive": 8
+    },
+    {
+      "arch": "issue_memory_cc",
+      "n": 8,
+      "pattern": 0,
+      "cycles": 103,
+      "ac": 3,
+      "positive": 8
+    },
+    {
+      "arch": "issue_baseline",
+      "n": 8,
+      "pattern": 1,
+      "cycles": 79,
+      "ac": 4,
+      "positive": 0
+    },
+    {
+      "arch": "issue_inline",
+      "n": 8,
+      "pattern": 1,
+      "cycles": 79,
+      "ac": 4,
+      "positive": 0
+    },
+    {
+      "arch": "issue_memory_cc",
+      "n": 8,
+      "pattern": 1,
+      "cycles": 79,
+      "ac": 3,
+      "positive": 0
+    },
+    {
+      "arch": "issue_baseline",
+      "n": 8,
+      "pattern": 2,
+      "cycles": 88,
+      "ac": 4,
+      "positive": 3
+    },
+    {
+      "arch": "issue_inline",
+      "n": 8,
+      "pattern": 2,
+      "cycles": 88,
+      "ac": 4,
+      "positive": 3
+    },
+    {
+      "arch": "issue_memory_cc",
+      "n": 8,
+      "pattern": 2,
+      "cycles": 88,
+      "ac": 3,
+      "positive": 3
+    },
+    {
+      "arch": "issue_baseline",
+      "n": 16,
+      "pattern": 0,
+      "cycles": 191,
+      "ac": 4,
+      "positive": 16
+    },
+    {
+      "arch": "issue_inline",
+      "n": 16,
+      "pattern": 0,
+      "cycles": 191,
+      "ac": 4,
+      "positive": 16
+    },
+    {
+      "arch": "issue_memory_cc",
+      "n": 16,
+      "pattern": 0,
+      "cycles": 191,
+      "ac": 3,
+      "positive": 16
+    },
+    {
+      "arch": "issue_baseline",
+      "n": 16,
+      "pattern": 1,
+      "cycles": 143,
+      "ac": 4,
+      "positive": 0
+    },
+    {
+      "arch": "issue_inline",
+      "n": 16,
+      "pattern": 1,
+      "cycles": 143,
+      "ac": 4,
+      "positive": 0
+    },
+    {
+      "arch": "issue_memory_cc",
+      "n": 16,
+      "pattern": 1,
+      "cycles": 143,
+      "ac": 3,
+      "positive": 0
+    },
+    {
+      "arch": "issue_baseline",
+      "n": 16,
+      "pattern": 2,
+      "cycles": 161,
+      "ac": 4,
+      "positive": 6
+    },
+    {
+      "arch": "issue_inline",
+      "n": 16,
+      "pattern": 2,
+      "cycles": 161,
+      "ac": 4,
+      "positive": 6
+    },
+    {
+      "arch": "issue_memory_cc",
+      "n": 16,
+      "pattern": 2,
+      "cycles": 161,
+      "ac": 3,
+      "positive": 6
+    },
+    {
+      "arch": "issue_baseline",
+      "n": 32,
+      "pattern": 0,
+      "cycles": 367,
+      "ac": 4,
+      "positive": 32
+    },
+    {
+      "arch": "issue_inline",
+      "n": 32,
+      "pattern": 0,
+      "cycles": 367,
+      "ac": 4,
+      "positive": 32
+    },
+    {
+      "arch": "issue_memory_cc",
+      "n": 32,
+      "pattern": 0,
+      "cycles": 367,
+      "ac": 3,
+      "positive": 32
+    },
+    {
+      "arch": "issue_baseline",
+      "n": 32,
+      "pattern": 1,
+      "cycles": 271,
+      "ac": 4,
+      "positive": 0
+    },
+    {
+      "arch": "issue_inline",
+      "n": 32,
+      "pattern": 1,
+      "cycles": 271,
+      "ac": 4,
+      "positive": 0
+    },
+    {
+      "arch": "issue_memory_cc",
+      "n": 32,
+      "pattern": 1,
+      "cycles": 271,
+      "ac": 3,
+      "positive": 0
+    },
+    {
+      "arch": "issue_baseline",
+      "n": 32,
+      "pattern": 2,
+      "cycles": 307,
+      "ac": 4,
+      "positive": 12
+    },
+    {
+      "arch": "issue_inline",
+      "n": 32,
+      "pattern": 2,
+      "cycles": 307,
+      "ac": 4,
+      "positive": 12
+    },
+    {
+      "arch": "issue_memory_cc",
+      "n": 32,
+      "pattern": 2,
+      "cycles": 307,
+      "ac": 3,
+      "positive": 12
+    },
+    {
+      "arch": "issue_baseline",
+      "n": 64,
+      "pattern": 0,
+      "cycles": 719,
+      "ac": 4,
+      "positive": 64
+    },
+    {
+      "arch": "issue_inline",
+      "n": 64,
+      "pattern": 0,
+      "cycles": 719,
+      "ac": 4,
+      "positive": 64
+    },
+    {
+      "arch": "issue_memory_cc",
+      "n": 64,
+      "pattern": 0,
+      "cycles": 719,
+      "ac": 3,
+      "positive": 64
+    },
+    {
+      "arch": "issue_baseline",
+      "n": 64,
+      "pattern": 1,
+      "cycles": 527,
+      "ac": 4,
+      "positive": 0
+    },
+    {
+      "arch": "issue_inline",
+      "n": 64,
+      "pattern": 1,
+      "cycles": 527,
+      "ac": 4,
+      "positive": 0
+    },
+    {
+      "arch": "issue_memory_cc",
+      "n": 64,
+      "pattern": 1,
+      "cycles": 527,
+      "ac": 3,
+      "positive": 0
+    },
+    {
+      "arch": "issue_baseline",
+      "n": 64,
+      "pattern": 2,
+      "cycles": 602,
+      "ac": 4,
+      "positive": 25
+    },
+    {
+      "arch": "issue_inline",
+      "n": 64,
+      "pattern": 2,
+      "cycles": 602,
+      "ac": 4,
+      "positive": 25
+    },
+    {
+      "arch": "issue_memory_cc",
+      "n": 64,
+      "pattern": 2,
+      "cycles": 602,
+      "ac": 3,
+      "positive": 25
+    },
+    {
+      "arch": "issue_baseline",
+      "n": 127,
+      "pattern": 0,
+      "cycles": 1412,
+      "ac": 4,
+      "positive": 127
+    },
+    {
+      "arch": "issue_inline",
+      "n": 127,
+      "pattern": 0,
+      "cycles": 1412,
+      "ac": 4,
+      "positive": 127
+    },
+    {
+      "arch": "issue_memory_cc",
+      "n": 127,
+      "pattern": 0,
+      "cycles": 1412,
+      "ac": 3,
+      "positive": 127
+    },
+    {
+      "arch": "issue_baseline",
+      "n": 127,
+      "pattern": 1,
+      "cycles": 1031,
+      "ac": 4,
+      "positive": 0
+    },
+    {
+      "arch": "issue_inline",
+      "n": 127,
+      "pattern": 1,
+      "cycles": 1031,
+      "ac": 4,
+      "positive": 0
+    },
+    {
+      "arch": "issue_memory_cc",
+      "n": 127,
+      "pattern": 1,
+      "cycles": 1031,
+      "ac": 3,
+      "positive": 0
+    },
+    {
+      "arch": "issue_baseline",
+      "n": 127,
+      "pattern": 2,
+      "cycles": 1181,
+      "ac": 4,
+      "positive": 50
+    },
+    {
+      "arch": "issue_inline",
+      "n": 127,
+      "pattern": 2,
+      "cycles": 1181,
+      "ac": 4,
+      "positive": 50
+    },
+    {
+      "arch": "issue_memory_cc",
+      "n": 127,
+      "pattern": 2,
+      "cycles": 1181,
+      "ac": 3,
+      "positive": 50
+    }
+  ]
+}

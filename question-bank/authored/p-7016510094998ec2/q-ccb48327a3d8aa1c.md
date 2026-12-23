@@ -2,7 +2,7 @@
 {
   "schemaVersion": "5",
   "id": "q-ccb48327a3d8aa1c",
-  "revision": 4,
+  "revision": 5,
   "paperId": "p-7016510094998ec2",
   "paperOrder": 10,
   "number": {
@@ -67,19 +67,19 @@
     "provenance": {
       "origin": "unknown",
       "crossChecked": null,
-      "note": "Migrated from v3; answer text and any attribution are preserved. Legacy verified did not establish official provenance."
+      "note": "2026-12-23 重新查看原卷第3页，恢复被转写误读的地址空间指数14、12及页大小指数6，并重算得0x5d5；配套署名参考答案同值，不将其认定为官方答案。"
     },
     "blankAnswers": [
       {
         "blankId": "legacy-gap-0",
-        "method": "exact", "acceptedAnswers":["0x295","295"], "normalize":{"caseSensitive":false,"trimWhitespace":true,"syntax":"hex-integer"}
+        "method": "exact", "acceptedAnswers":["0x5d5","5d5"], "normalize":{"caseSensitive":false,"trimWhitespace":true,"syntax":"hex-integer"}
       }
     ]
   }
 }
 +++
 %%% stem
-10. 假设一个小型系统：内存按字节寻址，内存访问按 1 个字节完成：虚拟地址空间为 2²⁴，物理内存空间为 2²²，页面大小为 2⁸。TLB 是 4 路组相联，有 16 个条目。页表是一级页表。
+10. 假设一个小型系统：内存按字节寻址，每次访问 1 字节；虚拟地址空间大小为 $2^{14}$ 字节，物理内存空间大小为 $2^{12}$ 字节，页面大小为 $2^{6}=64$ 字节。TLB 是 4 路组相联，有 16 个条目。页表是一级页表。
 
     TLB 内如下表所示：
 
@@ -116,10 +116,13 @@
 
     表中地址、Tag、VPN、PPN均以十六进制表示。若CPU访问虚拟地址 `0x0395`，按以上TLB与页表翻译后，物理地址是{{blank:legacy-gap-0}}（填十六进制）。
 
-> 原卷勘误：本题按给出的表格数据判分，原答案页 `0x5d5` 与这些条件矛盾，不能据它反推另一个未给出的页表项。
 %%% reference
-答案：`0x295`，按当前明确的表格数据判分。
+答案：`0x5d5`。
 
-页面大小为256字节，故VPO占8位。`VA=0x0395` 拆为 `VPN=0x03`、`VPO=0x95`。TLB有16项、4路，因此4组、组索引2位；`VPN=0x03` 对应组3、Tag=`0x00`。组3没有有效的Tag=`00`项，因此TLB未命中（Tag=`03`的无效项也不能匹配这个VPN）。查页表VPN=`03`，有效位为1、PPN=`02`；拼接原偏移得 `PA=0x02 * 256 + 0x95 = 0x295`。
+页面大小是 64 字节，页内偏移占 6 位。将 `VA=0x0395` 拆分，得到 `VPN=0x0e`、`VPO=0x15`。
 
-原答案页写为 `0x5d5`，其偏移 `0xd5` 甚至不等于本题的页内偏移 `0x95`，不可能来自这个VA的正常分页翻译。题面已说明保留表格并勘误答案，不虚构其他初值。
+TLB 共 16 项、4 路，即 4 组，组索引占 2 位。`VPN=0x0e` 的低 2 位是 `2`，剩余 TLB Tag 为 `0x03`。查组 2，Tag=`03` 的项无效，因此 TLB 未命中。再查页表，VPN=`0E` 对应的有效 PPN 为 `0x17`。
+
+保留原来的 6 位页内偏移，物理地址为 `PA=(0x17 << 6) | 0x15 = 0x5d5`，小于物理空间上界 `0x1000`。
+
+转写更正：此前网页把原卷上标 `14`、`12`、`6` 误读为 `24`、`22`、`8`，并基于错误的 256 字节页大小改判 `0x295`、误称参考答案有误。现已对照原卷第 3 页恢复参数，撤回该勘误；配套署名参考答案的 `0x5d5` 与重新计算一致。框前固定提供 `0x`，框内可填 `5d5`、`05D5` 等，粘贴带前缀的等值数也能正确核对。

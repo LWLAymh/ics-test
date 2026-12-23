@@ -44,8 +44,8 @@ test('every manually reviewed hexadecimal blank has a consistent, effective disp
   }
   assert.equal(count, 295); assert.equal(review.questions.length, 77);
   const reported = bank.find(q => q.id === 'q-ccb48327a3d8aa1c');
-  assert.ok(contract.gradeBlanks({ 'legacy-gap-0': '0x0295' }, reported.solution));
-  assert.equal(contract.gradeBlanks({ 'legacy-gap-0': '0x5d5' }, reported.solution), false);
+  assert.ok(contract.gradeBlanks({ 'legacy-gap-0': '0x005D5' }, reported.solution));
+  assert.equal(contract.gradeBlanks({ 'legacy-gap-0': '0x0295' }, reported.solution), false, 'the old wrong page size must not remain an accepted numerical answer');
   const fixedWidth = bank.find(q => q.id === 'q-d1280ae6471deda4'); assert.ok(fixedWidth);
   assert.ok(!fixedWidth.stem.blanks.some(b => b.prefix), 'fixed-width output stays separate');
   const multibase = bank.find(q => q.id === 'q-8c4d8b2b8d02717d').solution.blankAnswers.find(r => r.blankId === 'q2-f8');

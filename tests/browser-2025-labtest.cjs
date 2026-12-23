@@ -54,7 +54,7 @@ async function run() {
       await page.locator('#ics-submit').click();
       assert.equal(await page.evaluate(() => window.__test.state.records[0].points), 1, q.number.display + ' correct');
       assert.equal(await page.locator('.ics-choice.is-correct').count(), q.solution.correctOptionIds.length);
-      if (process.env.ICS_SCREENSHOTS && [5, 9, 13, 17, 20, 25, 28, 36, 40, 49, 50].includes(q.paperOrder)) {
+      if (process.env.ICS_SCREENSHOTS && [5, 9, 13, 17, 20, 25, 28, 30, 36, 40, 49, 50].includes(q.paperOrder)) {
         fs.mkdirSync(process.env.ICS_SCREENSHOTS, { recursive: true });
         for (const width of [1280, 390]) {
           await page.setViewportSize({ width, height: 950 });
@@ -63,7 +63,7 @@ async function run() {
         await page.setViewportSize({ width: 1280, height: 950 });
       }
       await fixture(page, q);
-      const wrong = q.options.find(o => !q.solution.correctOptionIds.includes(o.id)).id;
+      const wrong = q.paperOrder === 30 ? 'B' : q.options.find(o => !q.solution.correctOptionIds.includes(o.id)).id;
       await page.locator('[data-choice="' + wrong + '"]').click(); await page.locator('#ics-submit').click();
       assert.equal(await page.evaluate(() => window.__test.state.records[0].points), 0, q.number.display + ' wrong');
     }
