@@ -23515,6 +23515,4995 @@
     },
     {
       "schemaVersion": "5",
+      "id": "q-1603fbb2703c1c01",
+      "revision": 1,
+      "paperId": "p-1603fbb2703c1c29",
+      "paperOrder": 1,
+      "number": {
+        "display": "L0 第1题",
+        "major": {
+          "display": "L0",
+          "value": "0"
+        },
+        "minor": {
+          "display": "1",
+          "value": "1"
+        },
+        "parts": []
+      },
+      "classification": {
+        "primaryModuleId": "ecf_and_system_io",
+        "moduleIds": [
+          "ecf_and_system_io"
+        ],
+        "tags": [
+          "Lab0",
+          "ls"
+        ]
+      },
+      "type": "single-choice",
+      "stem": {
+        "format": "markdown",
+        "text": "### 1.（2 分）\n\n下列关于 `ls -l` 输出中文件类型标识的说法，正确的是："
+      },
+      "options": [
+        {
+          "id": "A",
+          "content": {
+            "format": "markdown",
+            "text": "以 `-` 开头表示目录"
+          }
+        },
+        {
+          "id": "B",
+          "content": {
+            "format": "markdown",
+            "text": "以 `d` 开头表示普通文件"
+          }
+        },
+        {
+          "id": "C",
+          "content": {
+            "format": "markdown",
+            "text": "以 `l` 开头表示符号链接"
+          }
+        },
+        {
+          "id": "D",
+          "content": {
+            "format": "markdown",
+            "text": "以 `c` 开头表示普通文本文件"
+          }
+        }
+      ],
+      "solution": {
+        "state": "available",
+        "grading": "choice",
+        "correctOptionIds": [
+          "C"
+        ],
+        "reference": {
+          "format": "markdown",
+          "text": "答案：C。\n\n权限串首字符标识文件类型。`-` 表示普通文件，`d` 表示目录，`l` 表示符号链接，`c` 表示字符设备。"
+        },
+        "provenance": {
+          "origin": "official",
+          "crossChecked": null,
+          "note": "选项字母来自随卷纯答案。若有补充说明，系题库编写。"
+        }
+      },
+      "publication": {
+        "state": "published",
+        "basis": "source-import",
+        "reviewer": null,
+        "reviewedAt": null,
+        "issues": []
+      },
+      "sources": [
+        {
+          "document": "原文/Lab测验/2026-labtest/exam.pdf",
+          "provenance": "reflow",
+          "editorNote": "第2页，L0 第1题。"
+        },
+        {
+          "document": "原文/Lab测验/2026-labtest/answers.pdf",
+          "provenance": "reflow",
+          "editorNote": "第1页，L0 第1题。"
+        }
+      ]
+    },
+    {
+      "schemaVersion": "5",
+      "id": "q-1603fbb2703c1c02",
+      "revision": 1,
+      "paperId": "p-1603fbb2703c1c29",
+      "paperOrder": 2,
+      "number": {
+        "display": "L0 第2题",
+        "major": {
+          "display": "L0",
+          "value": "0"
+        },
+        "minor": {
+          "display": "2",
+          "value": "2"
+        },
+        "parts": []
+      },
+      "classification": {
+        "primaryModuleId": "ecf_and_system_io",
+        "moduleIds": [
+          "ecf_and_system_io"
+        ],
+        "tags": [
+          "Lab0",
+          "tar"
+        ]
+      },
+      "type": "single-choice",
+      "stem": {
+        "format": "markdown",
+        "text": "### 2.（2 分）\n\n在 `tar` 命令中，用于“解包并解压缩 `.tar.gz` 文件”的常用选项是："
+      },
+      "options": [
+        {
+          "id": "A",
+          "content": {
+            "format": "markdown",
+            "text": "`tar -czf`"
+          }
+        },
+        {
+          "id": "B",
+          "content": {
+            "format": "markdown",
+            "text": "`tar -xzf`"
+          }
+        },
+        {
+          "id": "C",
+          "content": {
+            "format": "markdown",
+            "text": "`tar -tf`"
+          }
+        },
+        {
+          "id": "D",
+          "content": {
+            "format": "markdown",
+            "text": "`tar -rf`"
+          }
+        }
+      ],
+      "solution": {
+        "state": "available",
+        "grading": "choice",
+        "correctOptionIds": [
+          "B"
+        ],
+        "reference": {
+          "format": "markdown",
+          "text": "答案：B。\n\n`x` 提取归档内容，`z` 使用 gzip，`f` 指定归档文件。`c`、`t`、`r` 分别用于创建、列出和追加。"
+        },
+        "provenance": {
+          "origin": "official",
+          "crossChecked": null,
+          "note": "选项字母来自随卷纯答案。若有补充说明，系题库编写。"
+        }
+      },
+      "publication": {
+        "state": "published",
+        "basis": "source-import",
+        "reviewer": null,
+        "reviewedAt": null,
+        "issues": []
+      },
+      "sources": [
+        {
+          "document": "原文/Lab测验/2026-labtest/exam.pdf",
+          "provenance": "reflow",
+          "editorNote": "第2页，L0 第2题。"
+        },
+        {
+          "document": "原文/Lab测验/2026-labtest/answers.pdf",
+          "provenance": "reflow",
+          "editorNote": "第1页，L0 第2题。"
+        }
+      ]
+    },
+    {
+      "schemaVersion": "5",
+      "id": "q-1603fbb2703c1c03",
+      "revision": 1,
+      "paperId": "p-1603fbb2703c1c29",
+      "paperOrder": 3,
+      "number": {
+        "display": "L0 第3题",
+        "major": {
+          "display": "L0",
+          "value": "0"
+        },
+        "minor": {
+          "display": "3",
+          "value": "3"
+        },
+        "parts": []
+      },
+      "classification": {
+        "primaryModuleId": "compilation_linking",
+        "moduleIds": [
+          "compilation_linking"
+        ],
+        "tags": [
+          "Lab0",
+          "gcc"
+        ]
+      },
+      "type": "single-choice",
+      "stem": {
+        "format": "markdown",
+        "text": "### 3.（2 分）\n\n下列关于 `gcc` 编译过程的说法，正确的是："
+      },
+      "options": [
+        {
+          "id": "A",
+          "content": {
+            "format": "markdown",
+            "text": "`gcc -E` 进行编译并生成汇编代码"
+          }
+        },
+        {
+          "id": "B",
+          "content": {
+            "format": "markdown",
+            "text": "`gcc -S` 生成汇编代码但不进行汇编和链接"
+          }
+        },
+        {
+          "id": "C",
+          "content": {
+            "format": "markdown",
+            "text": "`gcc -c` 生成可执行文件"
+          }
+        },
+        {
+          "id": "D",
+          "content": {
+            "format": "markdown",
+            "text": "`gcc -o` 用于指定编译优化等级"
+          }
+        }
+      ],
+      "solution": {
+        "state": "available",
+        "grading": "choice",
+        "correctOptionIds": [
+          "B"
+        ],
+        "reference": {
+          "format": "markdown",
+          "text": "答案：B。\n\n对 C 源文件，`-E` 停在预处理后，`-S` 生成汇编代码，`-c` 生成目标文件。`-o` 指定输出文件名，优化等级使用大写的 `-O`。"
+        },
+        "provenance": {
+          "origin": "official",
+          "crossChecked": null,
+          "note": "选项字母来自随卷纯答案。若有补充说明，系题库编写。"
+        }
+      },
+      "publication": {
+        "state": "published",
+        "basis": "source-import",
+        "reviewer": null,
+        "reviewedAt": null,
+        "issues": []
+      },
+      "sources": [
+        {
+          "document": "原文/Lab测验/2026-labtest/exam.pdf",
+          "provenance": "reflow",
+          "editorNote": "第2页，L0 第3题。"
+        },
+        {
+          "document": "原文/Lab测验/2026-labtest/answers.pdf",
+          "provenance": "reflow",
+          "editorNote": "第1页，L0 第3题。"
+        }
+      ]
+    },
+    {
+      "schemaVersion": "5",
+      "id": "q-1603fbb2703c1c04",
+      "revision": 1,
+      "paperId": "p-1603fbb2703c1c29",
+      "paperOrder": 4,
+      "number": {
+        "display": "L0 第4题",
+        "major": {
+          "display": "L0",
+          "value": "0"
+        },
+        "minor": {
+          "display": "4",
+          "value": "4"
+        },
+        "parts": []
+      },
+      "classification": {
+        "primaryModuleId": "ecf_and_system_io",
+        "moduleIds": [
+          "ecf_and_system_io"
+        ],
+        "tags": [
+          "Lab0",
+          "ps"
+        ]
+      },
+      "type": "single-choice",
+      "stem": {
+        "format": "markdown",
+        "text": "### 4.（2 分）\n\n下列关于 `ps` 命令的说法，正确的是："
+      },
+      "options": [
+        {
+          "id": "A",
+          "content": {
+            "format": "markdown",
+            "text": "`ps -e` 只显示当前终端的进程"
+          }
+        },
+        {
+          "id": "B",
+          "content": {
+            "format": "markdown",
+            "text": "`ps aux` 可显示系统中所有用户的所有进程"
+          }
+        },
+        {
+          "id": "C",
+          "content": {
+            "format": "markdown",
+            "text": "`ps` 默认按 CPU 占用排序"
+          }
+        },
+        {
+          "id": "D",
+          "content": {
+            "format": "markdown",
+            "text": "`ps -p` 用于杀死进程"
+          }
+        }
+      ],
+      "solution": {
+        "state": "available",
+        "grading": "choice",
+        "correctOptionIds": [
+          "B"
+        ],
+        "reference": {
+          "format": "markdown",
+          "text": "答案：B。\n\n在 Linux 中，`a` 与 `x` 合用可列出所有用户的进程，包括没有控制终端的进程。`u` 选择面向用户的输出格式。`-e` 选择全部进程，`-p` 按 PID 选择进程。"
+        },
+        "provenance": {
+          "origin": "official",
+          "crossChecked": null,
+          "note": "选项字母来自随卷纯答案。若有补充说明，系题库编写。"
+        }
+      },
+      "publication": {
+        "state": "published",
+        "basis": "source-import",
+        "reviewer": null,
+        "reviewedAt": null,
+        "issues": []
+      },
+      "sources": [
+        {
+          "document": "原文/Lab测验/2026-labtest/exam.pdf",
+          "provenance": "reflow",
+          "editorNote": "第2页，L0 第4题。"
+        },
+        {
+          "document": "原文/Lab测验/2026-labtest/answers.pdf",
+          "provenance": "reflow",
+          "editorNote": "第1页，L0 第4题。"
+        }
+      ]
+    },
+    {
+      "schemaVersion": "5",
+      "id": "q-1603fbb2703c1c05",
+      "revision": 1,
+      "paperId": "p-1603fbb2703c1c29",
+      "paperOrder": 5,
+      "number": {
+        "display": "L0 第5题",
+        "major": {
+          "display": "L0",
+          "value": "0"
+        },
+        "minor": {
+          "display": "5",
+          "value": "5"
+        },
+        "parts": []
+      },
+      "classification": {
+        "primaryModuleId": "network",
+        "moduleIds": [
+          "network"
+        ],
+        "tags": [
+          "Lab0",
+          "scp"
+        ]
+      },
+      "type": "single-choice",
+      "stem": {
+        "format": "markdown",
+        "text": "### 5.（2 分）\n\n下列关于 `scp` 命令的说法，正确的是："
+      },
+      "options": [
+        {
+          "id": "A",
+          "content": {
+            "format": "markdown",
+            "text": "`scp` 只能在本机之间复制文件"
+          }
+        },
+        {
+          "id": "B",
+          "content": {
+            "format": "markdown",
+            "text": "`scp -r` 可以递归复制整个目录"
+          }
+        },
+        {
+          "id": "C",
+          "content": {
+            "format": "markdown",
+            "text": "`scp` 默认使用 FTP 协议传输"
+          }
+        },
+        {
+          "id": "D",
+          "content": {
+            "format": "markdown",
+            "text": "`scp` 不能指定远程端口"
+          }
+        }
+      ],
+      "solution": {
+        "state": "available",
+        "grading": "choice",
+        "correctOptionIds": [
+          "B"
+        ],
+        "reference": {
+          "format": "markdown",
+          "text": "答案：B。\n\n`scp` 支持远程复制，`-r` 递归复制目录，`-P` 指定远程端口。传输使用 SSH 连接。"
+        },
+        "provenance": {
+          "origin": "official",
+          "crossChecked": null,
+          "note": "选项字母来自随卷纯答案。若有补充说明，系题库编写。"
+        }
+      },
+      "publication": {
+        "state": "published",
+        "basis": "source-import",
+        "reviewer": null,
+        "reviewedAt": null,
+        "issues": []
+      },
+      "sources": [
+        {
+          "document": "原文/Lab测验/2026-labtest/exam.pdf",
+          "provenance": "reflow",
+          "editorNote": "第2–3页，L0 第5题。"
+        },
+        {
+          "document": "原文/Lab测验/2026-labtest/answers.pdf",
+          "provenance": "reflow",
+          "editorNote": "第1页，L0 第5题。"
+        }
+      ]
+    },
+    {
+      "schemaVersion": "5",
+      "id": "q-1603fbb2703c1c06",
+      "revision": 1,
+      "paperId": "p-1603fbb2703c1c29",
+      "paperOrder": 6,
+      "number": {
+        "display": "L0 第6题",
+        "major": {
+          "display": "L0",
+          "value": "0"
+        },
+        "minor": {
+          "display": "6",
+          "value": "6"
+        },
+        "parts": []
+      },
+      "classification": {
+        "primaryModuleId": "compilation_linking",
+        "moduleIds": [
+          "compilation_linking"
+        ],
+        "tags": [
+          "Lab0",
+          "Makefile"
+        ]
+      },
+      "type": "single-choice",
+      "stem": {
+        "format": "markdown",
+        "text": "### 6.（2 分）\n\n在 Makefile 中，下列写法表示“变量 `CC` 的值为 `gcc`”的是："
+      },
+      "options": [
+        {
+          "id": "A",
+          "content": {
+            "format": "markdown",
+            "text": "`CC = gcc`"
+          }
+        },
+        {
+          "id": "B",
+          "content": {
+            "format": "markdown",
+            "text": "`CC : gcc`"
+          }
+        },
+        {
+          "id": "C",
+          "content": {
+            "format": "markdown",
+            "text": "`#define CC gcc`"
+          }
+        },
+        {
+          "id": "D",
+          "content": {
+            "format": "markdown",
+            "text": "`set CC gcc`"
+          }
+        }
+      ],
+      "solution": {
+        "state": "available",
+        "grading": "choice",
+        "correctOptionIds": [
+          "A"
+        ],
+        "reference": {
+          "format": "markdown",
+          "text": "答案：A。\n\n`=` 是 Makefile 的变量赋值运算符。`CC : gcc` 描述目标与依赖，行首的 `#` 引入注释。"
+        },
+        "provenance": {
+          "origin": "official",
+          "crossChecked": null,
+          "note": "选项字母来自随卷纯答案。若有补充说明，系题库编写。"
+        }
+      },
+      "publication": {
+        "state": "published",
+        "basis": "source-import",
+        "reviewer": null,
+        "reviewedAt": null,
+        "issues": []
+      },
+      "sources": [
+        {
+          "document": "原文/Lab测验/2026-labtest/exam.pdf",
+          "provenance": "reflow",
+          "editorNote": "第3页，L0 第6题。"
+        },
+        {
+          "document": "原文/Lab测验/2026-labtest/answers.pdf",
+          "provenance": "reflow",
+          "editorNote": "第1页，L0 第6题。"
+        }
+      ]
+    },
+    {
+      "schemaVersion": "5",
+      "id": "q-1603fbb2703c1c07",
+      "revision": 1,
+      "paperId": "p-1603fbb2703c1c29",
+      "paperOrder": 7,
+      "number": {
+        "display": "L0 第7题",
+        "major": {
+          "display": "L0",
+          "value": "0"
+        },
+        "minor": {
+          "display": "7",
+          "value": "7"
+        },
+        "parts": []
+      },
+      "classification": {
+        "primaryModuleId": "ecf_and_system_io",
+        "moduleIds": [
+          "ecf_and_system_io"
+        ],
+        "tags": [
+          "Lab0",
+          "chmod"
+        ]
+      },
+      "type": "single-choice",
+      "stem": {
+        "format": "markdown",
+        "text": "### 7.（2 分）\n\n执行命令 `chmod 644 report.txt` 后，该文件的权限是："
+      },
+      "options": [
+        {
+          "id": "A",
+          "content": {
+            "format": "markdown",
+            "text": "所有者：读写（`rw-`），组：读（`r--`），其他：读（`r--`）"
+          }
+        },
+        {
+          "id": "B",
+          "content": {
+            "format": "markdown",
+            "text": "所有者：读写执行（`rwx`），组：读写（`rw-`），其他：读（`r--`）"
+          }
+        },
+        {
+          "id": "C",
+          "content": {
+            "format": "markdown",
+            "text": "所有者：读（`r--`），组：读写（`rw-`），其他：读写（`rw-`）"
+          }
+        },
+        {
+          "id": "D",
+          "content": {
+            "format": "markdown",
+            "text": "所有者：读写（`rw-`），组：读写（`rw-`），其他：无权限（`---`）"
+          }
+        }
+      ],
+      "solution": {
+        "state": "available",
+        "grading": "choice",
+        "correctOptionIds": [
+          "A"
+        ],
+        "reference": {
+          "format": "markdown",
+          "text": "答案：A。\n\n三位八进制数依次对应所有者、组和其他用户。`6 = 4 + 2` 表示读写，`4` 表示只读。"
+        },
+        "provenance": {
+          "origin": "official",
+          "crossChecked": null,
+          "note": "选项字母来自随卷纯答案。若有补充说明，系题库编写。"
+        }
+      },
+      "publication": {
+        "state": "published",
+        "basis": "source-import",
+        "reviewer": null,
+        "reviewedAt": null,
+        "issues": []
+      },
+      "sources": [
+        {
+          "document": "原文/Lab测验/2026-labtest/exam.pdf",
+          "provenance": "reflow",
+          "editorNote": "第3页，L0 第7题。"
+        },
+        {
+          "document": "原文/Lab测验/2026-labtest/answers.pdf",
+          "provenance": "reflow",
+          "editorNote": "第1页，L0 第7题。"
+        }
+      ]
+    },
+    {
+      "schemaVersion": "5",
+      "id": "q-1603fbb2703c1c08",
+      "revision": 1,
+      "paperId": "p-1603fbb2703c1c29",
+      "paperOrder": 8,
+      "number": {
+        "display": "L0 第8题",
+        "major": {
+          "display": "L0",
+          "value": "0"
+        },
+        "minor": {
+          "display": "8",
+          "value": "8"
+        },
+        "parts": []
+      },
+      "classification": {
+        "primaryModuleId": "ecf_and_system_io",
+        "moduleIds": [
+          "ecf_and_system_io"
+        ],
+        "tags": [
+          "Lab0",
+          "find"
+        ]
+      },
+      "type": "single-choice",
+      "stem": {
+        "format": "markdown",
+        "text": "### 8.（2 分）\n\n要查找当前目录及其子目录下所有扩展名为 `.log` 的文件，应使用："
+      },
+      "options": [
+        {
+          "id": "A",
+          "content": {
+            "format": "markdown",
+            "text": "`find . -name \"*.log\"`"
+          }
+        },
+        {
+          "id": "B",
+          "content": {
+            "format": "markdown",
+            "text": "`grep \".log\"`"
+          }
+        },
+        {
+          "id": "C",
+          "content": {
+            "format": "markdown",
+            "text": "`locate *.log`"
+          }
+        },
+        {
+          "id": "D",
+          "content": {
+            "format": "markdown",
+            "text": "`which .log`"
+          }
+        }
+      ],
+      "solution": {
+        "state": "available",
+        "grading": "choice",
+        "correctOptionIds": [
+          "A"
+        ],
+        "reference": {
+          "format": "markdown",
+          "text": "答案：A。\n\n`find` 从 `.` 递归查找，`-name` 按名称匹配。引号防止 shell 提前展开通配符。如果要严格限定为普通文件，还可加上 `-type f`。"
+        },
+        "provenance": {
+          "origin": "official",
+          "crossChecked": null,
+          "note": "选项字母来自随卷纯答案。若有补充说明，系题库编写。"
+        }
+      },
+      "publication": {
+        "state": "published",
+        "basis": "source-import",
+        "reviewer": null,
+        "reviewedAt": null,
+        "issues": []
+      },
+      "sources": [
+        {
+          "document": "原文/Lab测验/2026-labtest/exam.pdf",
+          "provenance": "reflow",
+          "editorNote": "第3页，L0 第8题。"
+        },
+        {
+          "document": "原文/Lab测验/2026-labtest/answers.pdf",
+          "provenance": "reflow",
+          "editorNote": "第1页，L0 第8题。"
+        }
+      ]
+    },
+    {
+      "schemaVersion": "5",
+      "id": "q-1603fbb2703c1c09",
+      "revision": 1,
+      "paperId": "p-1603fbb2703c1c29",
+      "paperOrder": 9,
+      "number": {
+        "display": "L0 第9题",
+        "major": {
+          "display": "L0",
+          "value": "0"
+        },
+        "minor": {
+          "display": "9",
+          "value": "9"
+        },
+        "parts": []
+      },
+      "classification": {
+        "primaryModuleId": "ecf_and_system_io",
+        "moduleIds": [
+          "ecf_and_system_io"
+        ],
+        "tags": [
+          "Lab0",
+          "top"
+        ]
+      },
+      "type": "single-choice",
+      "stem": {
+        "format": "markdown",
+        "text": "### 9.（2 分）\n\n要实时动态查看系统进程状态和 CPU、内存占用，应使用："
+      },
+      "options": [
+        {
+          "id": "A",
+          "content": {
+            "format": "markdown",
+            "text": "`top`"
+          }
+        },
+        {
+          "id": "B",
+          "content": {
+            "format": "markdown",
+            "text": "`df`"
+          }
+        },
+        {
+          "id": "C",
+          "content": {
+            "format": "markdown",
+            "text": "`du`"
+          }
+        },
+        {
+          "id": "D",
+          "content": {
+            "format": "markdown",
+            "text": "`free -h`"
+          }
+        }
+      ],
+      "solution": {
+        "state": "available",
+        "grading": "choice",
+        "correctOptionIds": [
+          "A"
+        ],
+        "reference": {
+          "format": "markdown",
+          "text": "答案：A。\n\n`top` 周期性刷新进程资源占用。`df` 和 `du` 用于查看磁盘空间使用情况，`free -h` 显示系统整体的内存使用情况。"
+        },
+        "provenance": {
+          "origin": "official",
+          "crossChecked": null,
+          "note": "选项字母来自随卷纯答案。若有补充说明，系题库编写。"
+        }
+      },
+      "publication": {
+        "state": "published",
+        "basis": "source-import",
+        "reviewer": null,
+        "reviewedAt": null,
+        "issues": []
+      },
+      "sources": [
+        {
+          "document": "原文/Lab测验/2026-labtest/exam.pdf",
+          "provenance": "reflow",
+          "editorNote": "第3页，L0 第9题。"
+        },
+        {
+          "document": "原文/Lab测验/2026-labtest/answers.pdf",
+          "provenance": "reflow",
+          "editorNote": "第1页，L0 第9题。"
+        }
+      ]
+    },
+    {
+      "schemaVersion": "5",
+      "id": "q-1603fbb2703c1c10",
+      "revision": 1,
+      "paperId": "p-1603fbb2703c1c29",
+      "paperOrder": 10,
+      "number": {
+        "display": "L0 第10题",
+        "major": {
+          "display": "L0",
+          "value": "0"
+        },
+        "minor": {
+          "display": "10",
+          "value": "10"
+        },
+        "parts": []
+      },
+      "classification": {
+        "primaryModuleId": "compilation_linking",
+        "moduleIds": [
+          "compilation_linking"
+        ],
+        "tags": [
+          "Lab0",
+          "ldd"
+        ]
+      },
+      "type": "single-choice",
+      "stem": {
+        "format": "markdown",
+        "text": "### 10.（2 分）\n\n查看某个可执行文件依赖哪些共享库，应使用："
+      },
+      "options": [
+        {
+          "id": "A",
+          "content": {
+            "format": "markdown",
+            "text": "`nm`"
+          }
+        },
+        {
+          "id": "B",
+          "content": {
+            "format": "markdown",
+            "text": "`ldd`"
+          }
+        },
+        {
+          "id": "C",
+          "content": {
+            "format": "markdown",
+            "text": "`objdump -d`"
+          }
+        },
+        {
+          "id": "D",
+          "content": {
+            "format": "markdown",
+            "text": "`readelf -h`"
+          }
+        }
+      ],
+      "solution": {
+        "state": "available",
+        "grading": "choice",
+        "correctOptionIds": [
+          "B"
+        ],
+        "reference": {
+          "format": "markdown",
+          "text": "答案：B。\n\n`ldd` 列出动态链接依赖。`nm` 列出符号，`objdump -d` 进行反汇编，`readelf -h` 查看 ELF 文件头。"
+        },
+        "provenance": {
+          "origin": "official",
+          "crossChecked": null,
+          "note": "选项字母来自随卷纯答案。若有补充说明，系题库编写。"
+        }
+      },
+      "publication": {
+        "state": "published",
+        "basis": "source-import",
+        "reviewer": null,
+        "reviewedAt": null,
+        "issues": []
+      },
+      "sources": [
+        {
+          "document": "原文/Lab测验/2026-labtest/exam.pdf",
+          "provenance": "reflow",
+          "editorNote": "第3页，L0 第10题。"
+        },
+        {
+          "document": "原文/Lab测验/2026-labtest/answers.pdf",
+          "provenance": "reflow",
+          "editorNote": "第1页，L0 第10题。"
+        }
+      ]
+    },
+    {
+      "schemaVersion": "5",
+      "id": "q-1603fbb2703c1c11",
+      "revision": 1,
+      "paperId": "p-1603fbb2703c1c29",
+      "paperOrder": 11,
+      "number": {
+        "display": "L1 第11题",
+        "major": {
+          "display": "L1",
+          "value": "1"
+        },
+        "minor": {
+          "display": "11",
+          "value": "11"
+        },
+        "parts": []
+      },
+      "classification": {
+        "primaryModuleId": "data_representation",
+        "moduleIds": [
+          "data_representation"
+        ],
+        "tags": [
+          "Lab1",
+          "DataLab",
+          "grayToBinary"
+        ]
+      },
+      "type": "single-choice",
+      "stem": {
+        "format": "markdown",
+        "text": "### 11.（2 分）\n\n以下给出 `grayToBinary` 函数的一种实现。设参数 `x` 的二进制表示为 `x[31]x[30]...x[1]x[0]`，其中 `x[0]` 为最低位。对于 `0 <= i <= 27`，执行前两条赋值语句后，`x2[i]` 的值可以表示为：\n\n```c\n/*\n * grayToBinary - convert a 31-bit Gray code to binary (0 <= x <= TMax)\n * The binary value b of Gray code g satisfies\n *   b[i] = g[i] ^ g[i+1] ^ ... ^ g[MSB]\n * i.e. b is the prefix-XOR of g from the most significant bit down.\n * Examples: grayToBinary(0)=0, grayToBinary(1)=1, grayToBinary(3)=2,\n *           grayToBinary(2)=3, grayToBinary(6)=4\n * Hint: a prefix-XOR over 32 bits can be done in log-many steps by\n *       \"doubling\" the shift distance (1, 2, 4, 8, 16).\n */\nint grayToBinary(int x) {\n    int x1, x2, x3, x4, x5;\n    x1 = x ^ (x >> 1);\n    x2 = x1 ^ (x1 >> 2);\n    x3 = x2 ^ (x2 >> 4);\n    x4 = x3 ^ (x3 >> 8);\n    x5 = x4 ^ (x4 >> 16);\n    return x5;\n}\n```"
+      },
+      "options": [
+        {
+          "id": "A",
+          "content": {
+            "format": "markdown",
+            "text": "`x[i] ^ x[i+2]`"
+          }
+        },
+        {
+          "id": "B",
+          "content": {
+            "format": "markdown",
+            "text": "`x[i] ^ x[i+1] ^ x[i+2]`"
+          }
+        },
+        {
+          "id": "C",
+          "content": {
+            "format": "markdown",
+            "text": "`x[i] ^ x[i+1] ^ x[i+2] ^ x[i+3]`"
+          }
+        },
+        {
+          "id": "D",
+          "content": {
+            "format": "markdown",
+            "text": "`x[i] ^ x[i+1] ^ x[i+3]`"
+          }
+        }
+      ],
+      "solution": {
+        "state": "available",
+        "grading": "choice",
+        "correctOptionIds": [
+          "C"
+        ],
+        "reference": {
+          "format": "markdown",
+          "text": "答案：C。\n\n第一步得到 `x1[i] = x[i] ^ x[i+1]`。第二步取 `x1[i] ^ x1[i+2]`，展开后恰好是从第 `i` 位开始的连续四位异或。"
+        },
+        "provenance": {
+          "origin": "official",
+          "crossChecked": null,
+          "note": "选项字母来自随卷纯答案。若有补充说明，系题库编写。"
+        }
+      },
+      "publication": {
+        "state": "published",
+        "basis": "source-import",
+        "reviewer": null,
+        "reviewedAt": null,
+        "issues": []
+      },
+      "sources": [
+        {
+          "document": "原文/Lab测验/2026-labtest/exam.pdf",
+          "provenance": "reflow",
+          "editorNote": "第3–4页，L1 第11题。"
+        },
+        {
+          "document": "原文/Lab测验/2026-labtest/answers.pdf",
+          "provenance": "reflow",
+          "editorNote": "第1页，L1 第11题。"
+        }
+      ]
+    },
+    {
+      "schemaVersion": "5",
+      "id": "q-1603fbb2703c1c12",
+      "revision": 1,
+      "paperId": "p-1603fbb2703c1c29",
+      "paperOrder": 12,
+      "number": {
+        "display": "L1 第12题",
+        "major": {
+          "display": "L1",
+          "value": "1"
+        },
+        "minor": {
+          "display": "12",
+          "value": "12"
+        },
+        "parts": []
+      },
+      "classification": {
+        "primaryModuleId": "data_representation",
+        "moduleIds": [
+          "data_representation"
+        ],
+        "tags": [
+          "Lab1",
+          "DataLab",
+          "float_greater"
+        ]
+      },
+      "type": "single-choice",
+      "stem": {
+        "format": "markdown",
+        "text": "### 12.（2 分）\n\n`float_greater` 函数的参数 `x`、`y` 分别表示两个单精度浮点数的位模式。若 `x` 对应的浮点数大于 `y` 对应的浮点数，函数应返回 1，否则返回 0。若任一参数为 NaN，也应返回 0。某同学给出了下面的实现。以下哪一组输入会使该实现返回错误结果？\n\n```c\n/*\n * float_greater - Return 1 if x > y, and 0 otherwise.\n * Both arguments are passed as unsigned int's, but they are to be\n * interpreted as the bit-level representation of single-precision\n * floating point values.\n * If either argument is NaN, x > y is false, so return 0.\n */\nunsigned float_greater(unsigned x, unsigned y) {\n    unsigned ax = x & 0x7FFFFFFFu;\n    unsigned ay = y & 0x7FFFFFFFu;\n    unsigned sx = x >> 31;\n    unsigned sy = y >> 31;\n\n    if (ax > 0x7F800000u || ay > 0x7F800000u)\n        return 0;\n    if (sx != sy)\n        return sy;\n    if (sx)\n        return y > x;\n    return x > y;\n}\n```"
+      },
+      "options": [
+        {
+          "id": "A",
+          "content": {
+            "format": "markdown",
+            "text": "`x = 0xBF800000u`，`y = 0xC0000000u`"
+          }
+        },
+        {
+          "id": "B",
+          "content": {
+            "format": "markdown",
+            "text": "`x = 0x80000000u`，`y = 0x00000000u`"
+          }
+        },
+        {
+          "id": "C",
+          "content": {
+            "format": "markdown",
+            "text": "`x = 0x00000000u`，`y = 0x80000000u`"
+          }
+        },
+        {
+          "id": "D",
+          "content": {
+            "format": "markdown",
+            "text": "`x = 0x3F800000u`，`y = 0xBF800000u`"
+          }
+        }
+      ],
+      "solution": {
+        "state": "available",
+        "grading": "choice",
+        "correctOptionIds": [
+          "C"
+        ],
+        "reference": {
+          "format": "markdown",
+          "text": "答案：C。\n\n正零和负零相等，两个方向的严格大于比较都应为假。C 中符号不同，代码直接返回 `sy = 1`，误判正零大于负零。B 恰好返回 0。"
+        },
+        "provenance": {
+          "origin": "official",
+          "crossChecked": null,
+          "note": "选项字母来自随卷纯答案。若有补充说明，系题库编写。"
+        }
+      },
+      "publication": {
+        "state": "published",
+        "basis": "source-import",
+        "reviewer": null,
+        "reviewedAt": null,
+        "issues": []
+      },
+      "sources": [
+        {
+          "document": "原文/Lab测验/2026-labtest/exam.pdf",
+          "provenance": "reflow",
+          "editorNote": "第4页，L1 第12题。"
+        },
+        {
+          "document": "原文/Lab测验/2026-labtest/answers.pdf",
+          "provenance": "reflow",
+          "editorNote": "第1页，L1 第12题。"
+        }
+      ]
+    },
+    {
+      "schemaVersion": "5",
+      "id": "q-1603fbb2703c1c13",
+      "revision": 1,
+      "paperId": "p-1603fbb2703c1c29",
+      "paperOrder": 13,
+      "number": {
+        "display": "L1 第13题",
+        "major": {
+          "display": "L1",
+          "value": "1"
+        },
+        "minor": {
+          "display": "13",
+          "value": "13"
+        },
+        "parts": []
+      },
+      "classification": {
+        "primaryModuleId": "data_representation",
+        "moduleIds": [
+          "data_representation"
+        ],
+        "tags": [
+          "Lab1",
+          "DataLab",
+          "divpwr2"
+        ]
+      },
+      "type": "single-choice",
+      "stem": {
+        "format": "markdown",
+        "text": "### 13.（2 分）\n\n`divpwr2` 函数要求计算 `x` 除以 $2^n$ 的商，并向零取整，其中 `0 <= n <= 30`。某同学直接使用 `return x >> n;` 实现该函数，但该实现在部分负数输入下不能得到正确结果。现拟在右移前加上偏置 `bias` 进行修复。\n\n假设 `int` 为 32 位补码整数，右移为算术右移。下面哪一个选项可以填入空白处，使函数对所有合法输入均返回正确结果？\n\n```c\n/*\n * divpwr2 - Compute x / (2^n), for 0 <= n <= 30\n *   rounding toward zero.\n *   You may assume 0 <= n <= 30.\n */\nint divpwr2(int x, int n) {\n    int bias = ____________________;\n    return (x + bias) >> n;\n}\n```"
+      },
+      "options": [
+        {
+          "id": "A",
+          "content": {
+            "format": "markdown",
+            "text": "`(1 << n) + ~0`"
+          }
+        },
+        {
+          "id": "B",
+          "content": {
+            "format": "markdown",
+            "text": "`(x >> 31) & 1`"
+          }
+        },
+        {
+          "id": "C",
+          "content": {
+            "format": "markdown",
+            "text": "`(x >> 31) & (1 << n)`"
+          }
+        },
+        {
+          "id": "D",
+          "content": {
+            "format": "markdown",
+            "text": "`(x >> 31) & ((1 << n) + ~0)`"
+          }
+        }
+      ],
+      "solution": {
+        "state": "available",
+        "grading": "choice",
+        "correctOptionIds": [
+          "D"
+        ],
+        "reference": {
+          "format": "markdown",
+          "text": "答案：D。\n\n算术右移向下取整。对负数先加 $2^n-1$，再右移，即可向零取整。`x >> 31` 在负数时全为 1，在非负数时全为 0，因此只给负数加偏置。"
+        },
+        "provenance": {
+          "origin": "official",
+          "crossChecked": null,
+          "note": "选项字母来自随卷纯答案。若有补充说明，系题库编写。"
+        }
+      },
+      "publication": {
+        "state": "published",
+        "basis": "source-import",
+        "reviewer": null,
+        "reviewedAt": null,
+        "issues": []
+      },
+      "sources": [
+        {
+          "document": "原文/Lab测验/2026-labtest/exam.pdf",
+          "provenance": "reflow",
+          "editorNote": "第4–5页，L1 第13题。"
+        },
+        {
+          "document": "原文/Lab测验/2026-labtest/answers.pdf",
+          "provenance": "reflow",
+          "editorNote": "第1页，L1 第13题。"
+        }
+      ]
+    },
+    {
+      "schemaVersion": "5",
+      "id": "q-1603fbb2703c1c14",
+      "revision": 1,
+      "paperId": "p-1603fbb2703c1c29",
+      "paperOrder": 14,
+      "number": {
+        "display": "L1 第14题",
+        "major": {
+          "display": "L1",
+          "value": "1"
+        },
+        "minor": {
+          "display": "14",
+          "value": "14"
+        },
+        "parts": []
+      },
+      "classification": {
+        "primaryModuleId": "data_representation",
+        "moduleIds": [
+          "data_representation"
+        ],
+        "tags": [
+          "Lab1",
+          "DataLab",
+          "rotateLeft"
+        ]
+      },
+      "type": "single-choice",
+      "stem": {
+        "format": "markdown",
+        "text": "### 14.（2 分）\n\n`rotateLeft` 函数将 32 位整数 `x` 的位模式循环左移 `n` 位，即将左移时移出的高 `n` 位补到结果的低 `n` 位，假设 `0 <= n <= 31`。\n\n假设 `int` 为 32 位补码整数，右移为算术右移，左移按 32 位模式执行，移出的高位被丢弃。所有移位量必须在 0 至 31 之间。代码中（1）和（2）应分别填写什么，才能使函数对所有合法输入均返回正确结果？\n\n```c\n/*\n * rotateLeft - Rotate x to the left by n\n * Can assume that 0 <= n <= 31\n * Examples: rotateLeft(0x87654321,4) = 0x76543218\n */\nint rotateLeft(int x, int n) {\n    int k = _____(1)_____;\n    int mask = _____(2)_____;\n    return (x << n) | ((x >> k) & mask);\n}\n```"
+      },
+      "options": [
+        {
+          "id": "A",
+          "content": {
+            "format": "markdown",
+            "text": "（1）`32 + (~n + 1)`　（2）`~(~0 << n)`"
+          }
+        },
+        {
+          "id": "B",
+          "content": {
+            "format": "markdown",
+            "text": "（1）`(32 + (~n + 1)) & 31`　（2）`~(~0 << n)`"
+          }
+        },
+        {
+          "id": "C",
+          "content": {
+            "format": "markdown",
+            "text": "（1）`(32 + (~n + 1)) & 31`　（2）`~0 << n`"
+          }
+        },
+        {
+          "id": "D",
+          "content": {
+            "format": "markdown",
+            "text": "（1）`32 + (~n + 1)`　（2）`~0 << n`"
+          }
+        }
+      ],
+      "solution": {
+        "state": "available",
+        "grading": "choice",
+        "correctOptionIds": [
+          "B"
+        ],
+        "reference": {
+          "format": "markdown",
+          "text": "答案：B。\n\n`(32 - n) & 31` 使 `n = 0` 时右移量为 0，避免右移 32 位。`~(~0 << n)` 只保留右移结果的低 `n` 位，去掉算术右移补入的符号位。"
+        },
+        "provenance": {
+          "origin": "official",
+          "crossChecked": null,
+          "note": "选项字母来自随卷纯答案。若有补充说明，系题库编写。"
+        }
+      },
+      "publication": {
+        "state": "published",
+        "basis": "source-import",
+        "reviewer": null,
+        "reviewedAt": null,
+        "issues": []
+      },
+      "sources": [
+        {
+          "document": "原文/Lab测验/2026-labtest/exam.pdf",
+          "provenance": "reflow",
+          "editorNote": "第5页，L1 第14题。"
+        },
+        {
+          "document": "原文/Lab测验/2026-labtest/answers.pdf",
+          "provenance": "reflow",
+          "editorNote": "第1页，L1 第14题。"
+        }
+      ]
+    },
+    {
+      "schemaVersion": "5",
+      "id": "q-1603fbb2703c1c15",
+      "revision": 1,
+      "paperId": "p-1603fbb2703c1c29",
+      "paperOrder": 15,
+      "number": {
+        "display": "L1 第15题",
+        "major": {
+          "display": "L1",
+          "value": "1"
+        },
+        "minor": {
+          "display": "15",
+          "value": "15"
+        },
+        "parts": []
+      },
+      "classification": {
+        "primaryModuleId": "data_representation",
+        "moduleIds": [
+          "data_representation"
+        ],
+        "tags": [
+          "Lab1",
+          "DataLab",
+          "palindrome"
+        ]
+      },
+      "type": "single-choice",
+      "stem": {
+        "format": "markdown",
+        "text": "### 15.（2 分）\n\n`palindrome` 函数可判断一个 32 位整数的完整二进制表示（包括前导 0）是否左右对称，对称时返回 1，否则返回 0。下面的实现先反转高 16 位，再与低 16 位比较。假设 `int` 为 32 位补码整数，右移为算术右移，`x` 可取任意 `int` 值。\n\n```c\n/*\n * palindrome - return 1 if x is palindrome in binary form,\n * return 0 otherwise\n * A number is palindrome if it is the same when reversed\n * Example: palindrome(0xff0000ff) = 1,\n *          palindrome(0xff00ff00) = 0\n */\nint palindrome(int x) {\n    int left = (x >> 16) & 0xFFFF;\n    int right = x & 0xFFFF;\n    left = ((left & 0x5555) << 1) | ((left >> 1) & 0x5555);\n    left = ((left & 0x3333) << 2) | ((left >> 2) & 0x3333);\n    left = ((left & 0x0F0F) << 4) | ((left >> 4) & 0x0F0F);\n    left = ((left & 0x00FF) << 8) | ((left >> 8) & 0x00FF);\n\n    return !(left ^ right);\n}\n```\n\n以下两项修改分别独立应用于原代码，未提及的部分保持不变。这两项修改是否会改变函数返回值？\n\n① 将 `left` 的初始化语句改为 `int left = x >> 16;`。\n\n② 将四条位交换语句整体按位移量 8、4、2、1 的顺序执行，即反转这四条语句的执行顺序。"
+      },
+      "options": [
+        {
+          "id": "A",
+          "content": {
+            "format": "markdown",
+            "text": "仅①会"
+          }
+        },
+        {
+          "id": "B",
+          "content": {
+            "format": "markdown",
+            "text": "仅②会"
+          }
+        },
+        {
+          "id": "C",
+          "content": {
+            "format": "markdown",
+            "text": "①和②都不会"
+          }
+        },
+        {
+          "id": "D",
+          "content": {
+            "format": "markdown",
+            "text": "①和②都会"
+          }
+        }
+      ],
+      "solution": {
+        "state": "available",
+        "grading": "choice",
+        "correctOptionIds": [
+          "C"
+        ],
+        "reference": {
+          "format": "markdown",
+          "text": "答案：C。\n\n① 对任意输入，第一轮交换中的两次掩码都会滤掉符号扩展带来的多余位。\n\n② 每轮交换将位下标分别与 1、2、4、8 异或，四轮合起来等价于与 15 异或。异或顺序不影响结果。"
+        },
+        "provenance": {
+          "origin": "official",
+          "crossChecked": null,
+          "note": "选项字母来自随卷纯答案。若有补充说明，系题库编写。"
+        }
+      },
+      "publication": {
+        "state": "published",
+        "basis": "source-import",
+        "reviewer": null,
+        "reviewedAt": null,
+        "issues": []
+      },
+      "sources": [
+        {
+          "document": "原文/Lab测验/2026-labtest/exam.pdf",
+          "provenance": "reflow",
+          "editorNote": "第5–6页，L1 第15题。"
+        },
+        {
+          "document": "原文/Lab测验/2026-labtest/answers.pdf",
+          "provenance": "reflow",
+          "editorNote": "第1页，L1 第15题。"
+        }
+      ]
+    },
+    {
+      "schemaVersion": "5",
+      "id": "q-1603fbb2703c1c16",
+      "revision": 1,
+      "paperId": "p-1603fbb2703c1c29",
+      "paperOrder": 16,
+      "number": {
+        "display": "L2 第16题",
+        "major": {
+          "display": "L2",
+          "value": "2"
+        },
+        "minor": {
+          "display": "16",
+          "value": "16"
+        },
+        "parts": []
+      },
+      "classification": {
+        "primaryModuleId": "machine_prog",
+        "moduleIds": [
+          "machine_prog"
+        ],
+        "tags": [
+          "Lab2",
+          "BombLab"
+        ]
+      },
+      "type": "single-choice",
+      "stem": {
+        "format": "markdown",
+        "text": "### 16.（2 分）\n\n在分析某个 phase 时，发现程序读取两个整数，并将第一个整数放入 `%eax` 后执行：\n\n```asm\n    and $0xf, %eax\n```\n\n后续检查只使用处理后的第一个整数和第二个整数，不再使用第一个整数的原值。已知输入 `33 37` 可以通过该 phase，假设程序行为确定，无随机性，下列哪一项也一定可以通过？"
+      },
+      "options": [
+        {
+          "id": "A",
+          "content": {
+            "format": "markdown",
+            "text": "`17 37`"
+          }
+        },
+        {
+          "id": "B",
+          "content": {
+            "format": "markdown",
+            "text": "`33 38`"
+          }
+        },
+        {
+          "id": "C",
+          "content": {
+            "format": "markdown",
+            "text": "`16 37`"
+          }
+        },
+        {
+          "id": "D",
+          "content": {
+            "format": "markdown",
+            "text": "`15 37`"
+          }
+        }
+      ],
+      "solution": {
+        "state": "available",
+        "grading": "choice",
+        "correctOptionIds": [
+          "A"
+        ],
+        "reference": {
+          "format": "markdown",
+          "text": "答案：A。\n\n按位与只保留低 4 位。33 和 17 的低 4 位均为 1，且第二个整数同为 37。"
+        },
+        "provenance": {
+          "origin": "official",
+          "crossChecked": null,
+          "note": "选项字母来自随卷纯答案。若有补充说明，系题库编写。"
+        }
+      },
+      "publication": {
+        "state": "published",
+        "basis": "source-import",
+        "reviewer": null,
+        "reviewedAt": null,
+        "issues": []
+      },
+      "sources": [
+        {
+          "document": "原文/Lab测验/2026-labtest/exam.pdf",
+          "provenance": "reflow",
+          "editorNote": "第6页，L2 第16题。"
+        },
+        {
+          "document": "原文/Lab测验/2026-labtest/answers.pdf",
+          "provenance": "reflow",
+          "editorNote": "第1页，L2 第16题。"
+        }
+      ]
+    },
+    {
+      "schemaVersion": "5",
+      "id": "q-1603fbb2703c1c17",
+      "revision": 1,
+      "paperId": "p-1603fbb2703c1c29",
+      "paperOrder": 17,
+      "number": {
+        "display": "L2 第17题",
+        "major": {
+          "display": "L2",
+          "value": "2"
+        },
+        "minor": {
+          "display": "17",
+          "value": "17"
+        },
+        "parts": []
+      },
+      "classification": {
+        "primaryModuleId": "machine_prog",
+        "moduleIds": [
+          "machine_prog"
+        ],
+        "tags": [
+          "Lab2",
+          "BombLab",
+          "GDB"
+        ]
+      },
+      "type": "single-choice",
+      "stem": {
+        "format": "markdown",
+        "text": "### 17.（2 分）\n\n已知 `strings_not_equal` 的两个参数依次指向用户输入和内置目标字符串。字符串相同时返回 0，不同时返回非零值。GDB 当前停在下面的 `call` 指令处，该指令尚未执行，前面的 `lea` 已经执行。\n\n```asm\n1575: lea    0x1c7c(%rip), %rsi\n157c: call   strings_not_equal    # 当前停止位置\n1581: test   %eax, %eax\n1583: jne    .Lexplode\n```\n\n各选项独立判断，假设比较函数正常返回，且除选项主动设置的断点外，没有其他断点或信号中断。下列关于调试操作的说法，**错误**的是："
+      },
+      "options": [
+        {
+          "id": "A",
+          "content": {
+            "format": "markdown",
+            "text": "当前执行 `x/s $rsi`，可以直接查看用于比较的内置目标字符串，而不会执行目标程序的指令。"
+          }
+        },
+        {
+          "id": "B",
+          "content": {
+            "format": "markdown",
+            "text": "当前执行一次 `ni`，会执行 `strings_not_equal`，并在其正常返回后停在 `test` 指令执行之前。该函数内部的指令仍会实际执行。"
+          }
+        },
+        {
+          "id": "C",
+          "content": {
+            "format": "markdown",
+            "text": "执行 `break *explode_bomb`，可以在该函数第一条机器指令执行之前设置断点。命中后直接执行 `continue`，不会自动跳过这个函数。"
+          }
+        },
+        {
+          "id": "D",
+          "content": {
+            "format": "markdown",
+            "text": "从当前停止位置连续执行两次 `ni`，然后执行 `set $eax = 0`，再执行 `continue`，就可以保证 `jne` 不跳转，无论用户输入是否与目标字符串相同。"
+          }
+        }
+      ],
+      "solution": {
+        "state": "available",
+        "grading": "choice",
+        "correctOptionIds": [
+          "D"
+        ],
+        "reference": {
+          "format": "markdown",
+          "text": "答案：D。\n\n两次 `ni` 后，`test` 已执行。`jne` 读取的是零标志 ZF，单独修改 `%eax` 不会重新计算 ZF。"
+        },
+        "provenance": {
+          "origin": "official",
+          "crossChecked": null,
+          "note": "选项字母来自随卷纯答案。若有补充说明，系题库编写。"
+        }
+      },
+      "publication": {
+        "state": "published",
+        "basis": "source-import",
+        "reviewer": null,
+        "reviewedAt": null,
+        "issues": []
+      },
+      "sources": [
+        {
+          "document": "原文/Lab测验/2026-labtest/exam.pdf",
+          "provenance": "reflow",
+          "editorNote": "第6–7页，L2 第17题。"
+        },
+        {
+          "document": "原文/Lab测验/2026-labtest/answers.pdf",
+          "provenance": "reflow",
+          "editorNote": "第1页，L2 第17题。"
+        }
+      ]
+    },
+    {
+      "schemaVersion": "5",
+      "id": "q-1603fbb2703c1c18",
+      "revision": 1,
+      "paperId": "p-1603fbb2703c1c29",
+      "paperOrder": 18,
+      "number": {
+        "display": "L2 第18题",
+        "major": {
+          "display": "L2",
+          "value": "2"
+        },
+        "minor": {
+          "display": "18",
+          "value": "18"
+        },
+        "parts": []
+      },
+      "classification": {
+        "primaryModuleId": "machine_prog",
+        "moduleIds": [
+          "machine_prog"
+        ],
+        "tags": [
+          "Lab2",
+          "BombLab",
+          "跳转表"
+        ]
+      },
+      "type": "single-choice",
+      "stem": {
+        "format": "markdown",
+        "text": "### 18.（2 分）\n\n某同学使用 GDB 调试 Bomb Lab 的 `phase_3`，在 `*phase_3 + 0x36` 处设置断点，并输入 `2 0`。程序停在地址 `0x1610` 对应的 `movslq` 指令执行之前，假设此时寄存器信息如下：\n\n```text\n(gdb) info registers eax rdx rip\neax   0x2\nrdx   0x0000555555557300\nrip   0x0000555555555610 <phase_3+0x36>\n```\n\n下面给出 `phase_3` 的反汇编与跳转表数据，其中 `sscanf` 的格式字符串为 `\"%d %d\"`。为使该 phase 通过，需要将输入改为 `2 m`。\n\n`objdump -s -j .rodata` 的部分输出如下（省略右侧字符列）：\n\n```text\n3300 20e3ffff 66e3ffff 30e3ffff 37e3ffff\n3310 3ee3ffff 45e3ffff 4ce3ffff 53e3ffff\n```\n\n`phase_3` 的完整反汇编如下，省略机器码字节列：\n\n```asm\n00000000000015da <phase_3>:\n    15da: subq   $0x18, %rsp\n    15de: leaq   0x8(%rsp), %rcx\n    15e3: leaq   0xc(%rsp), %rdx\n    15e8: leaq   0x2079(%rip), %rsi\n    15ef: movl   $0x0, %eax\n    15f4: callq  0x1160 <__isoc99_sscanf@plt>\n    15f9: cmpl   $0x1, %eax\n    15fc: jle    0x1619\n    15fe: cmpl   $0x7, 0xc(%rsp)\n    1603: ja     0x165a\n    1605: movl   0xc(%rsp), %eax\n    1609: leaq   0x1cf0(%rip), %rdx    # 0x3300\n    1610: movslq (%rdx,%rax,4), %rax   # 断点\n    1614: addq   %rdx, %rax\n    1617: jmpq   *%rax\n    1619: callq  0x1c8a <explode_bomb>\n    161e: jmp    0x15fe\n    1620: movl   $0x232, %eax\n    1625: cmpl   %eax, 0x8(%rsp)\n    1629: jne    0x166d\n    162b: addq   $0x18, %rsp\n    162f: retq\n    1630: movl   $0x370, %eax\n    1635: jmp    0x1625\n    1637: movl   $0x277, %eax\n    163c: jmp    0x1625\n    163e: movl   $0x2e5, %eax\n    1643: jmp    0x1625\n    1645: movl   $0x248, %eax\n    164a: jmp    0x1625\n    164c: movl   $0x37f, %eax\n    1651: jmp    0x1625\n    1653: movl   $0x31e, %eax\n    1658: jmp    0x1625\n    165a: callq  0x1c8a <explode_bomb>\n    165f: movl   $0x0, %eax\n    1664: jmp    0x1625\n    1666: movl   $0x2b2, %eax\n    166b: jmp    0x1625\n    166d: callq  0x1c8a <explode_bomb>\n    1672: jmp    0x162b\n```\n\n各选项独立判断。下列关于该程序的说法，**错误**的是："
+      },
+      "options": [
+        {
+          "id": "A",
+          "content": {
+            "format": "markdown",
+            "text": "成功读取两个整数后，第一个整数只有在 0～7 范围内才能通过范围检查，负数同样会在读取跳转表之前触发 `explode_bomb`。"
+          }
+        },
+        {
+          "id": "B",
+          "content": {
+            "format": "markdown",
+            "text": "在题设断点处，执行 `x/wx $rdx`，显示的数据值为 `0xffffe320`。"
+          }
+        },
+        {
+          "id": "C",
+          "content": {
+            "format": "markdown",
+            "text": "在题设寄存器现场下，原程序执行到 `jmp *%rax` 时，跳转目标为 `0x0000555555555666`。"
+          }
+        },
+        {
+          "id": "D",
+          "content": {
+            "format": "markdown",
+            "text": "在原程序中，要使输入 `2 m` 通过本关，`m` 应取 880。"
+          }
+        }
+      ],
+      "solution": {
+        "state": "available",
+        "grading": "choice",
+        "correctOptionIds": [
+          "C"
+        ],
+        "reference": {
+          "format": "markdown",
+          "text": "答案：C。\n\n索引 2 对应第三项，小端字节 `30 e3 ff ff` 表示有符号偏移 `-0x1cd0`。加到表基址后得到 `0x0000555555555630`，该分支的立即数为 `0x370`，即 880。"
+        },
+        "provenance": {
+          "origin": "official",
+          "crossChecked": null,
+          "note": "选项字母来自随卷纯答案。若有补充说明，系题库编写。"
+        }
+      },
+      "publication": {
+        "state": "published",
+        "basis": "source-import",
+        "reviewer": null,
+        "reviewedAt": null,
+        "issues": []
+      },
+      "sources": [
+        {
+          "document": "原文/Lab测验/2026-labtest/exam.pdf",
+          "provenance": "reflow",
+          "editorNote": "第7–8页，L2 第18题。"
+        },
+        {
+          "document": "原文/Lab测验/2026-labtest/answers.pdf",
+          "provenance": "reflow",
+          "editorNote": "第1页，L2 第18题。"
+        }
+      ]
+    },
+    {
+      "schemaVersion": "5",
+      "id": "q-1603fbb2703c1c19",
+      "revision": 1,
+      "paperId": "p-1603fbb2703c1c29",
+      "paperOrder": 19,
+      "number": {
+        "display": "L2 第19题",
+        "major": {
+          "display": "L2",
+          "value": "2"
+        },
+        "minor": {
+          "display": "19",
+          "value": "19"
+        },
+        "parts": []
+      },
+      "classification": {
+        "primaryModuleId": "machine_prog",
+        "moduleIds": [
+          "machine_prog"
+        ],
+        "tags": [
+          "Lab2",
+          "BombLab",
+          "递归"
+        ]
+      },
+      "type": "single-choice",
+      "stem": {
+        "format": "markdown",
+        "text": "### 19.（2 分）\n\n下面是 Bomb Lab 中 `phase_4` 及其调用的 `func4` 的反汇编代码，其中 `sscanf` 的格式字符串为 `\"%d %d\"`。\n\n某同学分析代码时，认为 `func4` 中用于保存中间结果的 `%ebp` 可以替换为 `%ecx`，因此仅将标记①②两条指令中的 `%ebp` 改为 `%ecx`，其余代码保持不变。\n\n对原程序和修改后的程序分别运行，下列哪一组选项给出的输入，均不会使对应程序的 `phase_4` 爆炸？\n\n以下为原程序的反汇编，省略机器码字节列。\n\n```asm\n00000000000016ab <phase_4>:\n    16ab: pushq %rbp\n    16ac: pushq %rbx\n    16ad: subq  $0x18, %rsp\n    16b1: leaq  0x8(%rsp), %rcx\n    16b6: leaq  0xc(%rsp), %rdx\n    16bb: leaq  0x1fa6(%rip), %rsi\n    16c2: movl  $0x0, %eax\n    16c7: callq 0x1160 <__isoc99_sscanf@plt>\n    16cc: cmpl  $0x2, %eax\n    16cf: jne   0x16d8\n    16d1: cmpl  $0x5, 0xc(%rsp)\n    16d6: je    0x16dd\n    16d8: callq 0x1c8a <explode_bomb>\n    16dd: movl  $0x0, %ebp\n    16e2: movl  $0x0, %ebx\n    16e7: jmp   0x16f5\n    16e9: movl  %ebx, %edi\n    16eb: callq 0x1674 <func4>\n    16f0: addl  %eax, %ebp\n    16f2: addl  $0x1, %ebx\n    16f5: cmpl  %ebx, 0xc(%rsp)\n    16f9: jg    0x16e9\n    16fb: cmpl  %ebp, 0x8(%rsp)\n    16ff: jne   0x1708\n    1701: addq  $0x18, %rsp\n    1705: popq  %rbx\n    1706: popq  %rbp\n    1707: retq\n    1708: callq 0x1c8a <explode_bomb>\n    170d: jmp   0x1701\n\n0000000000001674 <func4>:\n    1674: testl %edi, %edi\n    1676: jle   0x16a1\n    1678: pushq %rbp\n    1679: pushq %rbx\n    167a: subq  $0x8, %rsp\n    167e: movl  %edi, %ebx\n    1680: cmpl  $0x1, %edi\n    1683: je    0x16a7\n    1685: leal  -0x1(%rdi), %edi\n    1688: callq 0x1674 <func4>\n    168d: leal  (%rax,%rax), %ebp    # ①\n    1690: leal  -0x2(%rbx), %edi\n    1693: callq 0x1674 <func4>\n    1698: addl  %ebp, %eax           # ②\n    169a: addq  $0x8, %rsp\n    169e: popq  %rbx\n    169f: popq  %rbp\n    16a0: retq\n    16a1: movl  $0x0, %eax\n    16a6: retq\n    16a7: movl  %edi, %eax\n    16a9: jmp   0x169a\n```"
+      },
+      "options": [
+        {
+          "id": "A",
+          "content": {
+            "format": "markdown",
+            "text": "原程序输入 `5 20`，修改后程序输入 `5 12`。"
+          }
+        },
+        {
+          "id": "B",
+          "content": {
+            "format": "markdown",
+            "text": "原程序输入 `5 49`，修改后程序输入 `5 12`。"
+          }
+        },
+        {
+          "id": "C",
+          "content": {
+            "format": "markdown",
+            "text": "原程序输入 `5 20`，修改后程序输入 `5 21`。"
+          }
+        },
+        {
+          "id": "D",
+          "content": {
+            "format": "markdown",
+            "text": "原程序输入 `5 49`，修改后程序输入 `5 21`。"
+          }
+        }
+      ],
+      "solution": {
+        "state": "available",
+        "grading": "choice",
+        "correctOptionIds": [
+          "A"
+        ],
+        "reference": {
+          "format": "markdown",
+          "text": "答案：A。\n\n循环累加 `func4(0)` 到 `func4(4)`。原程序保存并恢复 `%rbp`，五个返回值为 0、1、2、5、12，和为 20。\n\n修改后，`func4(4)` 的第二次递归调用 `func4(2)` 将 `%ecx` 从 10 改为 2，返回值变成 `2 + 2 = 4`。前四项不变，总和为 12。"
+        },
+        "provenance": {
+          "origin": "official",
+          "crossChecked": null,
+          "note": "选项字母来自随卷纯答案。若有补充说明，系题库编写。"
+        }
+      },
+      "publication": {
+        "state": "published",
+        "basis": "source-import",
+        "reviewer": null,
+        "reviewedAt": null,
+        "issues": []
+      },
+      "sources": [
+        {
+          "document": "原文/Lab测验/2026-labtest/exam.pdf",
+          "provenance": "reflow",
+          "editorNote": "第8–9页，L2 第19题。"
+        },
+        {
+          "document": "原文/Lab测验/2026-labtest/answers.pdf",
+          "provenance": "reflow",
+          "editorNote": "第1页，L2 第19题。"
+        }
+      ]
+    },
+    {
+      "schemaVersion": "5",
+      "id": "q-1603fbb2703c1c20",
+      "revision": 1,
+      "paperId": "p-1603fbb2703c1c29",
+      "paperOrder": 20,
+      "number": {
+        "display": "L2 第20题",
+        "major": {
+          "display": "L2",
+          "value": "2"
+        },
+        "minor": {
+          "display": "20",
+          "value": "20"
+        },
+        "parts": []
+      },
+      "classification": {
+        "primaryModuleId": "machine_prog",
+        "moduleIds": [
+          "machine_prog"
+        ],
+        "tags": [
+          "Lab2",
+          "BombLab",
+          "链表"
+        ]
+      },
+      "type": "single-choice",
+      "stem": {
+        "format": "markdown",
+        "text": "### 20.（2 分）\n\n下面是根据 `phase_6` 改编的关卡。假设采用 x86-64 小端序，`int` 占 4 字节，指针占 8 字节，节点结构如下：\n\n```c\nstruct Node {\n    int value;\n    int id;\n    struct Node *next;\n};\n```\n\n链表头指针 `head = 0x6040`。下表按 `x/2gx` 的格式给出每个节点起始的两个连续 8 字节值，所有数值均为十六进制。对每组候选输入独立运行，开始时节点内存均恢复为表中的初始状态。\n\n| 节点地址 | 第一个 8 字节值 | 第二个 8 字节值 |\n| --- | --- | --- |\n| `0x6040` | `0x0000000300000028` | `0x00000000000060a0` |\n| `0x6060` | `0x0000000600000028` | `0x00000000000060e0` |\n| `0x6080` | `0x000000050000005a` | `0x00000000000060c0` |\n| `0x60a0` | `0x00000001fffffff9` | `0x0000000000006060` |\n| `0x60c0` | `0x00000004fffffff9` | `0x0000000000000000` |\n| `0x60e0` | `0x000000020000000c` | `0x0000000000006080` |\n\n输入六个十进制整数 `a[0]`～`a[5]`，必须是 1～6 的一个排列，否则爆炸。程序先选出全部节点，再重连链表。选择与重连的完整过程如下：\n\n```c\nstruct Node *selected[6];\nfor (int i = 0; i < 6; ++i) {\n    struct Node *p = head;\n    for (int j = 1; j < a[i]; ++j) p = p->next;\n    selected[i] = p;\n}\nfor (int i = 0; i < 5; ++i)\n    selected[i]->next = selected[i+1];\nselected[5]->next = NULL;\n```\n\n随后令 `%rbx = selected[0]`、`%ebp = 5`，执行下面的汇编检查。\n\n```asm\n.Lcheck:\n    movq 0x8(%rbx), %rax\n    movl (%rax), %eax\n    cmpl %eax, (%rbx)\n    jge  .Lnext\n    call explode_bomb\n.Lnext:\n    movq 0x8(%rbx), %rbx\n    subl $1, %ebp\n    jne  .Lcheck\n```\n\n下列哪项给出了一组不会使 bomb 爆炸的输入？"
+      },
+      "options": [
+        {
+          "id": "A",
+          "content": {
+            "format": "markdown",
+            "text": "`2 6 4 1 3 5`"
+          }
+        },
+        {
+          "id": "B",
+          "content": {
+            "format": "markdown",
+            "text": "`5 3 6 2 1 4`"
+          }
+        },
+        {
+          "id": "C",
+          "content": {
+            "format": "markdown",
+            "text": "`5 3 1 4 6 2`"
+          }
+        },
+        {
+          "id": "D",
+          "content": {
+            "format": "markdown",
+            "text": "`2 6 5 1 3 4`"
+          }
+        }
+      ],
+      "solution": {
+        "state": "available",
+        "grading": "choice",
+        "correctOptionIds": [
+          "C"
+        ],
+        "reference": {
+          "format": "markdown",
+          "text": "答案：C。\n\n按原链表的 `next` 顺序，六个位置的有符号值依次为 40、−7、40、12、90、−7。输入按位置选择节点，`jge` 要求值非递增。C 对应 90、40、40、12、−7、−7。"
+        },
+        "provenance": {
+          "origin": "official",
+          "crossChecked": null,
+          "note": "选项字母来自随卷纯答案。若有补充说明，系题库编写。"
+        }
+      },
+      "publication": {
+        "state": "published",
+        "basis": "source-import",
+        "reviewer": null,
+        "reviewedAt": null,
+        "issues": []
+      },
+      "sources": [
+        {
+          "document": "原文/Lab测验/2026-labtest/exam.pdf",
+          "provenance": "reflow",
+          "editorNote": "第9–10页，L2 第20题。"
+        },
+        {
+          "document": "原文/Lab测验/2026-labtest/answers.pdf",
+          "provenance": "reflow",
+          "editorNote": "第1页，L2 第20题。"
+        }
+      ]
+    },
+    {
+      "schemaVersion": "5",
+      "id": "q-1603fbb2703c1c21",
+      "revision": 1,
+      "paperId": "p-1603fbb2703c1c29",
+      "paperOrder": 21,
+      "number": {
+        "display": "L3 第21题",
+        "major": {
+          "display": "L3",
+          "value": "3"
+        },
+        "minor": {
+          "display": "21",
+          "value": "21"
+        },
+        "parts": []
+      },
+      "classification": {
+        "primaryModuleId": "machine_prog",
+        "moduleIds": [
+          "machine_prog"
+        ],
+        "tags": [
+          "Lab3",
+          "AttackLab",
+          "栈保护"
+        ]
+      },
+      "type": "single-choice",
+      "stem": {
+        "format": "markdown",
+        "text": "### 21.（2 分）\n\n某目标程序启用了栈金丝雀（canary）和栈不可执行保护。下列说法正确的是："
+      },
+      "options": [
+        {
+          "id": "A",
+          "content": {
+            "format": "markdown",
+            "text": "如果金丝雀检查通过，就可以断定函数未发生越界写入，保存的返回地址也未被修改。"
+          }
+        },
+        {
+          "id": "B",
+          "content": {
+            "format": "markdown",
+            "text": "ROP 执行的是程序已有指令，因此即使保存的金丝雀值与预期值不同，也不会影响通过上述检查。"
+          }
+        },
+        {
+          "id": "C",
+          "content": {
+            "format": "markdown",
+            "text": "如果某次内存写入能修改返回地址，同时不改变金丝雀值，就可能通过检查。进行栈不可执行保护也不能保证阻止 ROP。"
+          }
+        },
+        {
+          "id": "D",
+          "content": {
+            "format": "markdown",
+            "text": "如果再启用地址空间布局随机化（ASLR）技术，即使程序仍存在越界写入漏洞，也不可能覆盖栈中保存的返回地址。"
+          }
+        }
+      ],
+      "solution": {
+        "state": "available",
+        "grading": "choice",
+        "correctOptionIds": [
+          "C"
+        ],
+        "reference": {
+          "format": "markdown",
+          "text": "答案：C。\n\n金丝雀检查只验证特定位置的值，栈不可执行保护限制栈上指令的执行，ASLR 改变内存布局。三者都不能代替内存访问的边界检查。"
+        },
+        "provenance": {
+          "origin": "official",
+          "crossChecked": null,
+          "note": "选项字母来自随卷纯答案。若有补充说明，系题库编写。"
+        }
+      },
+      "publication": {
+        "state": "published",
+        "basis": "source-import",
+        "reviewer": null,
+        "reviewedAt": null,
+        "issues": []
+      },
+      "sources": [
+        {
+          "document": "原文/Lab测验/2026-labtest/exam.pdf",
+          "provenance": "reflow",
+          "editorNote": "第10–11页，L3 第21题。"
+        },
+        {
+          "document": "原文/Lab测验/2026-labtest/answers.pdf",
+          "provenance": "reflow",
+          "editorNote": "第1页，L3 第21题。"
+        }
+      ]
+    },
+    {
+      "schemaVersion": "5",
+      "id": "q-1603fbb2703c1c22",
+      "revision": 1,
+      "paperId": "p-1603fbb2703c1c29",
+      "paperOrder": 22,
+      "number": {
+        "display": "L3 第22题",
+        "major": {
+          "display": "L3",
+          "value": "3"
+        },
+        "minor": {
+          "display": "22",
+          "value": "22"
+        },
+        "parts": []
+      },
+      "classification": {
+        "primaryModuleId": "machine_prog",
+        "moduleIds": [
+          "machine_prog"
+        ],
+        "tags": [
+          "Lab3",
+          "AttackLab",
+          "GDB"
+        ]
+      },
+      "type": "single-choice",
+      "stem": {
+        "format": "markdown",
+        "text": "### 22.（2 分）\n\n在 AttackLab 中，`hex2raw` 工具用于将表示十六进制的字符串转换为字节序列，以便将攻击代码注入到目标程序中。GDB 调试器用于调试目标程序，分析程序的运行状态和内存布局。假设现在需要调试一个名为 `ctarget` 的目标程序，有一个包含十六进制字符串的文件 `hex.txt`，下列哪个选项是**错误**的？"
+      },
+      "options": [
+        {
+          "id": "A",
+          "content": {
+            "format": "markdown",
+            "text": "如果我们想要以十六进制格式打印出寄存器 `$rdi` 的值，可以使用命令 `x/x $rdi`。"
+          }
+        },
+        {
+          "id": "B",
+          "content": {
+            "format": "markdown",
+            "text": "在 GDB 中，可以使用命令 `run < input.txt` 将文件 `input.txt` 的内容作为输入传递给目标程序。"
+          }
+        },
+        {
+          "id": "C",
+          "content": {
+            "format": "markdown",
+            "text": "在得到文件 `raw.bin` 后，可以使用命令 `./ctarget < raw.bin` 将 `raw.bin` 作为输入传递给目标程序 `ctarget`。"
+          }
+        },
+        {
+          "id": "D",
+          "content": {
+            "format": "markdown",
+            "text": "如果修改了 `hex.txt` 文件内容，不必重新编译 `hex2raw` 工具也能正确转换新的内容。"
+          }
+        }
+      ],
+      "solution": {
+        "state": "available",
+        "grading": "choice",
+        "correctOptionIds": [
+          "A"
+        ],
+        "reference": {
+          "format": "markdown",
+          "text": "答案：A。\n\nGDB 的 `x` 命令按地址查看内存，和读取寄存器本身的值是两个操作。"
+        },
+        "provenance": {
+          "origin": "official",
+          "crossChecked": null,
+          "note": "选项字母来自随卷纯答案。若有补充说明，系题库编写。"
+        }
+      },
+      "publication": {
+        "state": "published",
+        "basis": "source-import",
+        "reviewer": null,
+        "reviewedAt": null,
+        "issues": []
+      },
+      "sources": [
+        {
+          "document": "原文/Lab测验/2026-labtest/exam.pdf",
+          "provenance": "reflow",
+          "editorNote": "第11页，L3 第22题。"
+        },
+        {
+          "document": "原文/Lab测验/2026-labtest/answers.pdf",
+          "provenance": "reflow",
+          "editorNote": "第1页，L3 第22题。"
+        }
+      ]
+    },
+    {
+      "schemaVersion": "5",
+      "id": "q-1603fbb2703c1c23",
+      "revision": 1,
+      "paperId": "p-1603fbb2703c1c29",
+      "paperOrder": 23,
+      "number": {
+        "display": "L3 第23题",
+        "major": {
+          "display": "L3",
+          "value": "3"
+        },
+        "minor": {
+          "display": "23",
+          "value": "23"
+        },
+        "parts": []
+      },
+      "classification": {
+        "primaryModuleId": "machine_prog",
+        "moduleIds": [
+          "machine_prog"
+        ],
+        "tags": [
+          "Lab3",
+          "AttackLab",
+          "小端序"
+        ]
+      },
+      "type": "single-choice",
+      "stem": {
+        "format": "markdown",
+        "text": "### 23.（2 分）\n\n在 x86-64、小端序环境下，`ctarget` 的 `getbuf` 包含以下指令：\n\n```asm\n    401c84: subq  $0x18, %rsp\n    401c88: movq  %rsp, %rdi\n    401c8b: callq Gets\n    401c90: movl  $0x1, %eax\n    401c95: addq  $0x18, %rsp\n    401c99: retq\n```\n\n某同学准备将保存的返回地址槽写成测试值 `0x0000000000420a7f`，并在执行 `ret` 前检查覆写结果。`payload.hex` 中前 24 个字节均为 `41`，随后是：\n\n```text\n7f 0a 42 00 00 00 00 00\n```\n\n已知读入前，`getbuf` 保存的返回地址为 `0x0000000000401eee`。`Gets` 遇到输入字节 `0x0a` 或 EOF 时结束，并在已复制内容后写入一个 `0x00`。\n\n该同学执行：\n\n```text\n$ ./hex2raw < payload.hex > payload.raw\n$ gdb ./ctarget\n(gdb) b *0x401c99\n(gdb) run -q < payload.raw\n```\n\n程序正常命中断点，此时尚未执行 `ret`。此时执行 `x/gx $rsp` 的读数为："
+      },
+      "options": [
+        {
+          "id": "A",
+          "content": {
+            "format": "markdown",
+            "text": "`0x0000000000420a7f`"
+          }
+        },
+        {
+          "id": "B",
+          "content": {
+            "format": "markdown",
+            "text": "`0x000000000040007f`"
+          }
+        },
+        {
+          "id": "C",
+          "content": {
+            "format": "markdown",
+            "text": "`0x0000000000000a7f`"
+          }
+        },
+        {
+          "id": "D",
+          "content": {
+            "format": "markdown",
+            "text": "`0x000000000000007f`"
+          }
+        }
+      ],
+      "solution": {
+        "state": "available",
+        "grading": "choice",
+        "correctOptionIds": [
+          "B"
+        ],
+        "reference": {
+          "format": "markdown",
+          "text": "答案：B。"
+        },
+        "provenance": {
+          "origin": "official",
+          "crossChecked": null,
+          "note": "选项字母来自随卷纯答案。若有补充说明，系题库编写。"
+        }
+      },
+      "publication": {
+        "state": "published",
+        "basis": "source-import",
+        "reviewer": null,
+        "reviewedAt": null,
+        "issues": []
+      },
+      "sources": [
+        {
+          "document": "原文/Lab测验/2026-labtest/exam.pdf",
+          "provenance": "reflow",
+          "editorNote": "第11页，L3 第23题。"
+        },
+        {
+          "document": "原文/Lab测验/2026-labtest/answers.pdf",
+          "provenance": "reflow",
+          "editorNote": "第1页，L3 第23题。"
+        }
+      ]
+    },
+    {
+      "schemaVersion": "5",
+      "id": "q-1603fbb2703c1c24",
+      "revision": 1,
+      "paperId": "p-1603fbb2703c1c29",
+      "paperOrder": 24,
+      "number": {
+        "display": "L3 第24题",
+        "major": {
+          "display": "L3",
+          "value": "3"
+        },
+        "minor": {
+          "display": "24",
+          "value": "24"
+        },
+        "parts": []
+      },
+      "classification": {
+        "primaryModuleId": "machine_prog",
+        "moduleIds": [
+          "machine_prog"
+        ],
+        "tags": [
+          "Lab3",
+          "AttackLab",
+          "寄存器"
+        ]
+      },
+      "type": "single-choice",
+      "stem": {
+        "format": "markdown",
+        "text": "### 24.（2 分）\n\n在 2026 AttackLab 的 Phase 4 中，某同学构造了如下 ROP 链。除填充外，每项均占 8 字节，按内存地址从低到高排列：\n\n```text\n24 字节填充 | Gpop | 0x000000007145e9b2 | Gmov | touch2 入口地址\n```\n\n其中原 `Gpop` 和 `Gmov` 为：\n\n```asm\n# 原 Gpop\n0x401f69: popq %rax\n0x401f6a: nop\n0x401f6b: nop\n0x401f6c: nop\n0x401f6d: retq\n# Gmov\n0x401f7f: movq %rax, %rdi\n0x401f82: retq\n```\n\n此外，程序中存在以下机器码及其常规反汇编结果：\n\n```asm\n0x401f7d: c7 07 48 89 c7 c3    movl $0xc3c78948,(%rdi)\n0x401f83: c3                   retq\n```\n\n若从地址 `0x401f80` 开始解码，则得到：\n\n```asm\n0x401f80: movl %eax, %edi\n0x401f82: retq\n```\n\n已知 cookie 为 `0x7145e9b2`，`touch2` 的参数类型为 `unsigned int`，通过以下指令比较参数与 cookie：\n\n```asm\n    cmpl %edi, cookie(%rip)\n```\n\n设进入 `Gpop` 第一条指令、尚未执行时，`%rsp = S`。各选项中的修改均独立进行，假设所述指令序列正常执行至 `touch2` 入口。下列说法**错误**的是："
+      },
+      "options": [
+        {
+          "id": "A",
+          "content": {
+            "format": "markdown",
+            "text": "`0x401f80` 位于 `0x401f7d` 处 `movl` 指令的立即数字节内部，但仍可作为 gadget 入口。处理器会从该地址开始重新解码，不会先执行 `0x401f7d` 处的 `movl`。"
+          }
+        },
+        {
+          "id": "B",
+          "content": {
+            "format": "markdown",
+            "text": "若将数据槽改为 `0xaabbccdd7145e9b2`，并将 `Gmov` 地址替换为 `0x401f80`，则到达 `touch2` 入口时，`%rdi = 0xaabbccdd7145e9b2`。"
+          }
+        },
+        {
+          "id": "C",
+          "content": {
+            "format": "markdown",
+            "text": "使用原 `Gmov` 或将其地址替换为 `0x401f80`，到达 `touch2` 入口时均有 `%rsp = S + 0x18`。数据槽中的 `0x000000007145e9b2` 由 `popq` 取出，不会被这条链中的 `retq` 当作跳转地址。"
+          }
+        },
+        {
+          "id": "D",
+          "content": {
+            "format": "markdown",
+            "text": "保留原 `Gpop`，仅将数据槽改为 `0xaabbccdd7145e9b2`，到达 `touch2` 入口时，虽然 `%rdi` 的高 32 位不为零，但传入参数仍满足其与 cookie 的比较条件。"
+          }
+        }
+      ],
+      "solution": {
+        "state": "available",
+        "grading": "choice",
+        "correctOptionIds": [
+          "B"
+        ],
+        "reference": {
+          "format": "markdown",
+          "text": "答案：B。"
+        },
+        "provenance": {
+          "origin": "official",
+          "crossChecked": null,
+          "note": "选项字母来自随卷纯答案。若有补充说明，系题库编写。"
+        }
+      },
+      "publication": {
+        "state": "published",
+        "basis": "source-import",
+        "reviewer": null,
+        "reviewedAt": null,
+        "issues": []
+      },
+      "sources": [
+        {
+          "document": "原文/Lab测验/2026-labtest/exam.pdf",
+          "provenance": "reflow",
+          "editorNote": "第11–12页，L3 第24题。"
+        },
+        {
+          "document": "原文/Lab测验/2026-labtest/answers.pdf",
+          "provenance": "reflow",
+          "editorNote": "第1页，L3 第24题。"
+        }
+      ]
+    },
+    {
+      "schemaVersion": "5",
+      "id": "q-1603fbb2703c1c25",
+      "revision": 1,
+      "paperId": "p-1603fbb2703c1c29",
+      "paperOrder": 25,
+      "number": {
+        "display": "L3 第25题",
+        "major": {
+          "display": "L3",
+          "value": "3"
+        },
+        "minor": {
+          "display": "25",
+          "value": "25"
+        },
+        "parts": []
+      },
+      "classification": {
+        "primaryModuleId": "machine_prog",
+        "moduleIds": [
+          "machine_prog"
+        ],
+        "tags": [
+          "Lab3",
+          "AttackLab",
+          "栈"
+        ]
+      },
+      "type": "single-choice",
+      "stem": {
+        "format": "markdown",
+        "text": "### 25.（2 分）\n\n在 x86-64 环境下，AttackLab 的 Phase 5 要求通过 ROP 调用 `touch3(char *sval)`，并使 `%rdi` 指向 cookie 的字符串表示。某同学已通过前面的 gadget 将偏移量 `K` 存入 `%rsi`，接下来执行如下 ROP 链片段，按内存地址从低到高排列：\n\n```text\nGbase | Gmov | Gadd | Gmov | touch3 | cookie 字符串\n```\n\n其中 `Gbase`、`Gmov`、`Gadd` 和 `touch3` 均表示对应的入口地址，每个地址槽占 8 字节。字符串以 `00` 结尾，紧接在 `touch3` 地址槽之后。相关 gadget 如下（省略 `nop` 指令）：\n\n```asm\nGbase:\n    movq %rsp, %rax\n    retq\n\nGmov:\n    movq %rax, %rdi\n    retq\n\nGadd:\n    leaq (%rdi,%rsi), %rax\n    retq\n\nGret:\n    retq\n```\n\n设原链片段进入 `Gbase` 第一条指令、尚未执行时，`%rsp = S`。各选项中的修改均独立针对原链片段进行，未提及的内容保持不变。假设所述序列均正常执行至 `touch3` 入口，且进入 `Gbase` 前 `%rsi` 已设为相应的 `K`。下列说法**错误**的是："
+      },
+      "options": [
+        {
+          "id": "A",
+          "content": {
+            "format": "markdown",
+            "text": "原链片段应取 `K = 0x20`，才能使到达 `touch3` 入口时的 `%rdi` 指向 cookie 字符串。"
+          }
+        },
+        {
+          "id": "B",
+          "content": {
+            "format": "markdown",
+            "text": "`Gadd` 计算 `%rdi` 与 `%rsi` 的和并存入 `%rax`，不会读取该和所表示的内存地址处的数据。"
+          }
+        },
+        {
+          "id": "C",
+          "content": {
+            "format": "markdown",
+            "text": "若在原链片段的 `Gbase` 地址槽之前插入一个 `Gret` 地址槽，使原片段及字符串整体后移 8 字节，则应将 `K` 从 `0x20` 改为 `0x28`。"
+          }
+        },
+        {
+          "id": "D",
+          "content": {
+            "format": "markdown",
+            "text": "原链取 `K = 0x20`，若仅将最后一个 `Gmov` 地址槽替换为 `Gret`，则到达 `touch3` 入口时，`%rax = S + 0x20`，但 `%rdi = S`。"
+          }
+        }
+      ],
+      "solution": {
+        "state": "available",
+        "grading": "choice",
+        "correctOptionIds": [
+          "C"
+        ],
+        "reference": {
+          "format": "markdown",
+          "text": "答案：C。"
+        },
+        "provenance": {
+          "origin": "official",
+          "crossChecked": null,
+          "note": "选项字母来自随卷纯答案。若有补充说明，系题库编写。"
+        }
+      },
+      "publication": {
+        "state": "published",
+        "basis": "source-import",
+        "reviewer": null,
+        "reviewedAt": null,
+        "issues": []
+      },
+      "sources": [
+        {
+          "document": "原文/Lab测验/2026-labtest/exam.pdf",
+          "provenance": "reflow",
+          "editorNote": "第12–13页，L3 第25题。"
+        },
+        {
+          "document": "原文/Lab测验/2026-labtest/answers.pdf",
+          "provenance": "reflow",
+          "editorNote": "第1页，L3 第25题。"
+        }
+      ]
+    },
+    {
+      "schemaVersion": "5",
+      "id": "q-1603fbb2703c1c26",
+      "revision": 1,
+      "paperId": "p-1603fbb2703c1c29",
+      "paperOrder": 26,
+      "number": {
+        "display": "L4 第26题",
+        "major": {
+          "display": "L4",
+          "value": "4"
+        },
+        "minor": {
+          "display": "26",
+          "value": "26"
+        },
+        "parts": []
+      },
+      "classification": {
+        "primaryModuleId": "processor_arch",
+        "moduleIds": [
+          "processor_arch"
+        ],
+        "tags": [
+          "Lab4",
+          "ArchLab",
+          "rsum_list"
+        ]
+      },
+      "type": "single-choice",
+      "stem": {
+        "format": "markdown",
+        "text": "### 26.（2 分）\n\nArchLab Part A 要求用 Y86-64 实现递归函数 `rsum_list`。空链表返回 0，非空链表返回所有结点的 `val` 之和。链表节点结构如下：\n\n```c\nstruct node {\n    long val;\n    struct node *next;\n};\n```\n\n调用时，`%rdi` 指向图中的头结点，栈已正确初始化。\n\n```text\n%rdi → [ val=3 | next ] → [ val=5 | next ] → [ val=7 | next=0 ]\n```\n\n某同学提交了以下实现。\n\n```asm\nrsum_list:\n    andq   %rdi, %rdi\n    je     Empty\n    mrmovq 0(%rdi), %rsi\n    mrmovq 8(%rdi), %rdi\n    call   rsum_list\n    addq   %rsi, %rax\n    ret\nEmpty:\n    xorq   %rax, %rax\n    ret\n```\n\n对图中的链表调用 `rsum_list`，原程序的返回值是多少？若只在 `call rsum_list` 紧前和紧后各插入一条指令，哪组指令能使函数正确求和？"
+      },
+      "options": [
+        {
+          "id": "A",
+          "content": {
+            "format": "markdown",
+            "text": "14，`pushq %rsi`、`popq %rsi`"
+          }
+        },
+        {
+          "id": "B",
+          "content": {
+            "format": "markdown",
+            "text": "21，`pushq %rsi`、`popq %rsi`"
+          }
+        },
+        {
+          "id": "C",
+          "content": {
+            "format": "markdown",
+            "text": "21，`pushq %rdi`、`popq %rdi`"
+          }
+        },
+        {
+          "id": "D",
+          "content": {
+            "format": "markdown",
+            "text": "14，`pushq %rdi`、`popq %rdi`"
+          }
+        }
+      ],
+      "solution": {
+        "state": "available",
+        "grading": "choice",
+        "correctOptionIds": [
+          "B"
+        ],
+        "reference": {
+          "format": "markdown",
+          "text": "答案：B。\n\n最后一个非空结点把 `%rsi` 写成 7，原程序返回时连续三次加 7。每层在递归前保存自己的 `%rsi`，返回后恢复它，就能依次加上 7、5 和 3。"
+        },
+        "provenance": {
+          "origin": "official",
+          "crossChecked": null,
+          "note": "选项字母来自随卷纯答案。若有补充说明，系题库编写。"
+        }
+      },
+      "publication": {
+        "state": "published",
+        "basis": "source-import",
+        "reviewer": null,
+        "reviewedAt": null,
+        "issues": []
+      },
+      "sources": [
+        {
+          "document": "原文/Lab测验/2026-labtest/exam.pdf",
+          "provenance": "reflow",
+          "editorNote": "第13–14页，L4 第26题。"
+        },
+        {
+          "document": "原文/Lab测验/2026-labtest/answers.pdf",
+          "provenance": "reflow",
+          "editorNote": "第1页，L4 第26题。"
+        }
+      ]
+    },
+    {
+      "schemaVersion": "5",
+      "id": "q-1603fbb2703c1c27",
+      "revision": 1,
+      "paperId": "p-1603fbb2703c1c29",
+      "paperOrder": 27,
+      "number": {
+        "display": "L4 第27题",
+        "major": {
+          "display": "L4",
+          "value": "4"
+        },
+        "minor": {
+          "display": "27",
+          "value": "27"
+        },
+        "parts": []
+      },
+      "classification": {
+        "primaryModuleId": "processor_arch",
+        "moduleIds": [
+          "processor_arch"
+        ],
+        "tags": [
+          "Lab4",
+          "ArchLab",
+          "pipe_s3b"
+        ]
+      },
+      "type": "single-choice",
+      "stem": {
+        "format": "markdown",
+        "text": "### 27.（2 分）\n\n在 ArchLab Part B 的 `pipe_s3b` 中，译码阶段通过以下 HCL 代码选择操作数 `d_valA`。\n\n```text\nu64 d_valA = [\n    d_srcA == e_dstM : e_valM; // (1)\n    d_srcA == e_dstE : e_valE; // (2)\n    1 : reg_read.valA;\n];\n```\n\n某周期，E 阶段执行 `popq %rsp`，D 阶段译码紧随其后的 `rrmovq %rsp, %rbx`。此时 `d_srcA`、`e_dstM` 和 `e_dstE` 三个信号的值都等于 `%rsp` 的寄存器编号。若只交换上面代码中（1）（2）两个分支的顺序，则交换后这一周期的 `d_valA` 取自哪个信号？"
+      },
+      "options": [
+        {
+          "id": "A",
+          "content": {
+            "format": "markdown",
+            "text": "`e_valM`"
+          }
+        },
+        {
+          "id": "B",
+          "content": {
+            "format": "markdown",
+            "text": "`reg_read.valA`"
+          }
+        },
+        {
+          "id": "C",
+          "content": {
+            "format": "markdown",
+            "text": "`e_valE`"
+          }
+        },
+        {
+          "id": "D",
+          "content": {
+            "format": "markdown",
+            "text": "沿用上一周期的 `d_valA`"
+          }
+        }
+      ],
+      "solution": {
+        "state": "available",
+        "grading": "choice",
+        "correctOptionIds": [
+          "C"
+        ],
+        "reference": {
+          "format": "markdown",
+          "text": "答案：C。\n\n两个条件同时成立，HCL 按顺序选择第一个满足条件的分支。交换后（2）优先，输出 `e_valE`。"
+        },
+        "provenance": {
+          "origin": "official",
+          "crossChecked": null,
+          "note": "选项字母来自随卷纯答案。若有补充说明，系题库编写。"
+        }
+      },
+      "publication": {
+        "state": "published",
+        "basis": "source-import",
+        "reviewer": null,
+        "reviewedAt": null,
+        "issues": []
+      },
+      "sources": [
+        {
+          "document": "原文/Lab测验/2026-labtest/exam.pdf",
+          "provenance": "reflow",
+          "editorNote": "第14页，L4 第27题。"
+        },
+        {
+          "document": "原文/Lab测验/2026-labtest/answers.pdf",
+          "provenance": "reflow",
+          "editorNote": "第1页，L4 第27题。"
+        }
+      ]
+    },
+    {
+      "schemaVersion": "5",
+      "id": "q-1603fbb2703c1c28",
+      "revision": 1,
+      "paperId": "p-1603fbb2703c1c29",
+      "paperOrder": 28,
+      "number": {
+        "display": "L4 第28题",
+        "major": {
+          "display": "L4",
+          "value": "4"
+        },
+        "minor": {
+          "display": "28",
+          "value": "28"
+        },
+        "parts": []
+      },
+      "classification": {
+        "primaryModuleId": "processor_arch",
+        "moduleIds": [
+          "processor_arch"
+        ],
+        "tags": [
+          "Lab4",
+          "ArchLab",
+          "pipe_std"
+        ]
+      },
+      "type": "single-choice",
+      "stem": {
+        "format": "markdown",
+        "text": "### 28.（2 分）\n\n在 ArchLab 的五级流水线架构 `pipe_std` 中，某周期 E 阶段执行 `addq %rax, %rsp`，D 阶段译码紧随其后的 `ret`。其中 `d_srcA` 和 `d_srcB` 均为 `%rsp` 的寄存器编号。\n\n假设处理器正常执行，且当前无分支预测错误。为控制该周期末的流水线寄存器更新，`f_stall`、`d_stall`、`d_bubble` 和 `e_bubble` 应分别取何值？"
+      },
+      "options": [
+        {
+          "id": "A",
+          "content": {
+            "format": "markdown",
+            "text": "`f_stall=1`，`d_stall=0`，`d_bubble=1`，`e_bubble=0`"
+          }
+        },
+        {
+          "id": "B",
+          "content": {
+            "format": "markdown",
+            "text": "`f_stall=1`，`d_stall=1`，`d_bubble=0`，`e_bubble=1`"
+          }
+        },
+        {
+          "id": "C",
+          "content": {
+            "format": "markdown",
+            "text": "`f_stall=1`，`d_stall=1`，`d_bubble=0`，`e_bubble=0`"
+          }
+        },
+        {
+          "id": "D",
+          "content": {
+            "format": "markdown",
+            "text": "`f_stall=1`，`d_stall=1`，`d_bubble=1`，`e_bubble=1`"
+          }
+        }
+      ],
+      "solution": {
+        "state": "available",
+        "grading": "choice",
+        "correctOptionIds": [
+          "A"
+        ],
+        "reference": {
+          "format": "markdown",
+          "text": "答案：A。\n\n`addq` 的结果能从 E 级转发，没有加载使用冒险。`ret` 可进入 E 级，但返回地址尚未就绪，需要暂停取指并向 D 级注入气泡。"
+        },
+        "provenance": {
+          "origin": "official",
+          "crossChecked": null,
+          "note": "选项字母来自随卷纯答案。若有补充说明，系题库编写。"
+        }
+      },
+      "publication": {
+        "state": "published",
+        "basis": "source-import",
+        "reviewer": null,
+        "reviewedAt": null,
+        "issues": []
+      },
+      "sources": [
+        {
+          "document": "原文/Lab测验/2026-labtest/exam.pdf",
+          "provenance": "reflow",
+          "editorNote": "第14页，L4 第28题。"
+        },
+        {
+          "document": "原文/Lab测验/2026-labtest/answers.pdf",
+          "provenance": "reflow",
+          "editorNote": "第1页，L4 第28题。"
+        }
+      ]
+    },
+    {
+      "schemaVersion": "5",
+      "id": "q-1603fbb2703c1c29",
+      "revision": 1,
+      "paperId": "p-1603fbb2703c1c29",
+      "paperOrder": 29,
+      "number": {
+        "display": "L4 第29题",
+        "major": {
+          "display": "L4",
+          "value": "4"
+        },
+        "minor": {
+          "display": "29",
+          "value": "29"
+        },
+        "parts": []
+      },
+      "classification": {
+        "primaryModuleId": "processor_arch",
+        "moduleIds": [
+          "processor_arch"
+        ],
+        "tags": [
+          "Lab4",
+          "ArchLab",
+          "条件码"
+        ]
+      },
+      "type": "single-choice",
+      "stem": {
+        "format": "markdown",
+        "text": "### 29.（2 分）\n\n在 ArchLab Part C 中，某同学准备以标准五级流水线架构 `pipe_std` 为基础优化 `ncopy.hcl`。他运行命令 `./bin/ysim --arch pipe_std -I`，得到如下传播顺序：\n\n```text\npropagate order:\nlv.1: aluB e_dstM m_dstE d_icode aluA e_stall mem_read e_ifun\n      e_icode w_valE d_srcA d_dstM prog_stat w_dstE m_icode e_valA m_dstM\n      alufun f_pc e_stat mem_data d_valC w_dstM w_bubble mem_write mem_addr\n      f_bubble d_dstE m_valE d_stat w_stall m_stall d_srcB w_valM d_ifun\n      prog_term d_stall f_stall\nlv.2: alu imem dmem reg_file e_valE f_align f_icode f_ifun m_valM\n      m_stat d_rvalA d_rvalB instr_valid need_regids need_valC m_bubble\n      set_cc f_stat\nlv.3: ialign pc_inc reg_cc f_rA f_rB f_valC f_valP cc f_pred_pc\nlv.4: cond e_cnd d_bubble e_bubble e_dstE d_valA d_valB\n```\n\n该同学在 E 流水线寄存器中新增 `cc` 字段，通过 `@set_stage(e, { cc: cc })` 锁存本周期的 `cc = reg_cc.cc`，并把条件判断单元的条件码输入改为 `e_cc = E.cc`，而非直接使用 `reg_cc.cc`。在保持指令语义正确的前提下，这一设计的主要目的是？"
+      },
+      "options": [
+        {
+          "id": "A",
+          "content": {
+            "format": "markdown",
+            "text": "切断 `alu → reg_cc → cond → e_cnd` 的同周期组合逻辑路径，从而降低 ac。"
+          }
+        },
+        {
+          "id": "B",
+          "content": {
+            "format": "markdown",
+            "text": "让 OPQ 与其后的 jXX 能在同一周期完成，从而降低 cpe。"
+          }
+        },
+        {
+          "id": "C",
+          "content": {
+            "format": "markdown",
+            "text": "省去 `set_cc` 信号，简化异常处理。"
+          }
+        },
+        {
+          "id": "D",
+          "content": {
+            "format": "markdown",
+            "text": "使条件码在流水级间不再传递，减少寄存器数量。"
+          }
+        }
+      ],
+      "solution": {
+        "state": "available",
+        "grading": "choice",
+        "correctOptionIds": [
+          "A"
+        ],
+        "reference": {
+          "format": "markdown",
+          "text": "答案：A。\n\n`cond` 读取 E 级寄存器锁存的条件码，解除对本周期 `reg_cc.cc` 的组合依赖，缩短同周期串联的硬件路径。仍须按照指令语义更新和使用条件码。"
+        },
+        "provenance": {
+          "origin": "official",
+          "crossChecked": null,
+          "note": "选项字母来自随卷纯答案。若有补充说明，系题库编写。"
+        }
+      },
+      "publication": {
+        "state": "published",
+        "basis": "source-import",
+        "reviewer": null,
+        "reviewedAt": null,
+        "issues": []
+      },
+      "sources": [
+        {
+          "document": "原文/Lab测验/2026-labtest/exam.pdf",
+          "provenance": "reflow",
+          "editorNote": "第15页，L4 第29题。"
+        },
+        {
+          "document": "原文/Lab测验/2026-labtest/answers.pdf",
+          "provenance": "reflow",
+          "editorNote": "第1页，L4 第29题。"
+        }
+      ]
+    },
+    {
+      "schemaVersion": "5",
+      "id": "q-1603fbb2703c1c30",
+      "revision": 1,
+      "paperId": "p-1603fbb2703c1c29",
+      "paperOrder": 30,
+      "number": {
+        "display": "L4 第30题",
+        "major": {
+          "display": "L4",
+          "value": "4"
+        },
+        "minor": {
+          "display": "30",
+          "value": "30"
+        },
+        "parts": []
+      },
+      "classification": {
+        "primaryModuleId": "processor_arch",
+        "moduleIds": [
+          "processor_arch"
+        ],
+        "tags": [
+          "Lab4",
+          "ArchLab",
+          "ncopy"
+        ]
+      },
+      "type": "single-choice",
+      "stem": {
+        "format": "markdown",
+        "text": "### 30.（2 分）\n\n在 ArchLab Part C 中，`ncopy` 需要将源数组的前 `len` 个元素复制到目标数组，并返回这些元素中严格大于 0 的元素个数。某 `ncopy` 实现采用四路展开，并使用以下余数控制流，其中部分复制与判断的代码已省略。进入所示代码时，`%rdx = len`、`%rax = 0`，源、目标数组互不重叠。\n\n```asm\n    isubq $4, %rdx    # 入口已保证 len > 0\n    jl    Tail\nLoop4:\n    # 复制并判断 4 个元素\n    isubq $4, %rdx\n    jge   Loop4\nTail:\n    iaddq $4, %rdx\n    isubq $2, %rdx\n    jl    Less2       # (1)\n    # 复制并判断 2 个元素\n    jmp   Test1       # (2)\nLess2:\n    iaddq $2, %rdx\nTest1:\n    andq  %rdx, %rdx\n    je    Done\n    # 复制并判断最后 1 个元素\nDone:\n    ret\n```\n\n每个元素的正数判断均为：\n\n```asm\n    andq  %rX, %rX\n    jle   Skip\n    iaddq $1, %rax\nSkip:\n```\n\n现以 `len = 6`、`src = [2, -1, 0, 5, -3, 7]` 调用该函数。只考虑给出的代码的执行过程，所有条件跳转均预测为 taken，每次误预测损失 2 个周期。下列说法正确的一项是？"
+      },
+      "options": [
+        {
+          "id": "A",
+          "content": {
+            "format": "markdown",
+            "text": "代码执行到（1）处会跳转。"
+          }
+        },
+        {
+          "id": "B",
+          "content": {
+            "format": "markdown",
+            "text": "全程误预测惩罚为 12 个周期。"
+          }
+        },
+        {
+          "id": "C",
+          "content": {
+            "format": "markdown",
+            "text": "代码执行到（2）处 `%rdx = -2`，`Tail` 的作用之一是撤销多复制的元素，才能保证结果正确。"
+          }
+        },
+        {
+          "id": "D",
+          "content": {
+            "format": "markdown",
+            "text": "若将每个元素判断中的 `jle Skip` 改为 `jl Skip`，本题的返回值不变，六个数据分支的误预测次数也不变。"
+          }
+        }
+      ],
+      "solution": {
+        "state": "available",
+        "grading": "choice",
+        "correctOptionIds": [
+          "B"
+        ],
+        "reference": {
+          "format": "markdown",
+          "text": "答案：B。\n\n入口的 `jl Tail`、循环末的 `jge Loop4` 和（1）的 `jl Less2` 均不跳转。此时余数刚好够处理两个元素，（2）处 `%rdx = 0`，最后的 `je Done` 跳转。三个正数又各使一次 `jle Skip` 不跳转，共 6 次误预测，损失 12 个周期。"
+        },
+        "provenance": {
+          "origin": "official",
+          "crossChecked": null,
+          "note": "选项字母来自随卷纯答案。若有补充说明，系题库编写。"
+        }
+      },
+      "publication": {
+        "state": "published",
+        "basis": "source-import",
+        "reviewer": null,
+        "reviewedAt": null,
+        "issues": []
+      },
+      "sources": [
+        {
+          "document": "原文/Lab测验/2026-labtest/exam.pdf",
+          "provenance": "reflow",
+          "editorNote": "第15–16页，L4 第30题。"
+        },
+        {
+          "document": "原文/Lab测验/2026-labtest/answers.pdf",
+          "provenance": "reflow",
+          "editorNote": "第1页，L4 第30题。"
+        }
+      ]
+    },
+    {
+      "schemaVersion": "5",
+      "id": "q-1603fbb2703c1c31",
+      "revision": 1,
+      "paperId": "p-1603fbb2703c1c29",
+      "paperOrder": 31,
+      "number": {
+        "display": "L5 第31题",
+        "major": {
+          "display": "L5",
+          "value": "5"
+        },
+        "minor": {
+          "display": "31",
+          "value": "31"
+        },
+        "parts": []
+      },
+      "classification": {
+        "primaryModuleId": "memory_hierarchy",
+        "moduleIds": [
+          "memory_hierarchy"
+        ],
+        "tags": [
+          "Lab5",
+          "CacheLab",
+          "tag"
+        ]
+      },
+      "type": "single-choice",
+      "stem": {
+        "format": "markdown",
+        "text": "### 31.（2 分）\n\n在 CacheLab Part A 中，某模拟器使用 64 位无符号变量 `addr` 解析地址，但使用以下代码保存 tag：\n\n```c\nunsigned set = (addr >> b) & ((1u << s) - 1);\nunsigned int tag = addr >> (s + b); // unsigned int 为 32 位\n```\n\n初始缓存为空，参数 `s=5, E=1, b=5`，依次执行：\n\n```text\nL 0x0000000000000000,1\nL 0x0000040000000000,1\nL 0x0000000000000020,1\n```\n\n执行完上述三条访问后，该模拟器的（命中数，未命中数，淘汰数）为："
+      },
+      "options": [
+        {
+          "id": "A",
+          "content": {
+            "format": "markdown",
+            "text": "`(0, 3, 0)`"
+          }
+        },
+        {
+          "id": "B",
+          "content": {
+            "format": "markdown",
+            "text": "`(0, 3, 1)`"
+          }
+        },
+        {
+          "id": "C",
+          "content": {
+            "format": "markdown",
+            "text": "`(1, 2, 0)`"
+          }
+        },
+        {
+          "id": "D",
+          "content": {
+            "format": "markdown",
+            "text": "`(1, 2, 1)`"
+          }
+        }
+      ],
+      "solution": {
+        "state": "available",
+        "grading": "choice",
+        "correctOptionIds": [
+          "C"
+        ],
+        "reference": {
+          "format": "markdown",
+          "text": "答案：C。\n\n第二个地址右移 10 位得到 $2^{32}$，截为 32 位后变成 0。前两次访问的组号和保存的标记都相同，模拟器把第二次误判为命中。第三次访问第 1 组的空行，无淘汰。"
+        },
+        "provenance": {
+          "origin": "official",
+          "crossChecked": null,
+          "note": "选项字母来自随卷纯答案。若有补充说明，系题库编写。"
+        }
+      },
+      "publication": {
+        "state": "published",
+        "basis": "source-import",
+        "reviewer": null,
+        "reviewedAt": null,
+        "issues": []
+      },
+      "sources": [
+        {
+          "document": "原文/Lab测验/2026-labtest/exam.pdf",
+          "provenance": "reflow",
+          "editorNote": "第16页，L5 第31题。"
+        },
+        {
+          "document": "原文/Lab测验/2026-labtest/answers.pdf",
+          "provenance": "reflow",
+          "editorNote": "第2页，L5 第31题。"
+        }
+      ]
+    },
+    {
+      "schemaVersion": "5",
+      "id": "q-1603fbb2703c1c32",
+      "revision": 1,
+      "paperId": "p-1603fbb2703c1c29",
+      "paperOrder": 32,
+      "number": {
+        "display": "L5 第32题",
+        "major": {
+          "display": "L5",
+          "value": "5"
+        },
+        "minor": {
+          "display": "32",
+          "value": "32"
+        },
+        "parts": []
+      },
+      "classification": {
+        "primaryModuleId": "memory_hierarchy",
+        "moduleIds": [
+          "memory_hierarchy"
+        ],
+        "tags": [
+          "Lab5",
+          "CacheLab",
+          "冲突不命中"
+        ]
+      },
+      "type": "single-choice",
+      "stem": {
+        "format": "markdown",
+        "text": "### 32.（2 分）\n\n在 CacheLab Part B 的 1 KiB、块大小为 32 B 的直接映射 Cache 上，某段代码在转置一个 8×8 的 `int` 子块时，交替读取 A 中的元素和写入 B 的对应子块中的元素。已知 `int` 为 4 字节，两个子块合计 512 字节，但执行中仍多次出现 miss 和 eviction。下列解释正确的是："
+      },
+      "options": [
+        {
+          "id": "A",
+          "content": {
+            "format": "markdown",
+            "text": "工作集小于缓存总容量，因此每次 miss 都发生在首次访问相应内存块时。"
+          }
+        },
+        {
+          "id": "B",
+          "content": {
+            "format": "markdown",
+            "text": "两个子块中的不同内存块可能映射到同一组，交替访问时会争用该组唯一的缓存行。"
+          }
+        },
+        {
+          "id": "C",
+          "content": {
+            "format": "markdown",
+            "text": "若该 Cache 采用写直达（Write-through）且不写分配（No-write-allocate）策略，则向 B 写入时不会发生驱逐。因此出现题中情况是因为模拟器采用了写回（Write-back）策略。"
+          }
+        },
+        {
+          "id": "D",
+          "content": {
+            "format": "markdown",
+            "text": "如果保持总容量和块大小不变，将直接映射改为两路组相联并采用 LRU，就能完全避免这类替换。"
+          }
+        }
+      ],
+      "solution": {
+        "state": "available",
+        "grading": "choice",
+        "correctOptionIds": [
+          "B"
+        ],
+        "reference": {
+          "format": "markdown",
+          "text": "答案：B。\n\n总容量充足时仍可能发生组冲突。直接映射每组只能保存一个块，多个块竞争同一组时会互相驱逐。提高相联度能减少冲突，但不能保证完全避免。"
+        },
+        "provenance": {
+          "origin": "official",
+          "crossChecked": null,
+          "note": "选项字母来自随卷纯答案。若有补充说明，系题库编写。"
+        }
+      },
+      "publication": {
+        "state": "published",
+        "basis": "source-import",
+        "reviewer": null,
+        "reviewedAt": null,
+        "issues": []
+      },
+      "sources": [
+        {
+          "document": "原文/Lab测验/2026-labtest/exam.pdf",
+          "provenance": "reflow",
+          "editorNote": "第16–17页，L5 第32题。"
+        },
+        {
+          "document": "原文/Lab测验/2026-labtest/answers.pdf",
+          "provenance": "reflow",
+          "editorNote": "第2页，L5 第32题。"
+        }
+      ]
+    },
+    {
+      "schemaVersion": "5",
+      "id": "q-1603fbb2703c1c33",
+      "revision": 1,
+      "paperId": "p-1603fbb2703c1c29",
+      "paperOrder": 33,
+      "number": {
+        "display": "L5 第33题",
+        "major": {
+          "display": "L5",
+          "value": "5"
+        },
+        "minor": {
+          "display": "33",
+          "value": "33"
+        },
+        "parts": []
+      },
+      "classification": {
+        "primaryModuleId": "memory_hierarchy",
+        "moduleIds": [
+          "memory_hierarchy"
+        ],
+        "tags": [
+          "Lab5",
+          "CacheLab",
+          "矩阵转置"
+        ]
+      },
+      "type": "single-choice",
+      "stem": {
+        "format": "markdown",
+        "text": "### 33.（2 分）\n\n在 CacheLab Part B 中，将 32×32 的 `int` 矩阵 A 转置到同样大小的矩阵 B。两个矩阵均按行优先存储，每个 `int` 占 4 字节。A 和 B 的基址分别为 `0x0` 和 `0x1000`。Cache 总容量为 1 KiB，块大小为 32 B，采用直接映射和写分配。\n\n只考虑转置 A 第一行前 8 个元素所需的 8 次读和 8 次写。两种顺序均从空 Cache 开始，暂存值均保存在寄存器中。\n\n- **顺序 S**：按 `j` 从 0 到 7 的顺序，每读出一个 `A[0][j]`，就立即将其写入 `B[j][0]`。\n- **顺序 T**：先按 `j` 从 0 到 7 的顺序读取 `A[0][j]`，将这 8 个值暂存在寄存器中，再按相同的 `j` 顺序将各值写入 `B[j][0]`。\n\n顺序 S 和顺序 T 的未命中（miss）次数分别是多少？"
+      },
+      "options": [
+        {
+          "id": "A",
+          "content": {
+            "format": "markdown",
+            "text": "16，9"
+          }
+        },
+        {
+          "id": "B",
+          "content": {
+            "format": "markdown",
+            "text": "10，8"
+          }
+        },
+        {
+          "id": "C",
+          "content": {
+            "format": "markdown",
+            "text": "9，9"
+          }
+        },
+        {
+          "id": "D",
+          "content": {
+            "format": "markdown",
+            "text": "10，9"
+          }
+        }
+      ],
+      "solution": {
+        "state": "available",
+        "grading": "choice",
+        "correctOptionIds": [
+          "D"
+        ],
+        "reference": {
+          "format": "markdown",
+          "text": "答案：D。\n\nA 的 8 个元素共用第 0 组的一个块。B 的 8 次写分别落在第 0、4、8、12、16、20、24、28 组，均未命中。S 中第一次写 B 会驱逐 A，读 A 共未命中 2 次。T 已经读完 A，读 A 只未命中 1 次。"
+        },
+        "provenance": {
+          "origin": "official",
+          "crossChecked": null,
+          "note": "选项字母来自随卷纯答案。若有补充说明，系题库编写。"
+        }
+      },
+      "publication": {
+        "state": "published",
+        "basis": "source-import",
+        "reviewer": null,
+        "reviewedAt": null,
+        "issues": []
+      },
+      "sources": [
+        {
+          "document": "原文/Lab测验/2026-labtest/exam.pdf",
+          "provenance": "reflow",
+          "editorNote": "第17页，L5 第33题。"
+        },
+        {
+          "document": "原文/Lab测验/2026-labtest/answers.pdf",
+          "provenance": "reflow",
+          "editorNote": "第2页，L5 第33题。"
+        }
+      ]
+    },
+    {
+      "schemaVersion": "5",
+      "id": "q-1603fbb2703c1c34",
+      "revision": 1,
+      "paperId": "p-1603fbb2703c1c29",
+      "paperOrder": 34,
+      "number": {
+        "display": "L5 第34题",
+        "major": {
+          "display": "L5",
+          "value": "5"
+        },
+        "minor": {
+          "display": "34",
+          "value": "34"
+        },
+        "parts": []
+      },
+      "classification": {
+        "primaryModuleId": "memory_hierarchy",
+        "moduleIds": [
+          "memory_hierarchy"
+        ],
+        "tags": [
+          "Lab5",
+          "CacheLab",
+          "LRU"
+        ]
+      },
+      "type": "single-choice",
+      "stem": {
+        "format": "markdown",
+        "text": "### 34.（2 分）\n\n在 CacheLab Part A 中，某同学实现了函数 `access_cache(addr)`，用于模拟一次对地址 `addr` 的数据访问。该函数会正确更新缓存内容、LRU 顺序以及命中数、未命中数和淘汰数。\n\n对于 Valgrind 访存轨迹中的 `M`（Modify）操作，标准处理方式如下：\n\n```c\ncase 'M':\n    access_cache(addr);\n    access_cache(addr);\n    break;\n```\n\n为了减少模拟器的运行开销，该同学提出以下两种优化方案。\n\n**方案①**\n\n```c\ncase 'M':\n    access_cache(addr);\n    hit_count++;\n    break;\n```\n\n**方案②**\n\n```c\ncase 'M':\n    if (is_hit(addr)) {\n        hit_count += 2;\n    } else {\n        access_cache(addr);\n        hit_count++;\n    }\n    break;\n```\n\n其中，`is_hit(addr)` 仅判断对应的内存块是否已在缓存中，不修改缓存内容、LRU 顺序及任何统计计数。假设缓存采用严格的 LRU 替换策略，每次访问均不跨越缓存块边界，LRU 的维护与统计计数相互独立。\n\n对于任意合法的访存轨迹，以上方案是否能够保证最终输出的命中数、未命中数和淘汰数均与标准处理方式完全一致？"
+      },
+      "options": [
+        {
+          "id": "A",
+          "content": {
+            "format": "markdown",
+            "text": "方案①和方案②均能保证"
+          }
+        },
+        {
+          "id": "B",
+          "content": {
+            "format": "markdown",
+            "text": "仅方案①能保证"
+          }
+        },
+        {
+          "id": "C",
+          "content": {
+            "format": "markdown",
+            "text": "仅方案②能保证"
+          }
+        },
+        {
+          "id": "D",
+          "content": {
+            "format": "markdown",
+            "text": "方案①和方案②均不能保证"
+          }
+        }
+      ],
+      "solution": {
+        "state": "available",
+        "grading": "choice",
+        "correctOptionIds": [
+          "B"
+        ],
+        "reference": {
+          "format": "markdown",
+          "text": "答案：B。\n\n连续两次访问同一块，第一次后该块已是最近使用的块，第二次必命中且相对次序不变。方案②在首次命中时跳过了 LRU 更新，后续可能淘汰不同的块，改变统计结果。"
+        },
+        "provenance": {
+          "origin": "official",
+          "crossChecked": null,
+          "note": "选项字母来自随卷纯答案。若有补充说明，系题库编写。"
+        }
+      },
+      "publication": {
+        "state": "published",
+        "basis": "source-import",
+        "reviewer": null,
+        "reviewedAt": null,
+        "issues": []
+      },
+      "sources": [
+        {
+          "document": "原文/Lab测验/2026-labtest/exam.pdf",
+          "provenance": "reflow",
+          "editorNote": "第17–18页，L5 第34题。"
+        },
+        {
+          "document": "原文/Lab测验/2026-labtest/answers.pdf",
+          "provenance": "reflow",
+          "editorNote": "第2页，L5 第34题。"
+        }
+      ]
+    },
+    {
+      "schemaVersion": "5",
+      "id": "q-1603fbb2703c1c35",
+      "revision": 1,
+      "paperId": "p-1603fbb2703c1c29",
+      "paperOrder": 35,
+      "number": {
+        "display": "L5 第35题",
+        "major": {
+          "display": "L5",
+          "value": "5"
+        },
+        "minor": {
+          "display": "35",
+          "value": "35"
+        },
+        "parts": []
+      },
+      "classification": {
+        "primaryModuleId": "memory_hierarchy",
+        "moduleIds": [
+          "memory_hierarchy"
+        ],
+        "tags": [
+          "Lab5",
+          "CacheLab",
+          "矩阵转置"
+        ]
+      },
+      "type": "single-choice",
+      "stem": {
+        "format": "markdown",
+        "text": "### 35.（2 分）\n\n在 CacheLab Part B 64×64 矩阵转置实现中，使用 8×8 分块处理 A 中以 `(i,j)` 为左上角的子块，其中 `i`、`j` 均为 8 的倍数且整个子块未越界。转置要求最终满足 `B[col][row] = A[row][col]`。\n\n前一阶段已对 `k,t = 0..3` 完成暂存：\n\n```c\nB[j+t][i+k]   = A[i+k][j+t];\nB[j+t][i+k+4] = A[i+k][j+t+4];\n```\n\n下一阶段外层循环固定 `t`，内层循环遍历 `k`，执行下列哪组操作既保留暂存值，又能让相关的两个 B 位置成为正确转置？"
+      },
+      "options": [
+        {
+          "id": "A",
+          "content": {
+            "format": "markdown",
+            "text": "先令 `B[j+t][i+k+4] = A[i+k+4][j+t]`，再将该 B 位置的值复制到 `B[j+t+4][i+k]`。"
+          }
+        },
+        {
+          "id": "B",
+          "content": {
+            "format": "markdown",
+            "text": "先保存 `tmp = B[j+t][i+k+4]`，再把 `tmp` 写回同一位置，并令 `B[j+t+4][i+k] = A[i+k+4][j+t]`。"
+          }
+        },
+        {
+          "id": "C",
+          "content": {
+            "format": "markdown",
+            "text": "先保存 `tmp = B[j+t][i+k+4]`，将该位置改为 `A[i+k+4][j+t]`，再令 `B[j+t+4][i+k] = tmp`。"
+          }
+        },
+        {
+          "id": "D",
+          "content": {
+            "format": "markdown",
+            "text": "先保存 `tmp = B[j+t][i+k+4]`，将该位置改为 `A[i+k+4][j+t]`，再令 `B[j+t+4][i+k+4] = tmp`。"
+          }
+        }
+      ],
+      "solution": {
+        "state": "available",
+        "grading": "choice",
+        "correctOptionIds": [
+          "C"
+        ],
+        "reference": {
+          "format": "markdown",
+          "text": "答案：C。\n\n暂存值来自 `A[i+k][j+t+4]`，最终应放在 `B[j+t+4][i+k]`。先保存它，再用正确的转置元素覆盖暂存位置，最后将暂存值写入目的位置。"
+        },
+        "provenance": {
+          "origin": "official",
+          "crossChecked": null,
+          "note": "选项字母来自随卷纯答案。若有补充说明，系题库编写。"
+        }
+      },
+      "publication": {
+        "state": "published",
+        "basis": "source-import",
+        "reviewer": null,
+        "reviewedAt": null,
+        "issues": []
+      },
+      "sources": [
+        {
+          "document": "原文/Lab测验/2026-labtest/exam.pdf",
+          "provenance": "reflow",
+          "editorNote": "第18页，L5 第35题。"
+        },
+        {
+          "document": "原文/Lab测验/2026-labtest/answers.pdf",
+          "provenance": "reflow",
+          "editorNote": "第2页，L5 第35题。"
+        }
+      ]
+    },
+    {
+      "schemaVersion": "5",
+      "id": "q-1603fbb2703c1c36",
+      "revision": 1,
+      "paperId": "p-1603fbb2703c1c29",
+      "paperOrder": 36,
+      "number": {
+        "display": "L6 第36题",
+        "major": {
+          "display": "L6",
+          "value": "6"
+        },
+        "minor": {
+          "display": "36",
+          "value": "36"
+        },
+        "parts": []
+      },
+      "classification": {
+        "primaryModuleId": "ecf_and_system_io",
+        "moduleIds": [
+          "ecf_and_system_io"
+        ],
+        "tags": [
+          "Lab6",
+          "ShellLab",
+          "SIGCHLD"
+        ]
+      },
+      "type": "single-choice",
+      "stem": {
+        "format": "markdown",
+        "text": "### 36.（2 分）\n\n在 ShellLab 中，一名同学正在实现 `eval()` 函数。执行一条以 `&` 结尾的外部命令时，子进程运行目标程序，父 shell 用 `addjob()` 函数将这条命令登记为后台进程。起初 job list 为空，父 shell 未阻塞 `SIGCHLD`。假设 `fork()` 和 `execve()` 均成功，且此时 shell 只有这一个子进程。\n\n```c\npid_t pid = fork();\nif (pid == 0) {\n    setpgid(0, 0);\n    execve(argv[0], argv, environ);\n    _exit(127);\n}\naddjob(job_list, pid, BG, cmdline);\n```\n\n父 shell 已安装 `SIGCHLD` 处理器，其核心代码如下。\n\n```c\nwhile ((child = waitpid(-1, &status, WNOHANG)) > 0)\n    deletejob(job_list, child);\n```\n\n这次运行按下面的顺序发生。\n\n1. 子进程运行目标程序并退出，此时父 shell 还没有调用 `addjob()`。\n2. 父 shell 收到这次退出产生的 `SIGCHLD`，执行处理器，直到处理器返回。\n3. 父 shell 继续执行，调用 `addjob()`。\n\n当第 3 步的 `addjob()` 返回后，子进程是否已被回收？作业表中是否有该作业的记录？"
+      },
+      "options": [
+        {
+          "id": "A",
+          "content": {
+            "format": "markdown",
+            "text": "子进程仍是僵尸，作业表中有一条 BG 记录。"
+          }
+        },
+        {
+          "id": "B",
+          "content": {
+            "format": "markdown",
+            "text": "子进程已被回收，作业表中有一条 BG 记录。"
+          }
+        },
+        {
+          "id": "C",
+          "content": {
+            "format": "markdown",
+            "text": "子进程已被回收，`addjob()` 检查到它已退出，跳过登记。"
+          }
+        },
+        {
+          "id": "D",
+          "content": {
+            "format": "markdown",
+            "text": "子进程已被回收，内核拒绝登记这个 PID，`addjob()` 返回失败。"
+          }
+        }
+      ],
+      "solution": {
+        "state": "available",
+        "grading": "choice",
+        "correctOptionIds": [
+          "B"
+        ],
+        "reference": {
+          "format": "markdown",
+          "text": "答案：B。\n\n处理器先通过 `waitpid` 回收了子进程，当时表中还没有对应记录。随后父 shell 调用 `addjob`，在用户空间的作业表中留下了一条已经过期的 BG 记录。"
+        },
+        "provenance": {
+          "origin": "official",
+          "crossChecked": null,
+          "note": "选项字母来自随卷纯答案。若有补充说明，系题库编写。"
+        }
+      },
+      "publication": {
+        "state": "published",
+        "basis": "source-import",
+        "reviewer": null,
+        "reviewedAt": null,
+        "issues": []
+      },
+      "sources": [
+        {
+          "document": "原文/Lab测验/2026-labtest/exam.pdf",
+          "provenance": "reflow",
+          "editorNote": "第18–19页，L6 第36题。"
+        },
+        {
+          "document": "原文/Lab测验/2026-labtest/answers.pdf",
+          "provenance": "reflow",
+          "editorNote": "第2页，L6 第36题。"
+        }
+      ]
+    },
+    {
+      "schemaVersion": "5",
+      "id": "q-1603fbb2703c1c37",
+      "revision": 1,
+      "paperId": "p-1603fbb2703c1c29",
+      "paperOrder": 37,
+      "number": {
+        "display": "L6 第37题",
+        "major": {
+          "display": "L6",
+          "value": "6"
+        },
+        "minor": {
+          "display": "37",
+          "value": "37"
+        },
+        "parts": []
+      },
+      "classification": {
+        "primaryModuleId": "ecf_and_system_io",
+        "moduleIds": [
+          "ecf_and_system_io"
+        ],
+        "tags": [
+          "Lab6",
+          "ShellLab",
+          "waitpid"
+        ]
+      },
+      "type": "single-choice",
+      "stem": {
+        "format": "markdown",
+        "text": "### 37.（2 分）\n\n在 ShellLab 中，某 shell 进入 `SIGCHLD` 处理器前，job list 中只有三条记录，如表 1 所示。每个作业只包含表中 PID 对应的一个子进程。BG、FG、ST 分别表示后台运行、前台运行和已停止。\n\n处理器使用如下循环回收子进程：\n\n```c\nwhile ((pid = waitpid(-1, &status, WNOHANG | WUNTRACED | WCONTINUED)) > 0) {\n    /* 更新作业表 */\n}\n```\n\n**表 1　初始作业表**\n\n| JID | PID | 当前状态 |\n| --- | --- | --- |\n| 1 | 1001 | BG |\n| 2 | 1002 | FG |\n| 3 | 1003 | ST |\n\n**表 2　按返回顺序列出的事件**\n\n| PID | 满足的状态判断 |\n| --- | --- |\n| 1001 | `WIFEXITED(status)` |\n| 1002 | `WIFSTOPPED(status)` |\n| 1003 | `WIFCONTINUED(status)` |\n\n处理器每取得一个事件，就按 PID 查找并更新对应的作业记录。在处理这三个事件期间，shell 没有执行其他命令，job list 也没有被其他代码修改。\n\n本题规定，处理器删除已退出作业的记录，保留已停止作业的记录并将其设为 ST。对于继续运行的事件，如果作业表中的对应记录已是 FG，就保持 FG，否则设为 BG。处理完上述三个事件后，作业表应为哪一项？"
+      },
+      "options": [
+        {
+          "id": "A",
+          "content": {
+            "format": "markdown",
+            "text": "JID 1 为 BG，JID 2 为 ST，JID 3 为 BG"
+          }
+        },
+        {
+          "id": "B",
+          "content": {
+            "format": "markdown",
+            "text": "JID 1 被删除，JID 2 被删除，JID 3 为 BG"
+          }
+        },
+        {
+          "id": "C",
+          "content": {
+            "format": "markdown",
+            "text": "JID 1 被删除，JID 2 为 BG，JID 3 为 FG"
+          }
+        },
+        {
+          "id": "D",
+          "content": {
+            "format": "markdown",
+            "text": "JID 1 被删除，JID 2 为 ST，JID 3 为 BG"
+          }
+        }
+      ],
+      "solution": {
+        "state": "available",
+        "grading": "choice",
+        "correctOptionIds": [
+          "D"
+        ],
+        "reference": {
+          "format": "markdown",
+          "text": "答案：D。\n\n1001 已退出，删除 JID 1。1002 被暂停，JID 2 转为 ST。1003 继续运行时原状态为 ST，按题意将 JID 3 设为 BG。"
+        },
+        "provenance": {
+          "origin": "official",
+          "crossChecked": null,
+          "note": "选项字母来自随卷纯答案。若有补充说明，系题库编写。"
+        }
+      },
+      "publication": {
+        "state": "published",
+        "basis": "source-import",
+        "reviewer": null,
+        "reviewedAt": null,
+        "issues": []
+      },
+      "sources": [
+        {
+          "document": "原文/Lab测验/2026-labtest/exam.pdf",
+          "provenance": "reflow",
+          "editorNote": "第19–20页，L6 第37题。"
+        },
+        {
+          "document": "原文/Lab测验/2026-labtest/answers.pdf",
+          "provenance": "reflow",
+          "editorNote": "第2页，L6 第37题。"
+        }
+      ]
+    },
+    {
+      "schemaVersion": "5",
+      "id": "q-1603fbb2703c1c38",
+      "revision": 1,
+      "paperId": "p-1603fbb2703c1c29",
+      "paperOrder": 38,
+      "number": {
+        "display": "L6 第38题",
+        "major": {
+          "display": "L6",
+          "value": "6"
+        },
+        "minor": {
+          "display": "38",
+          "value": "38"
+        },
+        "parts": []
+      },
+      "classification": {
+        "primaryModuleId": "ecf_and_system_io",
+        "moduleIds": [
+          "ecf_and_system_io"
+        ],
+        "tags": [
+          "Lab6",
+          "ShellLab",
+          "kill"
+        ]
+      },
+      "type": "single-choice",
+      "stem": {
+        "format": "markdown",
+        "text": "### 38.（2 分）\n\n在 ShellLab 中，某前台作业的进程组 PGID 为 5100，组内有两个进程，PID 分别为 5100 和 5101。两个进程始终留在该进程组。shell 执行一次 `kill(5100, SIGINT);`，并且调用成功。关于这次调用发送的 `SIGINT`，下列哪项说法正确？"
+      },
+      "options": [
+        {
+          "id": "A",
+          "content": {
+            "format": "markdown",
+            "text": "这次调用只把 `SIGINT` 发送给 PID 5100。"
+          }
+        },
+        {
+          "id": "B",
+          "content": {
+            "format": "markdown",
+            "text": "只有 PID 5100 直接收到该信号，但它退出时，内核会向同组的 PID 5101 补发 `SIGINT`。"
+          }
+        },
+        {
+          "id": "C",
+          "content": {
+            "format": "markdown",
+            "text": "这次调用会把 `SIGINT` 发送给 PID 5100 和 PID 5101。"
+          }
+        },
+        {
+          "id": "D",
+          "content": {
+            "format": "markdown",
+            "text": "只有 PID 5100 收到该信号，因为 PID 5101 是后台进程，默认忽略来自终端的 `SIGINT`。"
+          }
+        }
+      ],
+      "solution": {
+        "state": "available",
+        "grading": "choice",
+        "correctOptionIds": [
+          "A"
+        ],
+        "reference": {
+          "format": "markdown",
+          "text": "答案：A。\n\n`kill` 的第一个实参为正数时按 PID 指定单个进程。这里 PID 和 PGID 的数值相同，不会改变实参的含义。"
+        },
+        "provenance": {
+          "origin": "official",
+          "crossChecked": null,
+          "note": "选项字母来自随卷纯答案。若有补充说明，系题库编写。"
+        }
+      },
+      "publication": {
+        "state": "published",
+        "basis": "source-import",
+        "reviewer": null,
+        "reviewedAt": null,
+        "issues": []
+      },
+      "sources": [
+        {
+          "document": "原文/Lab测验/2026-labtest/exam.pdf",
+          "provenance": "reflow",
+          "editorNote": "第20页，L6 第38题。"
+        },
+        {
+          "document": "原文/Lab测验/2026-labtest/answers.pdf",
+          "provenance": "reflow",
+          "editorNote": "第2页，L6 第38题。"
+        }
+      ]
+    },
+    {
+      "schemaVersion": "5",
+      "id": "q-1603fbb2703c1c39",
+      "revision": 1,
+      "paperId": "p-1603fbb2703c1c29",
+      "paperOrder": 39,
+      "number": {
+        "display": "L6 第39题",
+        "major": {
+          "display": "L6",
+          "value": "6"
+        },
+        "minor": {
+          "display": "39",
+          "value": "39"
+        },
+        "parts": []
+      },
+      "classification": {
+        "primaryModuleId": "ecf_and_system_io",
+        "moduleIds": [
+          "ecf_and_system_io"
+        ],
+        "tags": [
+          "Lab6",
+          "ShellLab",
+          "sigsuspend"
+        ]
+      },
+      "type": "single-choice",
+      "stem": {
+        "format": "markdown",
+        "text": "### 39.（2 分）\n\n下面是 ShellLab 部分代码，要求父 shell 在等待前台作业终止或停止时避免丢失唤醒，并在等待结束后恢复原信号掩码（省略了部分检查与输出）。①、②应分别填写什么？\n\n```c\n/* main() */\nSignal(SIGCHLD, sigchld_handler);\n\nvoid sigchld_handler(int sig) {\n    while ((pid = waitpid(-1, &status, WNOHANG | WUNTRACED)) > 0) {\n        if (WIFSTOPPED(status)) {\n            struct job_t *job = getjobpid(job_list, pid);\n            if (job != NULL)\n                job->state = ST;\n        } else if (WIFEXITED(status) || WIFSIGNALED(status)) {\n            deletejob(job_list, pid);\n        }\n    }\n}\n\nvoid run_foreground(char **argv, char *cmdline) {\n    sigset_t mask, prev;\n    sigemptyset(&mask);\n    sigaddset(&mask, SIGCHLD);\n    sigaddset(&mask, SIGINT);\n    sigaddset(&mask, SIGTSTP);\n    if (sigprocmask(SIG_BLOCK, &mask, &prev) == -1)\n        return;\n    pid_t pid = fork();\n    if (pid == 0) {\n        if (setpgid(0, 0) == -1 || sigprocmask(SIG_SETMASK, &prev, NULL) == -1)\n            _exit(127);\n        execve(argv[0], argv, environ);\n        _exit(127);\n    }\n    if (pid > 0 && addjob(job_list, pid, FG, cmdline)) {\n        while (________①________)\n            sigsuspend(________②________);\n    }\n    sigprocmask(SIG_SETMASK, &prev, NULL);\n}\n```"
+      },
+      "options": [
+        {
+          "id": "A",
+          "content": {
+            "format": "markdown",
+            "text": "① `fgpid(job_list) == pid`　② `&prev`"
+          }
+        },
+        {
+          "id": "B",
+          "content": {
+            "format": "markdown",
+            "text": "① `fgpid(job_list) == pid`　② `&mask`"
+          }
+        },
+        {
+          "id": "C",
+          "content": {
+            "format": "markdown",
+            "text": "① `fgpid(job_list) != pid`　② `&prev`"
+          }
+        },
+        {
+          "id": "D",
+          "content": {
+            "format": "markdown",
+            "text": "① `fgpid(job_list) != pid`　② `&mask`"
+          }
+        }
+      ],
+      "solution": {
+        "state": "available",
+        "grading": "choice",
+        "correctOptionIds": [
+          "A"
+        ],
+        "reference": {
+          "format": "markdown",
+          "text": "答案：A。\n\n只要该作业仍在前台就继续等待。按实验中原掩码未阻塞 `SIGCHLD` 的常规前提，`sigsuspend(&prev)` 原子地切换掩码并等待信号。若使用 `&mask`，等待期间仍会阻塞 `SIGCHLD`。"
+        },
+        "provenance": {
+          "origin": "official",
+          "crossChecked": null,
+          "note": "选项字母来自随卷纯答案。若有补充说明，系题库编写。"
+        }
+      },
+      "publication": {
+        "state": "published",
+        "basis": "source-import",
+        "reviewer": null,
+        "reviewedAt": null,
+        "issues": []
+      },
+      "sources": [
+        {
+          "document": "原文/Lab测验/2026-labtest/exam.pdf",
+          "provenance": "reflow",
+          "editorNote": "第20–21页，L6 第39题。"
+        },
+        {
+          "document": "原文/Lab测验/2026-labtest/answers.pdf",
+          "provenance": "reflow",
+          "editorNote": "第2页，L6 第39题。"
+        }
+      ]
+    },
+    {
+      "schemaVersion": "5",
+      "id": "q-1603fbb2703c1c40",
+      "revision": 1,
+      "paperId": "p-1603fbb2703c1c29",
+      "paperOrder": 40,
+      "number": {
+        "display": "L6 第40题",
+        "major": {
+          "display": "L6",
+          "value": "6"
+        },
+        "minor": {
+          "display": "40",
+          "value": "40"
+        },
+        "parts": []
+      },
+      "classification": {
+        "primaryModuleId": "ecf_and_system_io",
+        "moduleIds": [
+          "ecf_and_system_io"
+        ],
+        "tags": [
+          "Lab6",
+          "ShellLab",
+          "dup2"
+        ]
+      },
+      "type": "single-choice",
+      "stem": {
+        "format": "markdown",
+        "text": "### 40.（2 分）\n\n在 ShellLab 中，某 shell 在父进程中直接执行 `jobs > /dev/null`。相关代码如下，且所有系统调用均成功：\n\n```c\nint saved = dup(STDOUT_FILENO);\nint fd = open(\"/dev/null\", O_WRONLY);\n\ndup2(fd, STDOUT_FILENO);\nlistjobs(job_list, STDOUT_FILENO);\n\n/* （1） */\n/* （2） */\n/* （3） */\n```\n\n要求下一条命令仍向原标准输出写数据，并且不保留不再需要的文件描述符。三个空位依次应填入哪一组？"
+      },
+      "options": [
+        {
+          "id": "A",
+          "content": {
+            "format": "markdown",
+            "text": "```c\nclose(saved);\nclose(fd);\n/* 无需其他操作 */\n```"
+          }
+        },
+        {
+          "id": "B",
+          "content": {
+            "format": "markdown",
+            "text": "```c\ndup2(saved, STDOUT_FILENO);\nclose(saved);\nclose(fd);\n```"
+          }
+        },
+        {
+          "id": "C",
+          "content": {
+            "format": "markdown",
+            "text": "```c\ndup2(fd, saved);\nclose(saved);\nclose(STDOUT_FILENO);\n```"
+          }
+        },
+        {
+          "id": "D",
+          "content": {
+            "format": "markdown",
+            "text": "```c\nclose(STDOUT_FILENO);\nclose(saved);\nclose(fd);\n```"
+          }
+        }
+      ],
+      "solution": {
+        "state": "available",
+        "grading": "choice",
+        "correctOptionIds": [
+          "B"
+        ],
+        "reference": {
+          "format": "markdown",
+          "text": "答案：B。\n\n`saved` 保存了原标准输出的副本。先将它复制回标准输出，再关闭两个临时描述符，后续命令就能继续使用原标准输出。"
+        },
+        "provenance": {
+          "origin": "official",
+          "crossChecked": null,
+          "note": "选项字母来自随卷纯答案。若有补充说明，系题库编写。"
+        }
+      },
+      "publication": {
+        "state": "published",
+        "basis": "source-import",
+        "reviewer": null,
+        "reviewedAt": null,
+        "issues": []
+      },
+      "sources": [
+        {
+          "document": "原文/Lab测验/2026-labtest/exam.pdf",
+          "provenance": "reflow",
+          "editorNote": "第21页，L6 第40题。"
+        },
+        {
+          "document": "原文/Lab测验/2026-labtest/answers.pdf",
+          "provenance": "reflow",
+          "editorNote": "第2页，L6 第40题。"
+        }
+      ]
+    },
+    {
+      "schemaVersion": "5",
+      "id": "q-1603fbb2703c1c41",
+      "revision": 1,
+      "paperId": "p-1603fbb2703c1c29",
+      "paperOrder": 41,
+      "number": {
+        "display": "L7 第41题",
+        "major": {
+          "display": "L7",
+          "value": "7"
+        },
+        "minor": {
+          "display": "41",
+          "value": "41"
+        },
+        "parts": []
+      },
+      "classification": {
+        "primaryModuleId": "virtual_memory_and_malloc",
+        "moduleIds": [
+          "virtual_memory_and_malloc"
+        ],
+        "tags": [
+          "Lab7",
+          "MallocLab",
+          "对齐"
+        ]
+      },
+      "type": "single-choice",
+      "stem": {
+        "format": "markdown",
+        "text": "### 41.（2 分）\n\n在 Malloc Lab 中，已知所有块大小均为 8 的倍数，头部用一个 32 位字同时保存块大小和分配状态。能够安全使用最低三位作为标志位的根本原因是？"
+      },
+      "options": [
+        {
+          "id": "A",
+          "content": {
+            "format": "markdown",
+            "text": "堆指针在 64 位系统中实际上只有 32 位"
+          }
+        },
+        {
+          "id": "B",
+          "content": {
+            "format": "markdown",
+            "text": "每个块的 payload 都恰好为 8 字节"
+          }
+        },
+        {
+          "id": "C",
+          "content": {
+            "format": "markdown",
+            "text": "块大小的最低三位恒为 0，按位或写入标志不会损失大小信息"
+          }
+        },
+        {
+          "id": "D",
+          "content": {
+            "format": "markdown",
+            "text": "头部地址的最低三位可以代替块大小"
+          }
+        }
+      ],
+      "solution": {
+        "state": "available",
+        "grading": "choice",
+        "correctOptionIds": [
+          "C"
+        ],
+        "reference": {
+          "format": "markdown",
+          "text": "答案：C。\n\n8 是 2 的三次幂，因此块大小的低三位总为零。读取大小时用掩码清除标志位，即可还原块大小。"
+        },
+        "provenance": {
+          "origin": "official",
+          "crossChecked": null,
+          "note": "选项字母来自随卷纯答案。若有补充说明，系题库编写。"
+        }
+      },
+      "publication": {
+        "state": "published",
+        "basis": "source-import",
+        "reviewer": null,
+        "reviewedAt": null,
+        "issues": []
+      },
+      "sources": [
+        {
+          "document": "原文/Lab测验/2026-labtest/exam.pdf",
+          "provenance": "reflow",
+          "editorNote": "第22页，L7 第41题。"
+        },
+        {
+          "document": "原文/Lab测验/2026-labtest/answers.pdf",
+          "provenance": "reflow",
+          "editorNote": "第2页，L7 第41题。"
+        }
+      ]
+    },
+    {
+      "schemaVersion": "5",
+      "id": "q-1603fbb2703c1c42",
+      "revision": 1,
+      "paperId": "p-1603fbb2703c1c29",
+      "paperOrder": 42,
+      "number": {
+        "display": "L7 第42题",
+        "major": {
+          "display": "L7",
+          "value": "7"
+        },
+        "minor": {
+          "display": "42",
+          "value": "42"
+        },
+        "parts": []
+      },
+      "classification": {
+        "primaryModuleId": "virtual_memory_and_malloc",
+        "moduleIds": [
+          "virtual_memory_and_malloc"
+        ],
+        "tags": [
+          "Lab7",
+          "MallocLab",
+          "空闲链表"
+        ]
+      },
+      "type": "single-choice",
+      "stem": {
+        "format": "markdown",
+        "text": "### 42.（2 分）\n\n在 MallocLab 的某个显式双向空闲链表中，释放块 B 时，B 尚未插入空闲链表，此时发现其前后物理邻块均为空闲块。以下操作正确的是？"
+      },
+      "options": [
+        {
+          "id": "A",
+          "content": {
+            "format": "markdown",
+            "text": "先把 B 插入链表，再合并三个块，同时保留原来的前后节点"
+          }
+        },
+        {
+          "id": "B",
+          "content": {
+            "format": "markdown",
+            "text": "只修改三个块的头部和脚部，不需要操作空闲链表"
+          }
+        },
+        {
+          "id": "C",
+          "content": {
+            "format": "markdown",
+            "text": "合并完成后，把原来的三个节点分别插入空闲链表"
+          }
+        },
+        {
+          "id": "D",
+          "content": {
+            "format": "markdown",
+            "text": "先删除前、后空闲块的链表节点，完成物理合并，再将合成块插入对应链表一次"
+          }
+        }
+      ],
+      "solution": {
+        "state": "available",
+        "grading": "choice",
+        "correctOptionIds": [
+          "D"
+        ],
+        "reference": {
+          "format": "markdown",
+          "text": "答案：D。\n\n前后邻块已在空闲链表中，B 尚未入表。先移除两个旧节点，合并后只保留一个表示整块的节点，避免链表指向块内部。"
+        },
+        "provenance": {
+          "origin": "official",
+          "crossChecked": null,
+          "note": "选项字母来自随卷纯答案。若有补充说明，系题库编写。"
+        }
+      },
+      "publication": {
+        "state": "published",
+        "basis": "source-import",
+        "reviewer": null,
+        "reviewedAt": null,
+        "issues": []
+      },
+      "sources": [
+        {
+          "document": "原文/Lab测验/2026-labtest/exam.pdf",
+          "provenance": "reflow",
+          "editorNote": "第22页，L7 第42题。"
+        },
+        {
+          "document": "原文/Lab测验/2026-labtest/answers.pdf",
+          "provenance": "reflow",
+          "editorNote": "第2页，L7 第42题。"
+        }
+      ]
+    },
+    {
+      "schemaVersion": "5",
+      "id": "q-1603fbb2703c1c43",
+      "revision": 1,
+      "paperId": "p-1603fbb2703c1c29",
+      "paperOrder": 43,
+      "number": {
+        "display": "L7 第43题",
+        "major": {
+          "display": "L7",
+          "value": "7"
+        },
+        "minor": {
+          "display": "43",
+          "value": "43"
+        },
+        "parts": []
+      },
+      "classification": {
+        "primaryModuleId": "virtual_memory_and_malloc",
+        "moduleIds": [
+          "virtual_memory_and_malloc"
+        ],
+        "tags": [
+          "Lab7",
+          "MallocLab",
+          "mm_checkheap"
+        ]
+      },
+      "type": "single-choice",
+      "stem": {
+        "format": "markdown",
+        "text": "### 43.（2 分）\n\n在 MallocLab 中，某显式空闲链表分配器的 `mm_checkheap` 已包含以下检查：所有块满足对齐要求，每个空闲块的头部和脚部一致，堆中不存在两个物理相邻的空闲块。\n\n某次操作后，一个空闲块的头部、脚部和物理位置均正常，但由于链表操作错误，它没有被任何空闲链表引用。其余空闲块及链表节点均正常。增加以下哪项检查，能够最直接地发现这一错误？"
+      },
+      "options": [
+        {
+          "id": "A",
+          "content": {
+            "format": "markdown",
+            "text": "遍历所有空闲链表，检查每个节点的 `prev/next` 双向匹配，并确认其头脚一致、分配位为 0。"
+          }
+        },
+        {
+          "id": "B",
+          "content": {
+            "format": "markdown",
+            "text": "遍历所有物理块，检查头脚一致、对齐且无相邻空闲块，同时检查链表节点 `prev/next` 匹配。"
+          }
+        },
+        {
+          "id": "C",
+          "content": {
+            "format": "markdown",
+            "text": "遍历物理堆收集所有空闲块地址，再遍历所有空闲链表收集节点地址，验证两个地址集合完全相同。"
+          }
+        },
+        {
+          "id": "D",
+          "content": {
+            "format": "markdown",
+            "text": "遍历物理堆，记录所有空闲块的地址。再遍历所有空闲链表，确认每个节点地址均属于上述地址集合，且链表中不存在重复地址。"
+          }
+        }
+      ],
+      "solution": {
+        "state": "available",
+        "grading": "choice",
+        "correctOptionIds": [
+          "C"
+        ],
+        "reference": {
+          "format": "markdown",
+          "text": "答案：C。\n\n漏挂的块会出现在物理堆的空闲块集合中，却不会出现在链表节点集合中。D 只检查链表集合是前者的子集，依然可能漏掉这个块。"
+        },
+        "provenance": {
+          "origin": "official",
+          "crossChecked": null,
+          "note": "选项字母来自随卷纯答案。若有补充说明，系题库编写。"
+        }
+      },
+      "publication": {
+        "state": "published",
+        "basis": "source-import",
+        "reviewer": null,
+        "reviewedAt": null,
+        "issues": []
+      },
+      "sources": [
+        {
+          "document": "原文/Lab测验/2026-labtest/exam.pdf",
+          "provenance": "reflow",
+          "editorNote": "第22页，L7 第43题。"
+        },
+        {
+          "document": "原文/Lab测验/2026-labtest/answers.pdf",
+          "provenance": "reflow",
+          "editorNote": "第2页，L7 第43题。"
+        }
+      ]
+    },
+    {
+      "schemaVersion": "5",
+      "id": "q-1603fbb2703c1c44",
+      "revision": 1,
+      "paperId": "p-1603fbb2703c1c29",
+      "paperOrder": 44,
+      "number": {
+        "display": "L7 第44题",
+        "major": {
+          "display": "L7",
+          "value": "7"
+        },
+        "minor": {
+          "display": "44",
+          "value": "44"
+        },
+        "parts": []
+      },
+      "classification": {
+        "primaryModuleId": "virtual_memory_and_malloc",
+        "moduleIds": [
+          "virtual_memory_and_malloc"
+        ],
+        "tags": [
+          "Lab7",
+          "MallocLab",
+          "realloc"
+        ]
+      },
+      "type": "single-choice",
+      "stem": {
+        "format": "markdown",
+        "text": "### 44.（2 分）\n\n在 Malloc Lab 某显式空闲链表分配器中，所有块均按 8 字节对齐，每个块包含 4 字节头部和 4 字节脚部，最小空闲块大小为 16 字节。`ptr` 指向已分配块 B 的 payload，B 的总大小为 24 字节，其物理后继 F 是总大小为 40 字节的空闲块。\n\n现执行 `realloc(ptr, 48)`。分配器优先利用物理后继空闲块进行原址扩展，并且当剩余空间不小于 16 字节时进行分割。以下哪种处理结果正确？"
+      },
+      "options": [
+        {
+          "id": "A",
+          "content": {
+            "format": "markdown",
+            "text": "必须另外分配一个新块，复制旧 payload 后释放 B，F 不能用于原址扩展"
+          }
+        },
+        {
+          "id": "B",
+          "content": {
+            "format": "markdown",
+            "text": "从空闲链表中删除 F，将 B 与 F 所在的全部 64 字节都作为已分配块，不进行分割"
+          }
+        },
+        {
+          "id": "C",
+          "content": {
+            "format": "markdown",
+            "text": "只修改 B 头部中的块大小，F 仍作为原来的 40 字节空闲块留在空闲链表中"
+          }
+        },
+        {
+          "id": "D",
+          "content": {
+            "format": "markdown",
+            "text": "从空闲链表中删除 F，将 B 原址扩展，剩余字节形成新的空闲块并插入相应链表，原 payload 无需搬迁"
+          }
+        }
+      ],
+      "solution": {
+        "state": "available",
+        "grading": "choice",
+        "correctOptionIds": [
+          "B"
+        ],
+        "reference": {
+          "format": "markdown",
+          "text": "答案：B。\n\n48 字节的 payload 加头脚共需 56 字节，已经对齐。合并后共有 64 字节，只剩 8 字节，达不到最小空闲块的 16 字节要求。"
+        },
+        "provenance": {
+          "origin": "official",
+          "crossChecked": null,
+          "note": "选项字母来自随卷纯答案。若有补充说明，系题库编写。"
+        }
+      },
+      "publication": {
+        "state": "published",
+        "basis": "source-import",
+        "reviewer": null,
+        "reviewedAt": null,
+        "issues": []
+      },
+      "sources": [
+        {
+          "document": "原文/Lab测验/2026-labtest/exam.pdf",
+          "provenance": "reflow",
+          "editorNote": "第22–23页，L7 第44题。"
+        },
+        {
+          "document": "原文/Lab测验/2026-labtest/answers.pdf",
+          "provenance": "reflow",
+          "editorNote": "第2页，L7 第44题。"
+        }
+      ]
+    },
+    {
+      "schemaVersion": "5",
+      "id": "q-1603fbb2703c1c45",
+      "revision": 1,
+      "paperId": "p-1603fbb2703c1c29",
+      "paperOrder": 45,
+      "number": {
+        "display": "L7 第45题",
+        "major": {
+          "display": "L7",
+          "value": "7"
+        },
+        "minor": {
+          "display": "45",
+          "value": "45"
+        },
+        "parts": []
+      },
+      "classification": {
+        "primaryModuleId": "virtual_memory_and_malloc",
+        "moduleIds": [
+          "virtual_memory_and_malloc"
+        ],
+        "tags": [
+          "Lab7",
+          "MallocLab",
+          "extend_heap"
+        ]
+      },
+      "type": "single-choice",
+      "stem": {
+        "format": "markdown",
+        "text": "### 45.（2 分）\n\n在 Malloc Lab 中，某学生基于 `mm-textbook.c` 实现堆扩展函数。块头部和脚部均为 4 字节，块大小按 8 字节对齐，`bp` 指向块的 payload。相关宏定义如下：\n\n```c\n#define WSIZE 4\n#define DSIZE 8\n#define PACK(size, alloc) ((size) | (alloc))\n#define GET(p)            (*(unsigned int *)(p))\n#define PUT(p, val)       (*(unsigned int *)(p) = (val))\n#define GET_SIZE(p)       (GET(p) & ~0x7)\n#define GET_ALLOC(p)      (GET(p) & 0x1)\n#define HDRP(bp)          ((char *)(bp) - WSIZE)\n#define FTRP(bp)          ((char *)(bp) + GET_SIZE(HDRP(bp)) - DSIZE)\n#define NEXT_BLKP(bp)     ((char *)(bp) + GET_SIZE(HDRP(bp)))\n```\n\n堆扩展函数的实现如下。其中，`mem_sbrk` 返回新扩展区域的起始地址，`coalesce` 会检查并合并物理相邻的空闲块，返回合并后空闲块的 payload 地址：\n\n```c\nstatic void *extend_heap(size_t words)\n{\n    char *bp;\n    size_t size;\n    size = (words % 2) ? (words + 1) * WSIZE : words * WSIZE;\n    if ((long)(bp = mem_sbrk(size)) == -1)\n        return NULL;\n    PUT(HDRP(bp), PACK(size, 0));          /* ① */\n    PUT(FTRP(bp), PACK(size, 0));          /* ② */\n    PUT(HDRP(NEXT_BLKP(bp)), PACK(0, 1));  /* ③ */\n    return coalesce(bp);                  /* ④ */\n}\n```\n\n关于上述实现，以下说法正确的是？"
+      },
+      "options": [
+        {
+          "id": "A",
+          "content": {
+            "format": "markdown",
+            "text": "②可先于①执行，因为 `FTRP(bp)` 不依赖①写入的头部"
+          }
+        },
+        {
+          "id": "B",
+          "content": {
+            "format": "markdown",
+            "text": "③须先于②执行，否则③写入的新结尾块会覆盖②写入的脚部"
+          }
+        },
+        {
+          "id": "C",
+          "content": {
+            "format": "markdown",
+            "text": "①覆盖旧结尾块头部。若发生向前合并，④中 `coalesce` 返回前块 payload 地址，而③写入的位置不变"
+          }
+        },
+        {
+          "id": "D",
+          "content": {
+            "format": "markdown",
+            "text": "向前合并只更新头部和脚部，不改变 payload 起点，因此④仍返回原 `bp`"
+          }
+        }
+      ],
+      "solution": {
+        "state": "available",
+        "grading": "choice",
+        "correctOptionIds": [
+          "C"
+        ],
+        "reference": {
+          "format": "markdown",
+          "text": "答案：C。\n\n①写入旧结尾块头部所在位置。②和③都依赖新块大小，写入位置分别为 `bp + size - 8` 和 `bp + size - 4`。与前块合并会使 payload 起点前移，但堆的末端不变。"
+        },
+        "provenance": {
+          "origin": "official",
+          "crossChecked": null,
+          "note": "选项字母来自随卷纯答案。若有补充说明，系题库编写。"
+        }
+      },
+      "publication": {
+        "state": "published",
+        "basis": "source-import",
+        "reviewer": null,
+        "reviewedAt": null,
+        "issues": []
+      },
+      "sources": [
+        {
+          "document": "原文/Lab测验/2026-labtest/exam.pdf",
+          "provenance": "reflow",
+          "editorNote": "第23页，L7 第45题。"
+        },
+        {
+          "document": "原文/Lab测验/2026-labtest/answers.pdf",
+          "provenance": "reflow",
+          "editorNote": "第2页，L7 第45题。"
+        }
+      ]
+    },
+    {
+      "schemaVersion": "5",
+      "id": "q-1603fbb2703c1c46",
+      "revision": 1,
+      "paperId": "p-1603fbb2703c1c29",
+      "paperOrder": 46,
+      "number": {
+        "display": "L8 第46题",
+        "major": {
+          "display": "L8",
+          "value": "8"
+        },
+        "minor": {
+          "display": "46",
+          "value": "46"
+        },
+        "parts": []
+      },
+      "classification": {
+        "primaryModuleId": "network",
+        "moduleIds": [
+          "network"
+        ],
+        "tags": [
+          "Lab8",
+          "ProxyLab",
+          "HTTP"
+        ]
+      },
+      "type": "single-choice",
+      "stem": {
+        "format": "markdown",
+        "text": "### 46.（2 分）\n\n在 Proxy Lab 中，浏览器通过代理向 Tiny 发送 GET 请求。假设请求的路径和查询串为 `/cgi-bin/pingpong?12345678`，请求头中包含以下两个字段。\n\n```text\nUser-Agent: proxylab_test_runner\nX-Louder: ICS 2026 Lab Test\n```\n\n本次请求未命中缓存。Tiny 上的 `pingpong` 程序将收到的查询串和全部请求头写入响应正文。浏览器收到的响应头含 `Server: Tiny Web Server`，正文中有查询串 `12345678` 和 `proxy.c` 中 `user_agent_hdr` 指定的 User-Agent，但没有 X-Louder 字段。\n\n假设代理原样转发响应正文。根据实验对请求头的处理要求，哪一项错误能解释这一结果？"
+      },
+      "options": [
+        {
+          "id": "A",
+          "content": {
+            "format": "markdown",
+            "text": "代理向浏览器转发响应时，漏掉了响应头中的 Server 字段。"
+          }
+        },
+        {
+          "id": "B",
+          "content": {
+            "format": "markdown",
+            "text": "代理向 Tiny 转发请求时，沿用了浏览器的 User-Agent，未作替换。"
+          }
+        },
+        {
+          "id": "C",
+          "content": {
+            "format": "markdown",
+            "text": "代理构造请求行时，只保留了 `/cgi-bin/pingpong`，丢弃了查询串。"
+          }
+        },
+        {
+          "id": "D",
+          "content": {
+            "format": "markdown",
+            "text": "代理重建请求头时仅发送 Host、User-Agent、Connection 和 Proxy-Connection，丢弃了其余请求头。"
+          }
+        }
+      ],
+      "solution": {
+        "state": "available",
+        "grading": "choice",
+        "correctOptionIds": [
+          "D"
+        ],
+        "reference": {
+          "format": "markdown",
+          "text": "答案：D。\n\n查询串和替换后的 User-Agent 均已到达 Tiny，响应头中也有 Server。只发送四个指定字段会遗漏浏览器提供的 X-Louder，符合正文中的现象。"
+        },
+        "provenance": {
+          "origin": "official",
+          "crossChecked": null,
+          "note": "选项字母来自随卷纯答案。若有补充说明，系题库编写。"
+        }
+      },
+      "publication": {
+        "state": "published",
+        "basis": "source-import",
+        "reviewer": null,
+        "reviewedAt": null,
+        "issues": []
+      },
+      "sources": [
+        {
+          "document": "原文/Lab测验/2026-labtest/exam.pdf",
+          "provenance": "reflow",
+          "editorNote": "第24页，L8 第46题。"
+        },
+        {
+          "document": "原文/Lab测验/2026-labtest/answers.pdf",
+          "provenance": "reflow",
+          "editorNote": "第2页，L8 第46题。"
+        }
+      ]
+    },
+    {
+      "schemaVersion": "5",
+      "id": "q-1603fbb2703c1c47",
+      "revision": 1,
+      "paperId": "p-1603fbb2703c1c29",
+      "paperOrder": 47,
+      "number": {
+        "display": "L8 第47题",
+        "major": {
+          "display": "L8",
+          "value": "8"
+        },
+        "minor": {
+          "display": "47",
+          "value": "47"
+        },
+        "parts": []
+      },
+      "classification": {
+        "primaryModuleId": "network",
+        "moduleIds": [
+          "network"
+        ],
+        "tags": [
+          "Lab8",
+          "ProxyLab",
+          "Open_clientfd"
+        ]
+      },
+      "type": "single-choice",
+      "stem": {
+        "format": "markdown",
+        "text": "### 47.（2 分）\n\n在 Proxy Lab 中，使用包装函数 `Open_clientfd` 建立到源站的连接，代码实现如下。\n\n```c\nvoid unix_error(char *msg) /* Unix-style error */ {\n    fprintf(stderr, \"%s: %s\\n\", msg, strerror(errno));\n}\n\nint Open_clientfd(char *hostname, char *port) {\n    int rc;\n    if ((rc = open_clientfd(hostname, port)) < 0)\n        unix_error(\"Open_clientfd error\");\n    return rc;\n}\n```\n\n某工作线程执行 `int s = Open_clientfd(host, port)`。源站拒绝连接，`open_clientfd` 返回 −1。为避免使用无效描述符且不影响其他请求，下列判断及处理哪一项正确？"
+      },
+      "options": [
+        {
+          "id": "A",
+          "content": {
+            "format": "markdown",
+            "text": "`unix_error` 会终止当前工作线程，调用处不会继续执行。"
+          }
+        },
+        {
+          "id": "B",
+          "content": {
+            "format": "markdown",
+            "text": "包装函数将失败转换为 0，调用处用 `if (!s)` 即可识别本次失败。"
+          }
+        },
+        {
+          "id": "C",
+          "content": {
+            "format": "markdown",
+            "text": "包装函数返回 −1，调用处应在 `s < 0` 时清理本次请求并退出处理函数。"
+          }
+        },
+        {
+          "id": "D",
+          "content": {
+            "format": "markdown",
+            "text": "包装函数会重复调用底层函数，调用处只可能得到非负描述符。"
+          }
+        }
+      ],
+      "solution": {
+        "state": "available",
+        "grading": "choice",
+        "correctOptionIds": [
+          "C"
+        ],
+        "reference": {
+          "format": "markdown",
+          "text": "答案：C。\n\n题中的 `unix_error` 只打印错误信息，随后包装函数照常返回 `rc`。调用者收到 −1，应停止处理当前请求并清理相关资源。"
+        },
+        "provenance": {
+          "origin": "official",
+          "crossChecked": null,
+          "note": "选项字母来自随卷纯答案。若有补充说明，系题库编写。"
+        }
+      },
+      "publication": {
+        "state": "published",
+        "basis": "source-import",
+        "reviewer": null,
+        "reviewedAt": null,
+        "issues": []
+      },
+      "sources": [
+        {
+          "document": "原文/Lab测验/2026-labtest/exam.pdf",
+          "provenance": "reflow",
+          "editorNote": "第24–25页，L8 第47题。"
+        },
+        {
+          "document": "原文/Lab测验/2026-labtest/answers.pdf",
+          "provenance": "reflow",
+          "editorNote": "第2页，L8 第47题。"
+        }
+      ]
+    },
+    {
+      "schemaVersion": "5",
+      "id": "q-1603fbb2703c1c48",
+      "revision": 1,
+      "paperId": "p-1603fbb2703c1c29",
+      "paperOrder": 48,
+      "number": {
+        "display": "L8 第48题",
+        "major": {
+          "display": "L8",
+          "value": "8"
+        },
+        "minor": {
+          "display": "48",
+          "value": "48"
+        },
+        "parts": []
+      },
+      "classification": {
+        "primaryModuleId": "concurrent_programming",
+        "moduleIds": [
+          "concurrent_programming"
+        ],
+        "tags": [
+          "Lab8",
+          "ProxyLab",
+          "读写锁"
+        ]
+      },
+      "type": "single-choice",
+      "stem": {
+        "format": "markdown",
+        "text": "### 48.（2 分）\n\n代理用一把读写锁保护缓存。多个线程可同时持有读锁，写锁独占。缓存由定长槽组成，插入时直接占用一个槽，不会自动去重。缓存满时，持写锁的线程可原地覆盖被淘汰的槽。系统没有引用计数等其他保护机制。\n\n线程甲、乙先后查询同一个键 K，均未命中，随后在锁外各自取回一份相同的完整响应。此时至少还有两个空槽。以后还可能有其他线程插入对象并触发淘汰。\n\n要求同一键至多占一个槽，命中后发送的数据与命中时一致，且网络写入期间不持有缓存锁。假设每个线程的私有缓冲区足够大，以下哪组操作能保证满足上述要求？"
+      },
+      "options": [
+        {
+          "id": "A",
+          "content": {
+            "format": "markdown",
+            "text": "**写入时持写锁**：不复查，直接插入。\n\n**命中时先持读锁**：复制数据及长度，释放读锁后发送副本。"
+          }
+        },
+        {
+          "id": "B",
+          "content": {
+            "format": "markdown",
+            "text": "**写入时持写锁**：锁内复查，无该键才插入。\n\n**命中时先持读锁**：只取指针和长度，释放读锁后按指针发送。"
+          }
+        },
+        {
+          "id": "C",
+          "content": {
+            "format": "markdown",
+            "text": "**写入时持写锁**：锁内复查，无该键才插入。\n\n**命中时先持读锁**：持读锁发送全部数据，发送完毕后释放读锁。"
+          }
+        },
+        {
+          "id": "D",
+          "content": {
+            "format": "markdown",
+            "text": "**写入时持写锁**：锁内复查，无该键才插入。\n\n**命中时先持读锁**：复制数据及长度，释放读锁后发送副本。"
+          }
+        }
+      ],
+      "solution": {
+        "state": "available",
+        "grading": "choice",
+        "correctOptionIds": [
+          "D"
+        ],
+        "reference": {
+          "format": "markdown",
+          "text": "答案：D。\n\n在写锁内复查才能避免重复插入。读锁释放后原槽可能被覆盖，所以要在持读锁时复制数据及长度，解锁后再发送私有副本。"
+        },
+        "provenance": {
+          "origin": "official",
+          "crossChecked": null,
+          "note": "选项字母来自随卷纯答案。若有补充说明，系题库编写。"
+        }
+      },
+      "publication": {
+        "state": "published",
+        "basis": "source-import",
+        "reviewer": null,
+        "reviewedAt": null,
+        "issues": []
+      },
+      "sources": [
+        {
+          "document": "原文/Lab测验/2026-labtest/exam.pdf",
+          "provenance": "reflow",
+          "editorNote": "第25页，L8 第48题。"
+        },
+        {
+          "document": "原文/Lab测验/2026-labtest/answers.pdf",
+          "provenance": "reflow",
+          "editorNote": "第2页，L8 第48题。"
+        }
+      ]
+    },
+    {
+      "schemaVersion": "5",
+      "id": "q-1603fbb2703c1c49",
+      "revision": 1,
+      "paperId": "p-1603fbb2703c1c29",
+      "paperOrder": 49,
+      "number": {
+        "display": "L8 第49题",
+        "major": {
+          "display": "L8",
+          "value": "8"
+        },
+        "minor": {
+          "display": "49",
+          "value": "49"
+        },
+        "parts": []
+      },
+      "classification": {
+        "primaryModuleId": "concurrent_programming",
+        "moduleIds": [
+          "concurrent_programming"
+        ],
+        "tags": [
+          "Lab8",
+          "ProxyLab",
+          "信号量"
+        ]
+      },
+      "type": "single-choice",
+      "stem": {
+        "format": "markdown",
+        "text": "### 49.（2 分）\n\n在 Proxy Lab 中，为了实现对多个客户端请求的并发处理，代理服务器可以在主线程中调用 `accept` 接受客户端连接，并为每个连接创建一个工作线程。某同学采用如下方式向工作线程传递已连接描述符 `connfd`（代码有简化）。\n\n```c\n#include \"csapp.h\"   /* 假设所有库函数调用均成功 */\nsem_t ready;\n\nvoid *worker(void *arg) {\n    P(&ready);       /* sem_wait */\n    int fd = *(int *)arg;\n    printf(\"%d\\n\", fd);\n    return NULL;\n}\n\nint main(void) {\n    pthread_t t1, t2;\n    Sem_init(&ready, 0, 0);\n    int connfd = 4;\n    pthread_create(&t1, NULL, worker, &connfd);\n    connfd = 5;\n    pthread_create(&t2, NULL, worker, &connfd);\n    V(&ready);\n    V(&ready);       /* sem_post */\n    pthread_join(t1, NULL);\n    pthread_join(t2, NULL);\n    return 0;\n}\n```\n\n则线程 `t1` 和 `t2` 在 `worker` 中读到的局部变量 `fd` 的值分别是多少？"
+      },
+      "options": [
+        {
+          "id": "A",
+          "content": {
+            "format": "markdown",
+            "text": "4，5"
+          }
+        },
+        {
+          "id": "B",
+          "content": {
+            "format": "markdown",
+            "text": "5，5"
+          }
+        },
+        {
+          "id": "C",
+          "content": {
+            "format": "markdown",
+            "text": "4，4"
+          }
+        },
+        {
+          "id": "D",
+          "content": {
+            "format": "markdown",
+            "text": "5，4"
+          }
+        }
+      ],
+      "solution": {
+        "state": "available",
+        "grading": "choice",
+        "correctOptionIds": [
+          "B"
+        ],
+        "reference": {
+          "format": "markdown",
+          "text": "答案：B。\n\n两个线程都拿到了同一个 `connfd` 的地址。信号量初值为 0，两次释放都在赋值为 5 之后，因此两个线程通过等待后读到的都是 5。"
+        },
+        "provenance": {
+          "origin": "official",
+          "crossChecked": null,
+          "note": "选项字母来自随卷纯答案。若有补充说明，系题库编写。"
+        }
+      },
+      "publication": {
+        "state": "published",
+        "basis": "source-import",
+        "reviewer": null,
+        "reviewedAt": null,
+        "issues": []
+      },
+      "sources": [
+        {
+          "document": "原文/Lab测验/2026-labtest/exam.pdf",
+          "provenance": "reflow",
+          "editorNote": "第25页，L8 第49题。"
+        },
+        {
+          "document": "原文/Lab测验/2026-labtest/answers.pdf",
+          "provenance": "reflow",
+          "editorNote": "第2页，L8 第49题。"
+        }
+      ]
+    },
+    {
+      "schemaVersion": "5",
+      "id": "q-1603fbb2703c1c50",
+      "revision": 1,
+      "paperId": "p-1603fbb2703c1c29",
+      "paperOrder": 50,
+      "number": {
+        "display": "L8 第50题",
+        "major": {
+          "display": "L8",
+          "value": "8"
+        },
+        "minor": {
+          "display": "50",
+          "value": "50"
+        },
+        "parts": []
+      },
+      "classification": {
+        "primaryModuleId": "network",
+        "moduleIds": [
+          "network"
+        ],
+        "tags": [
+          "Lab8",
+          "ProxyLab",
+          "缓存"
+        ]
+      },
+      "type": "single-choice",
+      "stem": {
+        "format": "markdown",
+        "text": "### 50.（2 分）\n\n在 Proxy Lab 中，某同学实现了以下响应转发与缓存逻辑。缓存未命中时，代理从源站响应的第一个字节开始读取，边转发边暂存。\n\n```c\n#define MAX_OBJECT_SIZE 102400 // 100KiB\n#define MAXBUF 8192            // 8KiB\n\nchar buf[MAXBUF];\nchar object[MAX_OBJECT_SIZE];\nsize_t total = 0;\nssize_t n;\n\nwhile ((n = rio_readnb(&server_rio, buf, MAXBUF)) > 0) {\n    rio_writen(connfd, buf, n);             /* ① */\n    if (total + n <= MAX_OBJECT_SIZE) {     /* ② */\n        memcpy(object + total, buf, n);\n        total += n;\n    }\n}\n\nif (n == 0 && total <= MAX_OBJECT_SIZE)     /* ③ */\n    cache_insert(url, object, total);\n```\n\n`cache_insert` 将 `object` 中的前 `total` 个字节存入缓存。命中时，代理直接发送缓存中保存的全部字节。客户端先后两次通过代理请求 Tiny 上的同一资源。\n\n```text\nhttp://localhost:15213/cgi-bin/repeater?1,-105,A,0\n```\n\nTiny 返回的正文由 `105 × 1024` 个字符 A 组成。状态行、响应头及分隔空行共占 H 字节（`0 < H < 1024`）。缓存初始为空，空间充足。第一次请求处理完毕后，客户端才发出第二次请求。所有网络读写均成功。\n\n关于上述代理实现及其运行结果，下列说法正确的是？"
+      },
+      "options": [
+        {
+          "id": "A",
+          "content": {
+            "format": "markdown",
+            "text": "由于正文长度为 105 KiB，`rio_readnb` 最后一次返回的正值为 1024，与响应头长度无关。"
+          }
+        },
+        {
+          "id": "B",
+          "content": {
+            "format": "markdown",
+            "text": "当②处条件首次不成立时，应立即执行 `break` 退出循环，这样既能避免缓存不完整的响应，又能保证客户端收到完整响应。"
+          }
+        },
+        {
+          "id": "C",
+          "content": {
+            "format": "markdown",
+            "text": "第一次请求能获得完整响应，但代理写入缓存时会漏掉响应中间的一段数据，导致第二次请求命中缓存时收到不完整的响应。"
+          }
+        },
+        {
+          "id": "D",
+          "content": {
+            "format": "markdown",
+            "text": "将③处的条件改为 `n == 0 && total < MAX_OBJECT_SIZE`，即可避免超出单个对象大小上限的响应被错误缓存。"
+          }
+        }
+      ],
+      "solution": {
+        "state": "available",
+        "grading": "choice",
+        "correctOptionIds": [
+          "C"
+        ],
+        "reference": {
+          "format": "markdown",
+          "text": "答案：C。\n\n①转发所有读到的字节。前 12 块共 96 KiB 被暂存，第 13 块会使总量达到 104 KiB，因此被跳过，`total` 仍为 96 KiB。最后的 `1024 + H` 字节又能放进剩余空间。③缓存了缺少中间 8 KiB 的响应，且其长度严格小于上限，D 也无法发现这个问题。"
+        },
+        "provenance": {
+          "origin": "official",
+          "crossChecked": null,
+          "note": "选项字母来自随卷纯答案。若有补充说明，系题库编写。"
+        }
+      },
+      "publication": {
+        "state": "published",
+        "basis": "source-import",
+        "reviewer": null,
+        "reviewedAt": null,
+        "issues": []
+      },
+      "sources": [
+        {
+          "document": "原文/Lab测验/2026-labtest/exam.pdf",
+          "provenance": "reflow",
+          "editorNote": "第25–26页，L8 第50题。"
+        },
+        {
+          "document": "原文/Lab测验/2026-labtest/answers.pdf",
+          "provenance": "reflow",
+          "editorNote": "第2页，L8 第50题。"
+        }
+      ]
+    },
+    {
+      "schemaVersion": "5",
       "id": "q-07143baf94cfb8b9",
       "revision": 2,
       "paperId": "p-2c2b56c4452255b1",

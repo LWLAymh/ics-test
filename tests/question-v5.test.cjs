@@ -13,6 +13,7 @@ require('./relocation-blanks.test.cjs');
 require('./answer-slots.test.cjs');
 require('./hex-inputs.test.cjs');
 require('./labtest-2025.test.cjs');
+require('./labtest-2026.test.cjs');
 require('./issues-2026-12-23.test.cjs');
 
 test('inline reference display uses explicit exact/select keys, never a prose parser or grading mutation', () => {

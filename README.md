@@ -14,6 +14,7 @@
 - [仓库 / 提交 PR](https://github.com/LWLAymh/ics-test)
 - **当前题目接口为 v5**，人工编辑入口是 `question-bank/authored/`，不再是 `_curated/`。
 - 完整指导：[v5 题目编写与接口](docs/QUESTION_AUTHORING_V5.md)
+- 在“按卷 / 章节”选择 `2026Lab测验`，或搜索 `2026 Labtest`。全卷含 L0–L8 共 50 道单选题，按[随卷答案](question-bank/原文/Lab测验/2026-labtest/answers.pdf)判分。网页修正了[打印版](question-bank/原文/Lab测验/2026-labtest/exam.pdf)第 34 题的 `Break` 大小写和第 39 题缺失的函数右花括号。
 - 新增 [2026 第二次阶段测试](docs/IMPORT_2026_STAGE2.md)：32 道完整题、45 个可判分空位，含 2 道综合题和 1 道画图自评题；在“按卷 / 章节”中选择 `2026阶段测验（第2次）`。
 - 新增 [2026 第一次阶段测试](docs/IMPORT_2026_STAGE1.md)：25 道完整题、49 个可判分空位；按原卷 v2.0 与随卷答案逐题录入，在“按卷 / 章节”中选择 `2026阶段测验（第1次）`。
 - 代码填空可显式启用[词法空白比较](docs/CODE_ANSWER_WHITESPACE_2026-10-12.md)：不再枚举空格组合；保留字符串与运算符边界，不做表达式求值。

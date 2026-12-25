@@ -26,6 +26,11 @@
         "q-d077d3270d2bb69f",
         "q-f39f4e62d028f8d6",
         "q-f68c6bb8060904bc",
+        "q-1603fbb2703c1c11",
+        "q-1603fbb2703c1c12",
+        "q-1603fbb2703c1c13",
+        "q-1603fbb2703c1c14",
+        "q-1603fbb2703c1c15",
         "q-4ba0de4690739561",
         "q-51a408b61bad12f9",
         "q-a23137c496983fb6",
@@ -199,9 +204,9 @@
         "q-c9a40cdea839080f",
         "q-ce72197e573dfd2e"
       ],
-      "questionCount": 186,
-      "publishedQuestionCount": 184,
-      "quizQuestionCount": 184
+      "questionCount": 191,
+      "publishedQuestionCount": 189,
+      "quizQuestionCount": 189
     },
     {
       "id": "machine_prog",
@@ -227,6 +232,16 @@
         "q-a70c753abad8eb3c",
         "q-ad34097903e345eb",
         "q-b0becb5306439a48",
+        "q-1603fbb2703c1c16",
+        "q-1603fbb2703c1c17",
+        "q-1603fbb2703c1c18",
+        "q-1603fbb2703c1c19",
+        "q-1603fbb2703c1c20",
+        "q-1603fbb2703c1c21",
+        "q-1603fbb2703c1c22",
+        "q-1603fbb2703c1c23",
+        "q-1603fbb2703c1c24",
+        "q-1603fbb2703c1c25",
         "q-0e17d6371642c853",
         "q-5b6c4fa627324353",
         "q-fb590e5544273795",
@@ -424,9 +439,9 @@
         "q-c498661955b005c7",
         "q-d5d56ae86119aa5f"
       ],
-      "questionCount": 214,
-      "publishedQuestionCount": 209,
-      "quizQuestionCount": 209
+      "questionCount": 224,
+      "publishedQuestionCount": 219,
+      "quizQuestionCount": 219
     },
     {
       "id": "processor_arch",
@@ -455,6 +470,11 @@
         "q-a5f964eba2ed22f3",
         "q-f017f9df3a6fb83b",
         "q-fb5cc335ffaa2b78",
+        "q-1603fbb2703c1c26",
+        "q-1603fbb2703c1c27",
+        "q-1603fbb2703c1c28",
+        "q-1603fbb2703c1c29",
+        "q-1603fbb2703c1c30",
         "q-0a5c6b739faa05f2",
         "q-17c16062c6087e94",
         "q-1c186adaa2efd637",
@@ -562,9 +582,9 @@
         "q-d36537e61267ceb5",
         "q-f2c81089030ddaa5"
       ],
-      "questionCount": 127,
-      "publishedQuestionCount": 122,
-      "quizQuestionCount": 122
+      "questionCount": 132,
+      "publishedQuestionCount": 127,
+      "quizQuestionCount": 127
     },
     {
       "id": "memory_hierarchy",
@@ -592,6 +612,11 @@
         "q-9c219b78f2295dfa",
         "q-bad24c2768dae3dd",
         "q-c3bc411a15b4a231",
+        "q-1603fbb2703c1c31",
+        "q-1603fbb2703c1c32",
+        "q-1603fbb2703c1c33",
+        "q-1603fbb2703c1c34",
+        "q-1603fbb2703c1c35",
         "q-39ef95d61aee8b39",
         "q-5be6279e59ba1151",
         "q-bb354c0274d60cd2",
@@ -717,9 +742,9 @@
         "q-410e91810503c521",
         "q-561fcc94e43aae14"
       ],
-      "questionCount": 144,
-      "publishedQuestionCount": 140,
-      "quizQuestionCount": 140
+      "questionCount": 149,
+      "publishedQuestionCount": 145,
+      "quizQuestionCount": 145
     },
     {
       "id": "compilation_linking",
@@ -748,6 +773,9 @@
         "q-8de02946fff9a230",
         "q-89f018b6386fdfc2",
         "q-efc49aa2e1b0d155",
+        "q-1603fbb2703c1c03",
+        "q-1603fbb2703c1c06",
+        "q-1603fbb2703c1c10",
         "q-07143baf94cfb8b9",
         "q-170e944d8b723a4a",
         "q-53b7581785c41178",
@@ -822,9 +850,9 @@
         "q-785518f2a1305196",
         "q-b0ef359a9e930155"
       ],
-      "questionCount": 94,
-      "publishedQuestionCount": 89,
-      "quizQuestionCount": 89
+      "questionCount": 97,
+      "publishedQuestionCount": 92,
+      "quizQuestionCount": 92
     },
     {
       "id": "ecf_and_system_io",
@@ -868,6 +896,17 @@
         "q-ed23c53608b10bd0",
         "q-f11269369f2a8bdc",
         "q-f8705aa5cefeddfd",
+        "q-1603fbb2703c1c01",
+        "q-1603fbb2703c1c02",
+        "q-1603fbb2703c1c04",
+        "q-1603fbb2703c1c07",
+        "q-1603fbb2703c1c08",
+        "q-1603fbb2703c1c09",
+        "q-1603fbb2703c1c36",
+        "q-1603fbb2703c1c37",
+        "q-1603fbb2703c1c38",
+        "q-1603fbb2703c1c39",
+        "q-1603fbb2703c1c40",
         "q-1b01a780840c7519",
         "q-3843863f7e2c5084",
         "q-4730c11ac9b401ca",
@@ -946,9 +985,9 @@
         "q-5d574996f3b93516",
         "q-d476fa89c01aa623"
       ],
-      "questionCount": 113,
-      "publishedQuestionCount": 107,
-      "quizQuestionCount": 107
+      "questionCount": 124,
+      "publishedQuestionCount": 118,
+      "quizQuestionCount": 118
     },
     {
       "id": "virtual_memory_and_malloc",
@@ -964,6 +1003,11 @@
         "q-69a50a95ff411917",
         "q-a3e6929db333a3d1",
         "q-e9c945417002d694",
+        "q-1603fbb2703c1c41",
+        "q-1603fbb2703c1c42",
+        "q-1603fbb2703c1c43",
+        "q-1603fbb2703c1c44",
+        "q-1603fbb2703c1c45",
         "q-07d620593c74f39a",
         "q-1d708cca57ab7565",
         "q-279d029b6a62bcfa",
@@ -1034,9 +1078,9 @@
         "q-ddf9fc695c8ac097",
         "q-f8c72980c915c7fa"
       ],
-      "questionCount": 77,
-      "publishedQuestionCount": 72,
-      "quizQuestionCount": 72
+      "questionCount": 82,
+      "publishedQuestionCount": 77,
+      "quizQuestionCount": 77
     },
     {
       "id": "network",
@@ -1050,6 +1094,10 @@
         "q-03d0ee597ef22217",
         "q-55ceac1946a95058",
         "q-c42dbf66f5c328f4",
+        "q-1603fbb2703c1c05",
+        "q-1603fbb2703c1c46",
+        "q-1603fbb2703c1c47",
+        "q-1603fbb2703c1c50",
         "q-15f6881a37f39758",
         "q-1639587f017ccb0b",
         "q-58bc8ac66edffeea",
@@ -1096,9 +1144,9 @@
         "q-9d490502269e77f1",
         "q-db2d4bf775b8e912"
       ],
-      "questionCount": 51,
-      "publishedQuestionCount": 48,
-      "quizQuestionCount": 48
+      "questionCount": 55,
+      "publishedQuestionCount": 52,
+      "quizQuestionCount": 52
     },
     {
       "id": "concurrent_programming",
@@ -1133,6 +1181,8 @@
         "q-06903e5136e1ac18",
         "q-4d4da7a8daaab375",
         "q-9248c6dbdd450dee",
+        "q-1603fbb2703c1c48",
+        "q-1603fbb2703c1c49",
         "q-4449afa6a33fe770",
         "q-59acf52820891cfb",
         "q-e641b2a8a8e75c05",
@@ -1173,9 +1223,9 @@
         "q-ca36da4b1e755039",
         "q-d79493be4d3d185e"
       ],
-      "questionCount": 66,
-      "publishedQuestionCount": 63,
-      "quizQuestionCount": 63
+      "questionCount": 68,
+      "publishedQuestionCount": 65,
+      "quizQuestionCount": 65
     }
   ],
   "filters": {
@@ -1205,11 +1255,11 @@
     ]
   },
   "stats": {
-    "questions": 1058,
-    "publishedQuestions": 1022,
-    "quizQuestions": 1022,
+    "questions": 1108,
+    "publishedQuestions": 1072,
+    "quizQuestions": 1072,
     "withheldQuestions": 36,
-    "papers": 42,
+    "papers": 43,
     "quizGroups": 119
   }
 }
